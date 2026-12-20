@@ -7,6 +7,20 @@
   "url": "https://data.ogdencity.com/server/rest/services/Ogden_Municipal_District/FeatureServer/0"
  },
  {
+  "publisher": "Utah Office of the Lieutenant Governor (electionresults.utah.gov)",
+  "retrieved_at": "2026-12-20T19:57:03.352436+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "2026 General Election results, official (canvassed), as of 2026-12-07",
+  "url": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026"
+ },
+ {
+  "publisher": "Salt Lake County Clerk (results published on electionresults.utah.gov)",
+  "retrieved_at": "2026-12-20T19:57:03.360205+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "2026 General Election results, official (canvassed), as of 2026-12-07",
+  "url": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/General11032026"
+ },
+ {
   "publisher": "Provo City GIS (Council Districts service)",
   "retrieved_at": "2026-12-19T07:56:17.606018+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
@@ -1639,7 +1653,7 @@
  },
  {
   "publisher": "Federal Election Commission",
-  "retrieved_at": "2026-12-20T05:21:52.790290+00:00",
+  "retrieved_at": "2026-12-20T19:57:03.223866+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
   "title": "FEC election calendar",
   "url": "https://www.fec.gov/data/elections/"
@@ -1657,6 +1671,13 @@
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
   "title": "Ogden City Mayor",
   "url": "https://www.ogdencity.gov/169/Mayor"
+ },
+ {
+  "publisher": "Salt Lake County Clerk",
+  "retrieved_at": "2026-12-20T19:55:53.328138+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "2026 Candidates for Office",
+  "url": "https://www.saltlakecounty.gov/clerk/elections/current-candidate-list/"
  },
  {
   "publisher": "Salt Lake County Council",

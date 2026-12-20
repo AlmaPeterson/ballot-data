@@ -316,8 +316,14 @@
    ],
    "office": "U.S. House of Representatives",
    "office_code": "us_house",
-   "outcome": null,
+   "outcome": "lost",
    "party": "DEMOCRATIC PARTY",
+   "results_as_of": "2026-12-07T17:13:52.109906Z",
+   "results_source": {
+    "publisher": "Utah Office of the Lieutenant Governor (electionresults.utah.gov)",
+    "retrieved_at": "2026-12-20T19:57:03.352436Z",
+    "url": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026"
+   },
    "retrieved_at": "2026-12-19T00:09:29.178829Z",
    "source": {
     "publisher": "Federal Election Commission",
@@ -325,8 +331,8 @@
     "url": "https://www.fec.gov/data/candidate/H6UT02424/"
    },
    "status": "Statutory candidate",
-   "vote_percent": null,
-   "votes": null
+   "vote_percent": 39.299,
+   "votes": 106593
   }
  ],
  "fec_candidate_id": "H6UT02424",
