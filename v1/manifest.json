@@ -23,17 +23,17 @@
   "sources": 241
  },
  "data_as_of": "2026-12-20T05:21:52.790290+00:00",
- "data_version": "f8a0231d856ad9085e052286500fcf21314421b317b7cbd4dde748df6e983d14",
+ "data_version": "26144a2acc646eae1f8ab40bf0f521e6fc9a3809f760991d21b874c3fe1b1822",
  "files": [
   {
-   "bytes": 6115,
+   "bytes": 6125,
    "path": "index.html",
-   "sha256": "52eb10b106b396f5c8e4a3872f485d8deeb0ff3960ed2e27c50e3616a98f29fa"
+   "sha256": "4e39c5ee47fcfb1f21d03048cc50fac82284d48d89bde71d45465eeb62e64de3"
   },
   {
-   "bytes": 10519,
+   "bytes": 10558,
    "path": "lookup.js",
-   "sha256": "19bd00d7fb115da9822b6c752d0ce84f00eb25d44fac477e23666ed3db604b64"
+   "sha256": "acb6c995b772b31699e71f64eebbcbe204c40ecd26ef919859232a04bc61ed8f"
   },
   {
    "bytes": 7851,
@@ -1166,59 +1166,59 @@
    "sha256": "d79209b4346977600c3dc8957fc18d5ee501546908ebf97812f592e384804529"
   },
   {
-   "bytes": 35962,
+   "bytes": 215763,
    "path": "v1/maps/city_council_district.geojson",
-   "sha256": "f22e6a3e13c0cdbd5e45ecf744978a667d5b31cb045b11019a373fe790671cab"
+   "sha256": "6560d9f07422ae5e129f5b8e710ecdb1a9b4a077604bae777fbc298b59f0540a"
   },
   {
-   "bytes": 596785,
+   "bytes": 3680261,
    "path": "v1/maps/county.geojson",
-   "sha256": "49184ea82fc953a66d1df875410c1c37fde2f75ee93939a3c387fcb27ab32a06"
+   "sha256": "45f7476f338985b880990506e8a4f7e1c863f3a36486ebf3629e53d7110017b6"
   },
   {
-   "bytes": 53874,
+   "bytes": 357702,
    "path": "v1/maps/county_council_district.geojson",
-   "sha256": "f9abd7ab02e1959ca1ffa30aef4dfc84ade1140f18016fb351c0b215fbf28842"
+   "sha256": "48ef18a39f23f699e98c88aea26e28526120ada33a59cbd311a95f3d4af0959d"
   },
   {
-   "bytes": 115151,
+   "bytes": 754672,
    "path": "v1/maps/local_school_board_district.geojson",
-   "sha256": "81108a0dd985e8b76b008fc50fcef5b090e1252732974c2a2bd3e73a5d5240d4"
+   "sha256": "bce3d9412a39b03b8fc30a5d50e6af846580b07c66dcaf9fad1d72dd2919073b"
   },
   {
-   "bytes": 605877,
+   "bytes": 2229329,
    "path": "v1/maps/municipality.geojson",
-   "sha256": "3bb174c03041c1a27693aeecfba57e68784af6d967b27cbf9d4d26d931bb2ba7"
+   "sha256": "5ceadb72f683da309e50a2c1bb84a51890a52fbbdf62151bd1aa54a5bf4f7a66"
   },
   {
-   "bytes": 697262,
+   "bytes": 3731749,
    "path": "v1/maps/school_district.geojson",
-   "sha256": "a23c330e5b61cfcab1c1617769b4b5820f2a83e570b4fd2dc78c093d55753a89"
+   "sha256": "b96e140009acf2d7d84f48eaf0ca4b506fc6dccf07cad1d3787fc546e6fbce97"
   },
   {
-   "bytes": 6859,
+   "bytes": 276554,
    "path": "v1/maps/state.geojson",
-   "sha256": "2e6ea6f681a03285a2a0124fdf1df79496263adfc97af7722d420fccc2477578"
+   "sha256": "773bfb4abdc24cc136d4e463b8207ab3419935a503fc19c4d2a79adfebe3c01c"
   },
   {
-   "bytes": 662904,
+   "bytes": 3853676,
    "path": "v1/maps/state_house.geojson",
-   "sha256": "b6c49b7d2a6426283671ed80df668de508a759e09208ba9db9f2de8c7612b9bf"
+   "sha256": "eb31213db10da01f85028b696442178a98d15b0b7cc2ff903b35faa4ef51fffc"
   },
   {
-   "bytes": 377038,
+   "bytes": 2370943,
    "path": "v1/maps/state_school_board.geojson",
-   "sha256": "324ba1c9c765dfde7e1e1e30a5b9ccc878e7404409a68f807accbb6e2e428d81"
+   "sha256": "954e582fe2dd1077dcd4eca916577853525f5c3b70c52b83448874c449d4a8d7"
   },
   {
-   "bytes": 493475,
+   "bytes": 2994237,
    "path": "v1/maps/state_senate.geojson",
-   "sha256": "bb439a5c4ea2232c9d8ab87d9f81c7465aaaee0ea441be5a9a153cc1ecc1386b"
+   "sha256": "4ad2f8edafce429c156f6fc5def9158453a60aa06a1bca8dd5dd4b5b5ef9c423"
   },
   {
-   "bytes": 154534,
+   "bytes": 894918,
    "path": "v1/maps/us_house.geojson",
-   "sha256": "5e31b3f2147588267b6ac8f640a88e8bbbc74856f40fb2fcacbbc69475f33003"
+   "sha256": "571bc94f0a06cb395b0af21f8eff2928f36b80c801c5ef053ce8794b6738d3c2"
   },
   {
    "bytes": 99512,
@@ -1232,7 +1232,7 @@
   }
  ],
  "format": 1,
- "map_note": "Maps are simplified to about 10 m. lookup.js warns (near_boundary) within 50 m of a line.",
+ "map_note": "Maps are full detail. lookup.js warns (near_boundary) within 20 m of a line.",
  "name": "Ballot Data static copy",
  "nonpartisan": "Facts only, each with a source. No recommendations, endorsements or rankings.",
  "publishers": [

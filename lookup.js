@@ -11,22 +11,22 @@
  * findDistricts(lat, lng, {baseUrl, asOf, fetch}) returns
  *   {input_type, coordinates, as_of, districts, offices, candidates, warnings, warning_codes,
  *    boundary_distance_m}
- * shaped like the live API's /v1/lookup (decision 019). Maps are simplified to about 10 m, so when the point
- * is within 50 m of any boundary line it tested, a "near_boundary" warning is added. Near a district line,
- * confirm with the official lookup at https://votesearch.utah.gov.
+ * shaped like the live API's /v1/lookup (decision 019). Maps are full detail, but a phone location can be off by
+ * several meters, so when the point is within 20 m of any boundary line it tested, a "near_boundary" warning is
+ * added. Near a district line, confirm with the official lookup at https://votesearch.utah.gov.
  */
 (function (root) {
   "use strict";
 
-  var NEAR_METERS = 50;
+  var NEAR_METERS = 20;
   var LEVEL_ORDER = { federal: 0, state: 1, local: 2 };
   var NO_COVERAGE = "No districts found at this location. Coverage is currently Utah only.";
   var BALLOT_RECORD =
     "Districts come from official boundary maps. A voter's official ballot is set by their voter registration " +
     "record, which can occasionally differ. Confirm your ballot at https://vote.utah.gov.";
   var NEAR_BOUNDARY =
-    "This location is within " + NEAR_METERS + " meters of a district boundary. The maps here are simplified by " +
-    "up to about 10 meters, so the districts listed may be wrong. Confirm with the official lookup at " +
+    "This location is within " + NEAR_METERS + " meters of a district boundary. A phone location or a map line can " +
+    "be off by that much, so the districts listed may be wrong. Confirm with the official lookup at " +
     "https://votesearch.utah.gov.";
 
   // The folder this script was loaded from (works for a plain <script src>), used when no baseUrl is given.
@@ -201,7 +201,7 @@
     var asOf = options.asOf || today();
 
     return load(base, fetchFn).then(function (data) {
-      var margin = 0.001; // degrees: a bounding-box margin comfortably over 50 m
+      var margin = 0.001; // degrees: a bounding-box margin comfortably over 20 m
       var matched = [];
       var nearest = Infinity;
       data.features.forEach(function (f) {
