@@ -14,34 +14,42 @@
    "incumbent_status": "Incumbent",
    "issues": [
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "high",
+     "fit": "full",
      "issue": "taxes-and-wealth",
      "issue_name": "Taxes & Wealth",
-     "method": null,
+     "method": "manual_desk_v1/claude.ai",
      "note": null,
      "order": 1,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "This bill expands the child tax credit, provides critical tax breaks for small businesses and the working class, and makes America more competitive on the global stage.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Office of U.S. Congressman Blake Moore",
+      "retrieved_at": "2026-12-20T19:41:50.152776Z",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-secures-major-wins-in-the-tax-portion-of-the-house-republican-reconciliation-bill"
+     },
+     "view": "taxes-and-wealth.5",
+     "view_text": "Broad middle-class tax cuts paired with selective business incentives"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "high",
+     "fit": "partial",
      "issue": "gun-laws",
      "issue_name": "Gun Laws",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/claude.ai",
+     "note": "He explicitly supports permit-based concealed carry reciprocity and gun-rights protections, but does not state a position on commercial-sale background checks.",
      "order": 2,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "I began my first term in Congress by cosponsoring the Concealed Carry Reciprocity Act, which would have allowed people with state-issued concealed carry licenses or permits to conceal a handgun in any other state, so long as the permit holder follows the laws of that state. I will oppose any efforts aimed at weakening the Second Amendment.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Office of U.S. Congressman Blake Moore",
+      "retrieved_at": "2026-12-20T19:41:50.859774Z",
+      "url": "https://blakemoore.house.gov/issue/second-amendment"
+     },
+     "view": "gun-laws.5",
+     "view_text": "Background checks for commercial sales with standard concealed-carry permits"
     },
     {
      "confidence": null,
@@ -74,19 +82,23 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "high",
+     "fit": "partial",
      "issue": "school-choice",
      "issue_name": "School Choice",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/claude.ai",
+     "note": "This was Moore's answer to KUER's candidate questionnaire. It supports public education and parent choice including charter and homeschool options, but does not explicitly state a funding mechanism or open-enrollment position.",
      "order": 5,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "My own kids have greatly benefited from Utah's wonderful public education system, and my wife and I have personally interacted with so many amazing teachers and administrators who are committed to engaging families. A good education should be available for all kids, no matter their background or geographic location. I believe in paying teachers well, incentivizing good outcomes, and allowing our state and local communities to run our schools instead of the federal government. Moms and dads come first when it comes to deciding how to educate our kids. I strongly believe in parent choice and input when it comes to classroom and curriculum transparency and charter school and homeschool options.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "KUER 90.1",
+      "retrieved_at": "2026-12-20T19:41:53.976542Z",
+      "url": "https://www.kuer.org/politics-government/2024-05-31/2024-gop-primary-voter-guide-cd1-paul-miller-blake-moore"
+     },
+     "view": "school-choice.4",
+     "view_text": "Maintain core public school funding while expanding open enrollment and charter school options"
     },
     {
      "confidence": null,

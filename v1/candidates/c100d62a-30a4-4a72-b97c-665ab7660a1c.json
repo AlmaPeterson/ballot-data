@@ -14,19 +14,23 @@
    "incumbent_status": "Challenger",
    "issues": [
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "taxes-and-wealth",
      "issue_name": "Taxes & Wealth",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports targeted business tax incentives and defended broad tax cuts during the debate. His preferred income tax rates remain unclear.",
      "order": 1,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "That's why I wanna fight for expanding the business tax credit to those businesses who are offering paid maternity leave to their employees.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PBS Utah",
+      "retrieved_at": "2026-12-20T20:06:09.255062Z",
+      "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+     },
+     "view": "taxes-and-wealth.5",
+     "view_text": "Broad middle-class tax cuts paired with selective business incentives"
     },
     {
      "confidence": null,
@@ -44,34 +48,42 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "climate-and-energy",
      "issue_name": "Climate & Energy",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Explicitly favors market-based energy development and incentives. He also supports a diversified energy mix without specifying emissions standards.",
      "order": 3,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Do I wanna move more quickly to renewables and more sustainable forms? Absolutely, but I wanna do that with market-based solutions and incentives.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PBS Utah",
+      "retrieved_at": "2026-12-20T20:06:09.255062Z",
+      "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+     },
+     "view": "climate-and-energy.5",
+     "view_text": "Market-driven energy development with moderate environmental standards"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "border-and-immigration",
      "issue_name": "Border & Immigration",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports targeted immigration to address workforce shortages. Does not specify border security measures or asylum policy.",
      "order": 4,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Where talent gaps exist, I support welcoming global talent to fill critical needs as a temporary solution, and using this shortfall as a demand signal to drive additional domestic training in needed sectors.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Utah Chamber",
+      "retrieved_at": "2026-12-20T20:07:10.960309Z",
+      "url": "https://www.utchamber.com/blog/utah-congressional-district-1-candidates-weigh-in-on-issues-important-to-the-business-community/"
+     },
+     "view": "border-and-immigration.4",
+     "view_text": "Modernized border security paired with merit-based visas and targeted legal pathways"
     },
     {
      "confidence": null,
@@ -119,49 +131,61 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "low",
+     "fit": "partial",
      "issue": "minimum-wage-and-labor",
      "issue_name": "Minimum Wage & Labor",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports expanding paid maternity leave through voluntary employer tax incentives. No evidence of a federal minimum wage increase or expanded collective bargaining rights.",
      "order": 8,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "One proposal we are preparing is an expansion of the business tax credit for employers offering paid maternity leave.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PoliticIt",
+      "retrieved_at": "2026-12-20T20:10:32.152856Z",
+      "url": "https://politicit.com/riley-owen-on-affordability-accountability-his-run-for-congress-politicit/?amp=1"
+     },
+     "view": "minimum-wage-and-labor.2",
+     "view_text": "Substantial federal minimum wage increase with expanded paid family leave and collective bargaining rights"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "low",
+     "fit": "partial",
      "issue": "social-security-and-entitlements",
      "issue_name": "Social Security & Entitlements",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Proposes stock-market investment of Social Security funds. He explicitly opposes raising the retirement age and does not specify individual private accounts.",
      "order": 9,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "My proposal is, if we were to invest Social Security into the stock market, where growth is higher, yes, risk is higher, but a lot of other pensions do this, and they're far more solvent.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PBS Utah",
+      "retrieved_at": "2026-12-20T20:06:09.255062Z",
+      "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+     },
+     "view": "social-security-and-entitlements.6",
+     "view_text": "Gradually raise the retirement age and allow workers to invest a portion in private retirement accounts"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "tech-and-social-media-regulation",
      "issue_name": "Tech & Social Media Regulation",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports mandatory age verification to protect children online. No explicit position on Section 230 or platform liability.",
      "order": 10,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "I wanna put an age verification requirement at 16 and up on social media.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PBS Utah",
+      "retrieved_at": "2026-12-20T20:06:09.255062Z",
+      "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+     },
+     "view": "tech-and-social-media-regulation.3",
+     "view_text": "Narrow Section 230 protections to hold platforms liable for harmful content and protect children online"
     },
     {
      "confidence": null,
@@ -194,34 +218,42 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "growth-and-development",
      "issue_name": "Growth & Development",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports public participation and resource protection when considering data center development. His statement concerns that particular type of development.",
      "order": 13,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Your voice matters as we figure out where this infrastructure needs to go to make sure that we stay competitive and that we protect our natural resources.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PBS Utah",
+      "retrieved_at": "2026-12-20T20:06:09.255062Z",
+      "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+     },
+     "view": "growth-and-development.3",
+     "view_text": "Balance growth with infrastructure capacity and community consultation"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "water-and-infrastructure",
      "issue_name": "Water & Infrastructure",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports infrastructure modernization, investment and market incentives. Does not specify developer funding obligations.",
      "order": 14,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "On water, I support investing in agricultural water efficiency, modernizing aging systems, improving water measurement and encouraging market-based incentives like leasing water rights to benefit the Great Salt Lake.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Utah Chamber",
+      "retrieved_at": "2026-12-20T20:07:10.960309Z",
+      "url": "https://www.utchamber.com/blog/utah-congressional-district-1-candidates-weigh-in-on-issues-important-to-the-business-community/"
+     },
+     "view": "water-and-infrastructure.3",
+     "view_text": "Coordinate public and developer investment for needed water and infrastructure upgrades"
     },
     {
      "confidence": null,
@@ -239,34 +271,42 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "high",
+     "fit": "partial",
      "issue": "transportation-and-traffic",
      "issue_name": "Transportation & Traffic",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Explicitly supports highway and transit expansion together. Does not specifically address walking or cycling.",
      "order": 16,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "I’ll fight for federal infrastructure dollars such as the BUILD program, faster permitting, continued development of highways and transit like the I-15 and FrontRunner expansions already underway, and Olympic investments that solve the Salt Lake Valley’s multimodal transportation needs for decades to come, not just a few weeks in 2034.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Utah Chamber",
+      "retrieved_at": "2026-12-20T20:07:10.960309Z",
+      "url": "https://www.utchamber.com/blog/utah-congressional-district-1-candidates-weigh-in-on-issues-important-to-the-business-community/"
+     },
+     "view": "transportation-and-traffic.3",
+     "view_text": "Balance transit and active transportation with road capacity projects"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "high",
+     "fit": "partial",
      "issue": "affordable-housing",
      "issue_name": "Affordable Housing",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Explicitly supports expanded tax incentives for affordable development. Does not address deed restrictions.",
      "order": 17,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "When it comes to affordable housing, we need to introduce more supply into this, expanding things like the Low-Income Housing Tax Credit to build more developments that help low-income individuals to have housing.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "PBS Utah",
+      "retrieved_at": "2026-12-20T20:06:09.255062Z",
+      "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+     },
+     "view": "affordable-housing.2",
+     "view_text": "Expand subsidies, deed restrictions, and incentives for affordable development"
     },
     {
      "confidence": null,
@@ -284,19 +324,23 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "local-economy-and-small-business",
      "issue_name": "Local Economy & Small Business",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports reducing regulatory barriers and strategic investment, alongside workforce training elsewhere in the questionnaire. Does not address municipal commercial districts specifically.",
      "order": 19,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "To start, there are three policies I want to advance: 1) making permanent the full expensing for business investment and R&D, 2) faster permitting and regulatory reform and 3) strategic investments in critical industries including but not limited to geothermal and nuclear energy, AI and unmanned systems, critical minerals and semiconductors.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Utah Chamber",
+      "retrieved_at": "2026-12-20T20:07:10.960309Z",
+      "url": "https://www.utchamber.com/blog/utah-congressional-district-1-candidates-weigh-in-on-issues-important-to-the-business-community/"
+     },
+     "view": "local-economy-and-small-business.2",
+     "view_text": "Reduce barriers and invest in commercial districts and workforce development"
     },
     {
      "confidence": null,

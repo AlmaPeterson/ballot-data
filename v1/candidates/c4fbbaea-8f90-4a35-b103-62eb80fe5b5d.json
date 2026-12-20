@@ -14,19 +14,23 @@
    "incumbent_status": "Challenger",
    "issues": [
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "taxes-and-wealth",
      "issue_name": "Taxes & Wealth",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports across-the-board rate reductions without specifying their magnitude or separate corporate rates.",
      "order": 1,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Simplify the tax code and lower rates across the board",
+     "review_status": "approved",
+     "source": {
+      "publisher": "The Full Record",
+      "retrieved_at": "2026-12-20T20:14:15.829370Z",
+      "url": "https://www.thefullrecord.org/guide/race/us-house-ut-1/jesse-west"
+     },
+     "view": "taxes-and-wealth.6",
+     "view_text": "Deep across-the-board income and corporate tax cuts to drive private investment"
     },
     {
      "confidence": null,
@@ -89,34 +93,42 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "high",
+     "fit": "full",
      "issue": "healthcare-system",
      "issue_name": "Healthcare System",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "His platform also supports reducing regulatory barriers to healthcare competition while retaining upfront pricing requirements.",
      "order": 6,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Let people buy health insurance across state lines.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "BallotReady",
+      "retrieved_at": "2026-12-20T20:14:18.429312Z",
+      "url": "https://www.ballotready.org/people/jesse-west"
+     },
+     "view": "healthcare-system.6",
+     "view_text": "Free-market healthcare allowing insurance sales across state lines and minimal regulations"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "criminal-justice-and-policing",
      "issue_name": "Criminal Justice & Policing",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports sentencing reform, prosecutorial accountability and rehabilitation. Mandatory body cameras and qualified immunity reform were not specified.",
      "order": 7,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "End mandatory minimums and restore judicial discretion.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "BallotReady",
+      "retrieved_at": "2026-12-20T20:14:18.429312Z",
+      "url": "https://www.ballotready.org/people/jesse-west"
+     },
+     "view": "criminal-justice-and-policing.3",
+     "view_text": "Strict federal oversight, mandatory body cameras, qualified immunity reform, and sentencing reductions"
     },
     {
      "confidence": null,
@@ -194,34 +206,42 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "growth-and-development",
      "issue_name": "Growth & Development",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "His Utah Chamber responses also favor clear permitting rules, firm deadlines and coordinated federal review. He does not specify a preferred municipal growth rate.",
      "order": 13,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Streamline permitting for renewable energy projects.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "BallotReady",
+      "retrieved_at": "2026-12-20T20:14:18.429312Z",
+      "url": "https://www.ballotready.org/people/jesse-west"
+     },
+     "view": "growth-and-development.4",
+     "view_text": "Support steady growth that meets a clear and consistent review process"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "water-and-infrastructure",
      "issue_name": "Water & Infrastructure",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Supports infrastructure improvements and federal assistance for conservation technology. He does not specify developer contributions or impact fees.",
      "order": 14,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "I support protecting Utah’s water rights while expanding voluntary conservation, water banking and infrastructure improvements.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "The Salt Lake Tribune",
+      "retrieved_at": "2026-12-20T20:06:41.060693Z",
+      "url": "https://www.sltrib.com/news/politics/2026/10/12/ben-mcadams-faces-riley-owen-three/"
+     },
+     "view": "water-and-infrastructure.3",
+     "view_text": "Coordinate public and developer investment for needed water and infrastructure upgrades"
     },
     {
      "confidence": null,
@@ -239,19 +259,23 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "transportation-and-traffic",
      "issue_name": "Transportation & Traffic",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Explicitly supports expanding public transportation. He does not specify road improvements or the relative priority of driving, cycling and walking.",
      "order": 16,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "For example, Utah should be able to open public bids for construction companies to expand public transportation options in the state.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Utah Chamber",
+      "retrieved_at": "2026-12-20T20:07:10.960309Z",
+      "url": "https://www.utchamber.com/blog/utah-congressional-district-1-candidates-weigh-in-on-issues-important-to-the-business-community/"
+     },
+     "view": "transportation-and-traffic.2",
+     "view_text": "Expand alternatives to driving while making targeted road improvements"
     },
     {
      "confidence": null,
@@ -299,19 +323,23 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "low",
+     "fit": "partial",
      "issue": "government-transparency",
      "issue_name": "Government Transparency",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "He raised disclosure of specific federal records and separately supported greater transparency in environmental permitting in his Utah Chamber response. No comprehensive open-records policy was found.",
      "order": 20,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Will they vote to show us the Epstein Files?",
+     "review_status": "approved",
+     "source": {
+      "publisher": "FOX 13 News Utah",
+      "retrieved_at": "2026-12-20T20:14:23.182963Z",
+      "url": "https://www.fox13now.com/news/politics/lots-of-common-ground-but-some-big-disagreements-in-utahs-1st-congressional-district-debate"
+     },
+     "view": "government-transparency.4",
+     "view_text": "Use existing open-records laws with targeted improvements"
     }
    ],
    "office": "U.S. House of Representatives",

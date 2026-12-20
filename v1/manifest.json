@@ -1,6 +1,6 @@
 {
  "counts": {
-  "approved_positions": 0,
+  "approved_positions": 60,
   "candidacies": 264,
   "candidates": 264,
   "districts": 510,
@@ -20,10 +20,10 @@
   "map_features": 510,
   "seats": 207,
   "seats_with_incumbent": 81,
-  "sources": 244
+  "sources": 273
  },
- "data_as_of": "2026-12-20T19:57:03.360205+00:00",
- "data_version": "20314a68220adede2364ea645f0de84e7f54e574908415dc19080df6370d32bf",
+ "data_as_of": "2026-12-20T20:42:15.185580+00:00",
+ "data_version": "21d0b03546a61f69e4b0001192ac6333604adbef6319020481ba651a57df4185",
  "files": [
   {
    "bytes": 6125,
@@ -436,9 +436,9 @@
    "sha256": "eb86f3702f164030be1758f6924a31d95cb8e708b4d8ceca954c603770358bd8"
   },
   {
-   "bytes": 8064,
+   "bytes": 20789,
    "path": "v1/candidates/4e3adb5d-266e-464d-b59c-a3b734fddf6d.json",
-   "sha256": "eb0cd354e3c68c256c44c9755eb47dd63f1cdae31e498cc850f920478cbe6b5b"
+   "sha256": "624551abacdc8e91f311c9ecddc91585d8651859ab5841bb092be508686afc25"
   },
   {
    "bytes": 8147,
@@ -531,9 +531,9 @@
    "sha256": "8e06a6b68a48c1013b7e1aeebfc876ab19d522b4887ef2f36ce854aa21a03f9d"
   },
   {
-   "bytes": 8192,
+   "bytes": 19365,
    "path": "v1/candidates/623eabfe-c1a2-4f55-b317-818214e330aa.json",
-   "sha256": "09778bad6dbda3b976717925b97f6f6a627fc7596ed65717dc3ee04c7a273753"
+   "sha256": "5f4f5ca773aed02066be16f4c8997527e1277c00b6ac5b8f77882aae97207e7d"
   },
   {
    "bytes": 8171,
@@ -876,9 +876,9 @@
    "sha256": "17d34698db1b22260875d670d3920a827396e48ddd2a33c1f236f6139748604b"
   },
   {
-   "bytes": 8064,
+   "bytes": 10707,
    "path": "v1/candidates/aff813b1-4988-4085-9bdc-7e8af301c2cd.json",
-   "sha256": "c8d2c5d138a5bb59e0186846c09d2762c61ba2c7b29e0fb4503c7ab504c3df63"
+   "sha256": "c1733b99947902d5cbeb130db3b66571b2857b2c02f7bc0ad151bdda6a4bc3a8"
   },
   {
    "bytes": 8164,
@@ -991,9 +991,9 @@
    "sha256": "1d48f840496d636b605dc278c11e6055ea2f4e8d1fa7ed257cbfe93743232301"
   },
   {
-   "bytes": 8085,
+   "bytes": 15611,
    "path": "v1/candidates/c100d62a-30a4-4a72-b97c-665ab7660a1c.json",
-   "sha256": "2f3f0de8bee87acff311ad85d621b9f39c1938d727b137889ae55fd3190a5a71"
+   "sha256": "76de7a7c5eaf781ccf276361fa8119026620572c972f80551e18f066d358fcf1"
   },
   {
    "bytes": 8183,
@@ -1036,9 +1036,9 @@
    "sha256": "5ee6b63ab6fccd385e4e9af2207d98d86068a52665b0c5feb1fb6e00b85e2911"
   },
   {
-   "bytes": 8085,
+   "bytes": 11859,
    "path": "v1/candidates/c4fbbaea-8f90-4a35-b103-62eb80fe5b5d.json",
-   "sha256": "a683d7a501ea5cc932a1357cf3811b46611a3aa8259c6912344d437e0fb1bb49"
+   "sha256": "9ae143052768cd3a1e2a1896afe4a0b6958550a7291d792ec3869601eac19623"
   },
   {
    "bytes": 8172,
@@ -1441,9 +1441,9 @@
    "sha256": "3a8f9754f1b810d6cf3d07963324bb0bb907775d62b34b68a943a219a9753c74"
   },
   {
-   "bytes": 87773,
+   "bytes": 97001,
    "path": "v1/sources.json",
-   "sha256": "afbc0dd49402b77ceac6919d1e5f1cda82220e0acc8d20bb0a1ccdd607d0f2d1"
+   "sha256": "155ae803c6ebc4ec166c50e19a64fb3b662b399671b9476b3c4a3fbd9a95cdbc"
   }
  ],
  "format": 1,
@@ -1451,10 +1451,24 @@
  "name": "Ballot Data static copy",
  "nonpartisan": "Facts only, each with a source. No recommendations, endorsements or rankings.",
  "publishers": [
+  "BallotReady",
+  "Ben McAdams for Congress (campaign website)",
+  "Deseret News",
+  "Elias Henry Montgomery campaign",
+  "FOX 13 News Utah",
   "Federal Election Commission",
+  "Friends of Ben McAdams",
+  "KSL.com",
+  "KUER",
+  "KUER 90.1",
+  "Millcreek Times",
+  "Office of U.S. Congressman Blake Moore",
   "Official city or county page",
   "Ogden City",
   "Ogden City (GIS)",
+  "PBS",
+  "PBS Utah",
+  "PoliticIt",
   "Provo City GIS (Council Districts service)",
   "Salt Lake City Corporation (Central GIS)",
   "Salt Lake County",
@@ -1463,9 +1477,14 @@
   "Salt Lake County Clerk (precinct layer)",
   "Salt Lake County Clerk (results published on electionresults.utah.gov)",
   "Salt Lake County Council",
+  "The Full Record",
+  "The Salt Lake Tribune",
+  "Utah Chamber",
   "Utah Geospatial Resource Center (UGRC)",
+  "Utah News Dispatch",
   "Utah Office of the Lieutenant Governor (electionresults.utah.gov)",
   "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "Utah Public Radio",
   "West Valley City"
  ],
  "sources_file": "v1/sources.json"
