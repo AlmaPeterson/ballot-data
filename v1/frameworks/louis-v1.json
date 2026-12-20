@@ -1,0 +1,850 @@
+{
+ "author": "Louis Peterson",
+ "id": "louis-v1",
+ "issue_count": 20,
+ "issues": [
+  {
+   "id": "taxes-and-wealth",
+   "name": "Taxes & Wealth",
+   "order": 1,
+   "views": [
+    {
+     "id": "taxes-and-wealth.1",
+     "order": 1,
+     "text": "Steep wealth taxes and high top income tax rates to heavily fund universal social programs"
+    },
+    {
+     "id": "taxes-and-wealth.2",
+     "order": 2,
+     "text": "Higher taxes on wealthy households and corporations to expand public services and reduce inequality"
+    },
+    {
+     "id": "taxes-and-wealth.3",
+     "order": 3,
+     "text": "Modest tax increases on top earners while lowering taxes for low-income workers"
+    },
+    {
+     "id": "taxes-and-wealth.4",
+     "order": 4,
+     "text": "Balanced tax code with targeted family credits and steady government spending"
+    },
+    {
+     "id": "taxes-and-wealth.5",
+     "order": 5,
+     "text": "Broad middle-class tax cuts paired with selective business incentives"
+    },
+    {
+     "id": "taxes-and-wealth.6",
+     "order": 6,
+     "text": "Deep across-the-board income and corporate tax cuts to drive private investment"
+    },
+    {
+     "id": "taxes-and-wealth.7",
+     "order": 7,
+     "text": "Flat tax rate or national sales tax only, eliminating progressive income brackets"
+    }
+   ]
+  },
+  {
+   "id": "gun-laws",
+   "name": "Gun Laws",
+   "order": 2,
+   "views": [
+    {
+     "id": "gun-laws.1",
+     "order": 1,
+     "text": "Complete ban on private gun ownership"
+    },
+    {
+     "id": "gun-laws.2",
+     "order": 2,
+     "text": "Firearms restricted strictly to military and law enforcement"
+    },
+    {
+     "id": "gun-laws.3",
+     "order": 3,
+     "text": "Heavy restrictions with strict permits, bans on semi-automatics, and mandatory buybacks"
+    },
+    {
+     "id": "gun-laws.4",
+     "order": 4,
+     "text": "Universal background checks, waiting periods, and licensing required for all purchases"
+    },
+    {
+     "id": "gun-laws.5",
+     "order": 5,
+     "text": "Background checks for commercial sales with standard concealed-carry permits"
+    },
+    {
+     "id": "gun-laws.6",
+     "order": 6,
+     "text": "Constitutional carry for any law-abiding U.S. citizen with minimal restrictions"
+    },
+    {
+     "id": "gun-laws.7",
+     "order": 7,
+     "text": "Unrestricted firearm ownership and carry for anybody with no government limits"
+    }
+   ]
+  },
+  {
+   "id": "climate-and-energy",
+   "name": "Climate & Energy",
+   "order": 3,
+   "views": [
+    {
+     "id": "climate-and-energy.1",
+     "order": 1,
+     "text": "Immediate ban on all fossil fuels with rapid government-led transition to 100% renewables"
+    },
+    {
+     "id": "climate-and-energy.2",
+     "order": 2,
+     "text": "Strict carbon caps, heavy emissions taxes, and rapid phase-out of coal and oil"
+    },
+    {
+     "id": "climate-and-energy.3",
+     "order": 3,
+     "text": "Major tax credits and subsidies for clean energy alongside stricter pollution limits"
+    },
+    {
+     "id": "climate-and-energy.4",
+     "order": 4,
+     "text": "Balanced mix of renewable energy, nuclear power, and natural gas to keep grids reliable"
+    },
+    {
+     "id": "climate-and-energy.5",
+     "order": 5,
+     "text": "Market-driven energy development with moderate environmental standards"
+    },
+    {
+     "id": "climate-and-energy.6",
+     "order": 6,
+     "text": "Maximize domestic oil, gas, and coal production while rolling back climate regulations"
+    },
+    {
+     "id": "climate-and-energy.7",
+     "order": 7,
+     "text": "Eliminate all environmental rules, emissions limits, and clean energy subsidies"
+    }
+   ]
+  },
+  {
+   "id": "border-and-immigration",
+   "name": "Border & Immigration",
+   "order": 4,
+   "views": [
+    {
+     "id": "border-and-immigration.1",
+     "order": 1,
+     "text": "Open borders allowing free movement for anyone without numerical limits"
+    },
+    {
+     "id": "border-and-immigration.2",
+     "order": 2,
+     "text": "Expanded visa pathways, streamlined asylum, and broad citizenship for undocumented residents"
+    },
+    {
+     "id": "border-and-immigration.3",
+     "order": 3,
+     "text": "Increased legal immigration caps paired with humanitarian protections and legal work permits"
+    },
+    {
+     "id": "border-and-immigration.4",
+     "order": 4,
+     "text": "Modernized border security paired with merit-based visas and targeted legal pathways"
+    },
+    {
+     "id": "border-and-immigration.5",
+     "order": 5,
+     "text": "Strict border enforcement and asylum limits while maintaining high-skilled worker visas"
+    },
+    {
+     "id": "border-and-immigration.6",
+     "order": 6,
+     "text": "Tightly restricted immigration limited to top-tier skilled workers alongside strict deportations"
+    },
+    {
+     "id": "border-and-immigration.7",
+     "order": 7,
+     "text": "Complete moratorium halting almost all new immigration and maximizing border barriers"
+    }
+   ]
+  },
+  {
+   "id": "school-choice",
+   "name": "School Choice",
+   "order": 5,
+   "views": [
+    {
+     "id": "school-choice.1",
+     "order": 1,
+     "text": "Invest heavily in traditional public schools only so every neighborhood kid gets a great education regardless of family income"
+    },
+    {
+     "id": "school-choice.2",
+     "order": 2,
+     "text": "Increase neighborhood public school funding while expanding public magnet and specialized programs"
+    },
+    {
+     "id": "school-choice.3",
+     "order": 3,
+     "text": "Strengthen public schools while allowing a capped number of publicly funded, independently run charter schools"
+    },
+    {
+     "id": "school-choice.4",
+     "order": 4,
+     "text": "Maintain core public school funding while expanding open enrollment and charter school options"
+    },
+    {
+     "id": "school-choice.5",
+     "order": 5,
+     "text": "Offer targeted school vouchers and Education Savings Accounts for low-income or special-needs families"
+    },
+    {
+     "id": "school-choice.6",
+     "order": 6,
+     "text": "Expand universal school vouchers so all families can use tax dollars for private, religious, or charter schools"
+    },
+    {
+     "id": "school-choice.7",
+     "order": 7,
+     "text": "Give parents full control of education tax dollars for any private, charter, or homeschool option with minimal state oversight"
+    }
+   ]
+  },
+  {
+   "id": "healthcare-system",
+   "name": "Healthcare System",
+   "order": 6,
+   "views": [
+    {
+     "id": "healthcare-system.1",
+     "order": 1,
+     "text": "Government-run universal healthcare eliminating all private insurance (Single-payer)"
+    },
+    {
+     "id": "healthcare-system.2",
+     "order": 2,
+     "text": "Universal public insurance option alongside heavily regulated supplemental private plans"
+    },
+    {
+     "id": "healthcare-system.3",
+     "order": 3,
+     "text": "Government-run public option competing directly with private insurance companies"
+    },
+    {
+     "id": "healthcare-system.4",
+     "order": 4,
+     "text": "Regulated private insurance market with pre-existing condition protections and income subsidies"
+    },
+    {
+     "id": "healthcare-system.5",
+     "order": 5,
+     "text": "Targeted subsidies and expanded Health Savings Accounts (HSAs) with fewer insurance mandates"
+    },
+    {
+     "id": "healthcare-system.6",
+     "order": 6,
+     "text": "Free-market healthcare allowing insurance sales across state lines and minimal regulations"
+    },
+    {
+     "id": "healthcare-system.7",
+     "order": 7,
+     "text": "Complete deregulation removing all government healthcare programs, subsidies, and mandates"
+    }
+   ]
+  },
+  {
+   "id": "criminal-justice-and-policing",
+   "name": "Criminal Justice & Policing",
+   "order": 7,
+   "views": [
+    {
+     "id": "criminal-justice-and-policing.1",
+     "order": 1,
+     "text": "Abolish traditional police forces and prisons, redirecting all funds to community care programs"
+    },
+    {
+     "id": "criminal-justice-and-policing.2",
+     "order": 2,
+     "text": "Significantly reduce police budgets, end cash bail, and shift funding to social services"
+    },
+    {
+     "id": "criminal-justice-and-policing.3",
+     "order": 3,
+     "text": "Strict federal oversight, mandatory body cameras, qualified immunity reform, and sentencing reductions"
+    },
+    {
+     "id": "criminal-justice-and-policing.4",
+     "order": 4,
+     "text": "Community policing partnerships paired with rehabilitation programs and standard law enforcement funding"
+    },
+    {
+     "id": "criminal-justice-and-policing.5",
+     "order": 5,
+     "text": "Increase police hiring and training while maintaining current sentencing laws"
+    },
+    {
+     "id": "criminal-justice-and-policing.6",
+     "order": 6,
+     "text": "Tough-on-crime policies with mandatory minimum sentences, expanded policing, and strict bail rules"
+    },
+    {
+     "id": "criminal-justice-and-policing.7",
+     "order": 7,
+     "text": "Maximum enforcement with expanded prison capacity, strict zero-tolerance laws, and broad police authority"
+    }
+   ]
+  },
+  {
+   "id": "minimum-wage-and-labor",
+   "name": "Minimum Wage & Labor",
+   "order": 8,
+   "views": [
+    {
+     "id": "minimum-wage-and-labor.1",
+     "order": 1,
+     "text": "High federal living wage indexed to inflation alongside strong union mandates and worker protections"
+    },
+    {
+     "id": "minimum-wage-and-labor.2",
+     "order": 2,
+     "text": "Substantial federal minimum wage increase with expanded paid family leave and collective bargaining rights"
+    },
+    {
+     "id": "minimum-wage-and-labor.3",
+     "order": 3,
+     "text": "Moderate federal minimum wage hike phased in over several years with small-business tax relief"
+    },
+    {
+     "id": "minimum-wage-and-labor.4",
+     "order": 4,
+     "text": "Keep a modest federal wage floor while letting states and cities set higher local rates"
+    },
+    {
+     "id": "minimum-wage-and-labor.5",
+     "order": 5,
+     "text": "Freeze the federal minimum wage and rely on tax credits like the Earned Income Tax Credit"
+    },
+    {
+     "id": "minimum-wage-and-labor.6",
+     "order": 6,
+     "text": "Lower regulatory barriers and restrict mandatory union dues (Right-to-Work laws) to boost hiring"
+    },
+    {
+     "id": "minimum-wage-and-labor.7",
+     "order": 7,
+     "text": "Abolish the federal minimum wage entirely so pay is set strictly by employer-worker negotiation"
+    }
+   ]
+  },
+  {
+   "id": "social-security-and-entitlements",
+   "name": "Social Security & Entitlements",
+   "order": 9,
+   "views": [
+    {
+     "id": "social-security-and-entitlements.1",
+     "order": 1,
+     "text": "Expand monthly benefits across the board by lifting the payroll tax cap on high earners"
+    },
+    {
+     "id": "social-security-and-entitlements.2",
+     "order": 2,
+     "text": "Increase benefits for low-income retirees while raising payroll taxes on upper-income brackets"
+    },
+    {
+     "id": "social-security-and-entitlements.3",
+     "order": 3,
+     "text": "Protect current benefit formulas and adjust payroll tax caps modestly to ensure long-term solvency"
+    },
+    {
+     "id": "social-security-and-entitlements.4",
+     "order": 4,
+     "text": "Maintain existing benefits through a mix of gradual retirement age adjustments and targeted revenue tweaks"
+    },
+    {
+     "id": "social-security-and-entitlements.5",
+     "order": 5,
+     "text": "Slow benefit growth for high-income retirees and tie cost-of-living adjustments to slower inflation indexes"
+    },
+    {
+     "id": "social-security-and-entitlements.6",
+     "order": 6,
+     "text": "Gradually raise the retirement age and allow workers to invest a portion in private retirement accounts"
+    },
+    {
+     "id": "social-security-and-entitlements.7",
+     "order": 7,
+     "text": "Transition away from government-run pensions toward fully privatized individual savings accounts"
+    }
+   ]
+  },
+  {
+   "id": "tech-and-social-media-regulation",
+   "name": "Tech & Social Media Regulation",
+   "order": 10,
+   "views": [
+    {
+     "id": "tech-and-social-media-regulation.1",
+     "order": 1,
+     "text": "Break up major tech monopolies, regulate algorithms as public utilities, and enforce strict speech rules"
+    },
+    {
+     "id": "tech-and-social-media-regulation.2",
+     "order": 2,
+     "text": "Strict federal privacy laws, algorithmic transparency mandates, and aggressive antitrust enforcement"
+    },
+    {
+     "id": "tech-and-social-media-regulation.3",
+     "order": 3,
+     "text": "Narrow Section 230 protections to hold platforms liable for harmful content and protect children online"
+    },
+    {
+     "id": "tech-and-social-media-regulation.4",
+     "order": 4,
+     "text": "Balanced federal data privacy standards while preserving basic platform immunity for user-generated content"
+    },
+    {
+     "id": "tech-and-social-media-regulation.5",
+     "order": 5,
+     "text": "Industry-led content moderation paired with light-touch consumer privacy disclosures"
+    },
+    {
+     "id": "tech-and-social-media-regulation.6",
+     "order": 6,
+     "text": "Prohibit government involvement in online speech moderation while minimizing antitrust intervention"
+    },
+    {
+     "id": "tech-and-social-media-regulation.7",
+     "order": 7,
+     "text": "Complete hands-off approach with zero federal regulation of algorithms, data, or platform policies"
+    }
+   ]
+  },
+  {
+   "id": "property-taxes-and-city-spending",
+   "name": "Property Taxes & City Spending",
+   "order": 11,
+   "views": [
+    {
+     "id": "property-taxes-and-city-spending.1",
+     "order": 1,
+     "text": "Raise taxes significantly and expand city programs and public services"
+    },
+    {
+     "id": "property-taxes-and-city-spending.2",
+     "order": 2,
+     "text": "Use modest tax increases for targeted service and infrastructure improvements"
+    },
+    {
+     "id": "property-taxes-and-city-spending.3",
+     "order": 3,
+     "text": "Maintain current tax levels while funding essential services efficiently"
+    },
+    {
+     "id": "property-taxes-and-city-spending.4",
+     "order": 4,
+     "text": "Balance tax rates and spending with limited increases and targeted savings"
+    },
+    {
+     "id": "property-taxes-and-city-spending.5",
+     "order": 5,
+     "text": "Keep tax increases very limited while prioritizing core services"
+    },
+    {
+     "id": "property-taxes-and-city-spending.6",
+     "order": 6,
+     "text": "Cut city spending and lower tax burdens wherever practical"
+    },
+    {
+     "id": "property-taxes-and-city-spending.7",
+     "order": 7,
+     "text": "Minimize taxes and government spending, even if service levels decline"
+    }
+   ]
+  },
+  {
+   "id": "housing-supply-and-density",
+   "name": "Housing Supply & Density",
+   "order": 12,
+   "views": [
+    {
+     "id": "housing-supply-and-density.1",
+     "order": 1,
+     "text": "Allow dense mixed-use development and apartments throughout the city"
+    },
+    {
+     "id": "housing-supply-and-density.2",
+     "order": 2,
+     "text": "Encourage high-density housing near centers and major transportation corridors"
+    },
+    {
+     "id": "housing-supply-and-density.3",
+     "order": 3,
+     "text": "Support a balanced mix of apartments, townhomes, and single-family housing"
+    },
+    {
+     "id": "housing-supply-and-density.4",
+     "order": 4,
+     "text": "Preserve most neighborhood character while allowing targeted infill"
+    },
+    {
+     "id": "housing-supply-and-density.5",
+     "order": 5,
+     "text": "Prefer limited infill and primarily low-density residential development"
+    },
+    {
+     "id": "housing-supply-and-density.6",
+     "order": 6,
+     "text": "Strictly limit higher-density housing and new apartment construction"
+    },
+    {
+     "id": "housing-supply-and-density.7",
+     "order": 7,
+     "text": "Protect existing low-density neighborhoods and oppose major density changes"
+    }
+   ]
+  },
+  {
+   "id": "growth-and-development",
+   "name": "Growth & Development",
+   "order": 13,
+   "views": [
+    {
+     "id": "growth-and-development.1",
+     "order": 1,
+     "text": "Use aggressive public planning and incentives to guide rapid, comprehensive growth"
+    },
+    {
+     "id": "growth-and-development.2",
+     "order": 2,
+     "text": "Proactively encourage mixed-use and commercial development in designated areas"
+    },
+    {
+     "id": "growth-and-development.3",
+     "order": 3,
+     "text": "Balance growth with infrastructure capacity and community consultation"
+    },
+    {
+     "id": "growth-and-development.4",
+     "order": 4,
+     "text": "Support steady growth that meets a clear and consistent review process"
+    },
+    {
+     "id": "growth-and-development.5",
+     "order": 5,
+     "text": "Slow major projects until infrastructure and neighborhood concerns are addressed"
+    },
+    {
+     "id": "growth-and-development.6",
+     "order": 6,
+     "text": "Strictly limit annexation and large-scale development"
+    },
+    {
+     "id": "growth-and-development.7",
+     "order": 7,
+     "text": "Preserve the existing scale of development and oppose major expansion"
+    }
+   ]
+  },
+  {
+   "id": "water-and-infrastructure",
+   "name": "Water & Infrastructure",
+   "order": 14,
+   "views": [
+    {
+     "id": "water-and-infrastructure.1",
+     "order": 1,
+     "text": "Lead major public investment and require developers to provide full infrastructure resources"
+    },
+    {
+     "id": "water-and-infrastructure.2",
+     "order": 2,
+     "text": "Expand utility capacity and require strong developer infrastructure contributions"
+    },
+    {
+     "id": "water-and-infrastructure.3",
+     "order": 3,
+     "text": "Coordinate public and developer investment for needed water and infrastructure upgrades"
+    },
+    {
+     "id": "water-and-infrastructure.4",
+     "order": 4,
+     "text": "Fund core infrastructure steadily while using targeted development fees"
+    },
+    {
+     "id": "water-and-infrastructure.5",
+     "order": 5,
+     "text": "Limit public spending and prioritize only essential infrastructure repairs"
+    },
+    {
+     "id": "water-and-infrastructure.6",
+     "order": 6,
+     "text": "Defer large projects and rely mostly on existing capacity"
+    },
+    {
+     "id": "water-and-infrastructure.7",
+     "order": 7,
+     "text": "Minimize public infrastructure investment and allow only private or essential emergency work"
+    }
+   ]
+  },
+  {
+   "id": "public-safety",
+   "name": "Public Safety",
+   "order": 15,
+   "views": [
+    {
+     "id": "public-safety.1",
+     "order": 1,
+     "text": "Shift substantial resources toward community services and non-police emergency response"
+    },
+    {
+     "id": "public-safety.2",
+     "order": 2,
+     "text": "Expand community policing and prevention while maintaining current public-safety staffing"
+    },
+    {
+     "id": "public-safety.3",
+     "order": 3,
+     "text": "Balance police, fire, EMS, and prevention programs with a mix of funding"
+    },
+    {
+     "id": "public-safety.4",
+     "order": 4,
+     "text": "Maintain established public-safety staffing and add targeted community partnerships"
+    },
+    {
+     "id": "public-safety.5",
+     "order": 5,
+     "text": "Increase police and fire staffing and strengthen enforcement"
+    },
+    {
+     "id": "public-safety.6",
+     "order": 6,
+     "text": "Prioritize expanded police, prosecution, and detention capacity"
+    },
+    {
+     "id": "public-safety.7",
+     "order": 7,
+     "text": "Use maximum enforcement and the largest practical public-safety budget"
+    }
+   ]
+  },
+  {
+   "id": "transportation-and-traffic",
+   "name": "Transportation & Traffic",
+   "order": 16,
+   "views": [
+    {
+     "id": "transportation-and-traffic.1",
+     "order": 1,
+     "text": "Prioritize transit, walking, cycling, and reduced vehicle dependence"
+    },
+    {
+     "id": "transportation-and-traffic.2",
+     "order": 2,
+     "text": "Expand alternatives to driving while making targeted road improvements"
+    },
+    {
+     "id": "transportation-and-traffic.3",
+     "order": 3,
+     "text": "Balance transit and active transportation with road capacity projects"
+    },
+    {
+     "id": "transportation-and-traffic.4",
+     "order": 4,
+     "text": "Maintain road capacity and use moderate improvements for safety and congestion"
+    },
+    {
+     "id": "transportation-and-traffic.5",
+     "order": 5,
+     "text": "Prioritize vehicle flow and road expansion over transit and active transportation"
+    },
+    {
+     "id": "transportation-and-traffic.6",
+     "order": 6,
+     "text": "Invest mainly in road capacity and park-and-ride access"
+    },
+    {
+     "id": "transportation-and-traffic.7",
+     "order": 7,
+     "text": "Keep transportation spending focused almost entirely on vehicle roads"
+    }
+   ]
+  },
+  {
+   "id": "affordable-housing",
+   "name": "Affordable Housing",
+   "order": 17,
+   "views": [
+    {
+     "id": "affordable-housing.1",
+     "order": 1,
+     "text": "Use major public funding and strong inclusionary requirements for affordable housing"
+    },
+    {
+     "id": "affordable-housing.2",
+     "order": 2,
+     "text": "Expand subsidies, deed restrictions, and incentives for affordable development"
+    },
+    {
+     "id": "affordable-housing.3",
+     "order": 3,
+     "text": "Combine modest public funding with targeted developer incentives"
+    },
+    {
+     "id": "affordable-housing.4",
+     "order": 4,
+     "text": "Support limited assistance and preserve flexible market-based housing options"
+    },
+    {
+     "id": "affordable-housing.5",
+     "order": 5,
+     "text": "Use private incentives and minimal public spending for affordability"
+    },
+    {
+     "id": "affordable-housing.6",
+     "order": 6,
+     "text": "Avoid direct public housing programs and rely primarily on the private market"
+    },
+    {
+     "id": "affordable-housing.7",
+     "order": 7,
+     "text": "Oppose local affordability mandates and public housing subsidies"
+    }
+   ]
+  },
+  {
+   "id": "parks-and-recreation",
+   "name": "Parks & Recreation",
+   "order": 18,
+   "views": [
+    {
+     "id": "parks-and-recreation.1",
+     "order": 1,
+     "text": "Make parks and recreation a major public priority with large new investment"
+    },
+    {
+     "id": "parks-and-recreation.2",
+     "order": 2,
+     "text": "Expand parks, trails, facilities, and youth programs through sustained funding"
+    },
+    {
+     "id": "parks-and-recreation.3",
+     "order": 3,
+     "text": "Maintain and improve existing amenities with selective new projects"
+    },
+    {
+     "id": "parks-and-recreation.4",
+     "order": 4,
+     "text": "Fund essential maintenance and modest improvements"
+    },
+    {
+     "id": "parks-and-recreation.5",
+     "order": 5,
+     "text": "Limit new projects and emphasize volunteer or private support"
+    },
+    {
+     "id": "parks-and-recreation.6",
+     "order": 6,
+     "text": "Reduce recreation spending and defer most capital projects"
+    },
+    {
+     "id": "parks-and-recreation.7",
+     "order": 7,
+     "text": "Minimize public recreation investment and rely on private alternatives"
+    }
+   ]
+  },
+  {
+   "id": "local-economy-and-small-business",
+   "name": "Local Economy & Small Business",
+   "order": 19,
+   "views": [
+    {
+     "id": "local-economy-and-small-business.1",
+     "order": 1,
+     "text": "Provide extensive public support, incentives, and direct assistance for local businesses"
+    },
+    {
+     "id": "local-economy-and-small-business.2",
+     "order": 2,
+     "text": "Reduce barriers and invest in commercial districts and workforce development"
+    },
+    {
+     "id": "local-economy-and-small-business.3",
+     "order": 3,
+     "text": "Balance targeted incentives with competitive and consistent permitting"
+    },
+    {
+     "id": "local-economy-and-small-business.4",
+     "order": 4,
+     "text": "Maintain moderate regulation and improve customer-service efficiency"
+    },
+    {
+     "id": "local-economy-and-small-business.5",
+     "order": 5,
+     "text": "Cut fees and red tape while limiting public incentives"
+    },
+    {
+     "id": "local-economy-and-small-business.6",
+     "order": 6,
+     "text": "Minimize city intervention and rely almost entirely on private investment"
+    },
+    {
+     "id": "local-economy-and-small-business.7",
+     "order": 7,
+     "text": "Remove most local business regulations and public economic-development support"
+    }
+   ]
+  },
+  {
+   "id": "government-transparency",
+   "name": "Government Transparency",
+   "order": 20,
+   "views": [
+    {
+     "id": "government-transparency.1",
+     "order": 1,
+     "text": "Provide extensive real-time disclosure and direct public participation in all major decisions"
+    },
+    {
+     "id": "government-transparency.2",
+     "order": 2,
+     "text": "Publish detailed records, independent audits, and accessible budget hearings"
+    },
+    {
+     "id": "government-transparency.3",
+     "order": 3,
+     "text": "Maintain strong public notice and expand clear online access to information"
+    },
+    {
+     "id": "government-transparency.4",
+     "order": 4,
+     "text": "Use existing open-records laws with targeted improvements"
+    },
+    {
+     "id": "government-transparency.5",
+     "order": 5,
+     "text": "Limit disclosure efforts to required reports and standard public notices"
+    },
+    {
+     "id": "government-transparency.6",
+     "order": 6,
+     "text": "Restrict detailed data release and reduce public-facing administrative costs"
+    },
+    {
+     "id": "government-transparency.7",
+     "order": 7,
+     "text": "Minimize public access to records and deliberations beyond legal requirements"
+    }
+   ]
+  }
+ ],
+ "name": "Louis Peterson issue list, version 1",
+ "notes": "Fixed list (decision 007). Each issue: 7 ordered views plus No Info (no_info is implicit, not a view). Users weight each view with a -5..+5 slider in the client app; the API never stores those weights.",
+ "version": 1
+}

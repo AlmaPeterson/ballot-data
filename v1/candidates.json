@@ -1,0 +1,5748 @@
+[
+ {
+  "ballot_verified": true,
+  "candidate_id": "f98b2884-8194-4280-9059-7342eabc7be0",
+  "candidate_name": "Abigail Treasure",
+  "district_id": "85a2debe-d3ea-4ae0-821f-d990e23176cc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.192954Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.192954Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H16-Abigail-Treasure.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8e425e3b-be97-471a-a72a-2c756dc1abb5",
+  "candidate_name": "Aileen Hampton",
+  "district_id": "fde84c47-8d62-4c74-ad23-62f46870e8a0",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.371944Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.371944Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H32-Aileen-Hampton.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "44c4d71a-4a70-406d-a782-95dd6d2de3a3",
+  "candidate_name": "Alan Jimenez",
+  "district_id": "b5a15865-9b10-43d1-9b10-ea51838662f7",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.669176Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.669176Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-61-Alan-Jimenez.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b7679866-e364-415d-a204-3f7a9dbae918",
+  "candidate_name": "Alan Wessman",
+  "district_id": "e25389d5-56b1-4624-ac30-b831f033be52",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Unaffiliated",
+  "retrieved_at": "2026-12-19T07:49:21.709304Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.709304Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/08/H64-Alan-Wessman.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "bc9bd0f6-63ec-4e0c-a9f8-ceaa2db6285d",
+  "candidate_name": "Andrew Stoddard",
+  "district_id": "6db4fe03-d30b-4f33-8393-8f3213159af6",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.446752Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.446752Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H40-Andrew-Stoddard.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "0ea91d86-54ad-4d55-874c-4be344eebb0b",
+  "candidate_name": "Angela Choberka",
+  "district_id": "f331356a-5f28-422c-8d2c-b77d65db7728",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.890543Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.890543Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H9-Angela-Choberka.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "7a0d7948-d909-4bef-8521-032a4fdaa0a1",
+  "candidate_name": "Angela Romero",
+  "district_id": "f590c9e5-72f1-4315-b791-489e41a74649",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.293690Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.293690Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H25-Angela-Romero.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "e837eee2-0c1f-4ccc-8830-94d8bb9944f6",
+  "candidate_name": "Anita Dalrymple",
+  "district_id": "22ae38d2-43fe-44f9-9cb5-8d159984c5c9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.322296Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.322296Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H28-Anita-Dalrymple.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "99b5bc71-4394-4a89-aba5-0bc985b107cb",
+  "candidate_name": "Anna Graff",
+  "district_id": "7c41113c-acde-4dab-8fc1-1c6c8cdb730f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.144315Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.144315Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H12-Anna-Graff.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "852c0dbb-e6cd-48b5-92a1-e0f0e9397ce2",
+  "candidate_name": "Anna Reeves",
+  "district_id": "4b6a6dbb-d88e-4361-8872-8fefe771fb90",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.385625Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.385625Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H33-Anna-Reeves.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5893912a-ec48-4ba6-b711-74ff392682ea",
+  "candidate_name": "Anne Berbert",
+  "district_id": "29290e8b-35d3-42b3-8096-d86118d5aaeb",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.182079Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.182079Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H15-Anne-Berbert.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "52a882a9-0e79-453d-82f4-5150380170ba",
+  "candidate_name": "Anthony Loubet",
+  "district_id": "1ce4d2be-afbc-4e20-aaf1-8c79a503721a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.306717Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.306717Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H27-Anthony-Loubet.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "24369f3f-b5b4-4445-ad41-c03aff46bce2",
+  "candidate_name": "April A Pinkston",
+  "district_id": "6a55e4bc-41f6-4cc1-9386-2af6137b92ac",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.830609Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.830609Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H72-April-Pinkston.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c381c03a-d7ba-4b16-913e-4ee951677fc5",
+  "candidate_name": "Ariel Defay",
+  "district_id": "29290e8b-35d3-42b3-8096-d86118d5aaeb",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.187682Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.187682Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H15-Ariel-Defay.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "a3453027-5d40-4f73-88aa-5a61092e1036",
+  "candidate_name": "Ashlee Matthews",
+  "district_id": "27cddf7b-0659-432d-9cb4-847e25196cca",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.412034Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.412034Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H37-Ashlee-Matthews.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "25fc2e61-fec8-42d5-b810-d469175b2238",
+  "candidate_name": "Barbara J. Haggerty",
+  "district_id": "b4c1027e-0bbf-4e5c-b868-a1112e64da9f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.236569Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.236569Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H2-Barbara-Haggerty.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "006c0d6a-dd1d-45cb-a313-aa0f9c78d402",
+  "candidate_name": "Benyde Walker",
+  "district_id": "e5efd172-18aa-4a36-9fde-29636886bbe2",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.520108Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.520108Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H48-Benyde-Walker.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "0c07bea8-988d-4fd0-abb7-3456d4e35d21",
+  "candidate_name": "Bianca Mittendorf",
+  "district_id": "943cb7c9-b247-4993-9877-22ec56b96260",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.780805Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.780805Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H7-Bianca-Mittendorf.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8eb21cc6-158c-409f-b5ae-42ed7a5aa811",
+  "candidate_name": "Blake Townsend",
+  "district_id": "693a41ff-c7c9-4e77-aa1e-588eb968f085",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.408070Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.408070Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/08/H36-Blake-Townsend.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4d14d148-2b0f-4545-ab65-c1d0724cd496",
+  "candidate_name": "Bob J Stevenson",
+  "district_id": "85a2debe-d3ea-4ae0-821f-d990e23176cc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.198031Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.198031Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H16-Bob-J-Stevenson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d44bdfac-54c3-43b2-b370-d55ad5de8b03",
+  "candidate_name": "Braeden J. Oswald",
+  "district_id": "6013fae6-efef-457c-aef0-f601a924e381",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.284866Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.284866Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H24-Braeden-J.-Oswald.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "0bcbf00d-aff8-4439-b67a-27cb42709caa",
+  "candidate_name": "Brandon Young",
+  "district_id": "99f3b0d3-0a29-4dc6-9ad6-fcb670c7b7b3",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.176807Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.176807Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H14-Brandon-Young.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "07854897-d4d8-4b65-bf4d-6d1f46b19233",
+  "candidate_name": "Braxten Rutherford",
+  "district_id": "d0eb61cf-2a5c-4f72-b49d-d93a93783661",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.505932Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.505932Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H46-Braxten-Rutherford.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "33f66a03-f046-48f0-abe6-ce6fb0a03806",
+  "candidate_name": "Breanne Mashek",
+  "district_id": "e2aa1039-4aa7-4ea9-bc25-e842cf8f9e1a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.732364Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.732364Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H66-Breanne-Mashek.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b0659666-cb13-4c7f-9b11-eec2d2354fd2",
+  "candidate_name": "Brett Nielsen",
+  "district_id": "524ed877-341e-4c8e-8693-fd0b18e6b670",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.558981Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.558981Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H51-Brett-Nielsen.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8ff34c9c-8d34-46c4-902f-6ce7906f2b27",
+  "candidate_name": "Cabot W Nelson",
+  "district_id": "4b0ded8e-7f2a-4438-ad21-5dec3122eaf4",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.265269Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.265269Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H23-Cabot-W-Nelson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "74410ba9-c364-4fb5-b0b9-10ef29f25e6b",
+  "candidate_name": "Cal Roberts",
+  "district_id": "d0eb61cf-2a5c-4f72-b49d-d93a93783661",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.510881Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.510881Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H46-Cal-Roberts.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b544ac89-6bfc-4fb3-9215-69ea860a52e9",
+  "candidate_name": "Candice B. Pierucci",
+  "district_id": "74f93ccb-1ec3-44af-be0e-f704f06f9f47",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.534198Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.534198Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H49-Candice-B.-Pierucci.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "53fc10e8-9e51-4d94-869a-96f135bb73bc",
+  "candidate_name": "Carl Ingwell",
+  "district_id": "89f6859d-fc3d-4643-9347-8c6d5f745a08",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.743151Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.743151Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H67-Carl-Ingwell.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8f623c14-827c-4782-8dda-34b98bb4d051",
+  "candidate_name": "Carl R. Albrecht",
+  "district_id": "900ec837-3910-41cd-b21a-c23f0ede0a41",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.794060Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.794060Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H70-Carl-Albrecht.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5c469782-1c0e-4add-99f2-bed2107b391c",
+  "candidate_name": "Casey Saxton",
+  "district_id": "27cddf7b-0659-432d-9cb4-847e25196cca",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.415980Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.415980Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H37-Casey-Saxton.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b457a2f2-c508-4fa0-96a1-dbde9dcfba4f",
+  "candidate_name": "Casey Snider",
+  "district_id": "757fe673-42e1-40ef-933c-5a90b81736cc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.541777Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.541777Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H5-Casey-Snider.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c1fda8d1-21ec-4c0b-b148-fee249a87579",
+  "candidate_name": "Celeste T. Johnson",
+  "district_id": "c0d9ffc7-d966-4125-8fa9-d085e9a5627a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.634701Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.634701Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H59-Celeste-T.-Johnson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "fed595bc-2fa3-4951-88f9-f8ee5be883ba",
+  "candidate_name": "Char Varga",
+  "district_id": "44b7f1d3-e421-4a9e-af36-ee27f70a60e8",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.256325Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.256325Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H22-Char-Varga.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "3348588a-3b73-4abc-8ed7-709a3e68545b",
+  "candidate_name": "Chris McConnehey",
+  "district_id": "bc516a61-24c4-4eb3-af55-b2eb674b025b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.425007Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.425007Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H38-Chris-McConnehey.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "eb17eb0b-ad97-42d9-89f2-76fc972ee61c",
+  "candidate_name": "Chris Reid",
+  "district_id": "153f4273-5d7b-4373-814d-dac0d0c2224b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.122345Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.122345Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H1-Chris-Reid.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "646b7b1a-82cd-4b4e-8a4d-de4084f898b3",
+  "candidate_name": "Clint Okerlund",
+  "district_id": "d742f9b5-2d04-46fb-b59b-4b3a0af95543",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.463125Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.463125Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H42-Clint-Okerlund.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9b413320-6ff5-4337-9adc-b8374119ec9c",
+  "candidate_name": "Colin W. Jack",
+  "district_id": "d8c09629-2638-4af8-a8ef-79c3a7802bd0",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.844962Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.844962Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H73-Colin-Jack.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "37e97511-b26a-4cd1-93b9-ee17c75811ab",
+  "candidate_name": "Cory Maloy",
+  "district_id": "3f2e96ea-c972-471a-92a6-98b4d82fcf43",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.568931Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.568931Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H52-Cory-Maloy.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "a1f3e2f3-ee08-48d3-8184-35617c784d79",
+  "candidate_name": "Darren Croft",
+  "district_id": "cef7ea6e-4226-454b-bd50-35a98f7310de",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.452108Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.452108Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H41-Darren-Croft.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "dc057419-2c6b-4f76-a067-ed7c2f49fb7a",
+  "candidate_name": "Dave Calder",
+  "district_id": "866726d3-7e7e-4f44-8674-e174ff23cffc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.140290Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.140290Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H11-Dave-Calder.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "09801ad6-658f-45e3-8078-8be07012a677",
+  "candidate_name": "Dave Parke",
+  "district_id": "94b0ab54-0ff5-4e0f-9007-92be33e91b1f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.353714Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.353714Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H30-Dave-Parke.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "6ee9ff93-c3c2-4478-bd42-d0d5d128a248",
+  "candidate_name": "David Chappell",
+  "district_id": "1e47021f-167d-49aa-82f5-9c1fba141ce4",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.686677Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.686677Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H62-David-Chappell.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4a956582-ac64-49cf-9027-b79461576c96",
+  "candidate_name": "David Shallenberger",
+  "district_id": "4882fa46-64ff-49a0-9dba-73b719d9054d",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.624931Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.624931Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H58-David-Shallenberger.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b281eecd-a1b4-40e4-b1a5-d54884a89880",
+  "candidate_name": "Doug Owens",
+  "district_id": "4b6a6dbb-d88e-4361-8872-8fefe771fb90",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.381221Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.381221Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H33-Doug-Owens.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5abd50ff-c92e-4c49-b818-ab9ddfb79c77",
+  "candidate_name": "Doug Welton",
+  "district_id": "94768cd3-df61-4fa9-b416-e4857977e6c1",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.720918Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.720918Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H65-Doug-Welton.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d98015fa-8a4e-47be-864c-330e07a6a2ab",
+  "candidate_name": "Drew Howells",
+  "district_id": "626bbe26-93a9-4af4-801a-f144e7185344",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.429340Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.429340Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H39-Drew-Howells.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "37878511-defa-4814-b9ef-4859178b582f",
+  "candidate_name": "Eric Last",
+  "district_id": "07a672fa-b67d-4c85-9a83-192c74f6fcf8",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.207847Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.207847Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H17-Eric-Last.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f06032c9-1fd7-487c-90a7-5bbde2b5b6d7",
+  "candidate_name": "Erik R. Craythorne",
+  "district_id": "82846ba9-8d8a-4906-829b-2481a69a7b6e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.153674Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.153674Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Erik-R.-Craythorne.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "daac90e3-0a9e-4a19-b418-8945f5d5d92c",
+  "candidate_name": "Eva M Weldon",
+  "district_id": "6a55e4bc-41f6-4cc1-9386-2af6137b92ac",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.825496Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.825496Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H72-Eva-M-Weldon.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "14cd1fac-7d72-4d41-a845-07860ab4be57",
+  "candidate_name": "Franklin D. Robinson",
+  "district_id": "4b0ded8e-7f2a-4438-ad21-5dec3122eaf4",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.270219Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.270219Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H23-Franklin-D.-Robinson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2596b02f-d805-44b7-b361-34ce0a0edebe",
+  "candidate_name": "Glenn D Webb",
+  "district_id": "d8c09629-2638-4af8-a8ef-79c3a7802bd0",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.839710Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.839710Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H73-Glenn-D-Webb.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "48306813-4c48-466d-a30a-17963b9a0ab7",
+  "candidate_name": "Grant Amjad Miller",
+  "district_id": "6013fae6-efef-457c-aef0-f601a924e381",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.280244Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.280244Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H24-Grant-Amjad-Miller.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "46b4fa04-d4c0-4846-9df1-9578890a3bac",
+  "candidate_name": "Grant Pace",
+  "district_id": "2f4e7b38-3df0-4333-baaa-fc597970e580",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.656943Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.656943Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H60-Grant-Pace-.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ce5dc2e4-21da-4667-bd65-cd4895c1f5b8",
+  "candidate_name": "Hoang Nguyen",
+  "district_id": "4b0ded8e-7f2a-4438-ad21-5dec3122eaf4",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.275411Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.275411Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H23-Hoang-Nguyen.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "fba1b2ea-4b5c-4cef-9c2e-d58d9a9cb90d",
+  "candidate_name": "Iva Williams",
+  "district_id": "d742f9b5-2d04-46fb-b59b-4b3a0af95543",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.468446Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.468446Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H42-Iva-Williams.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f698588f-b83e-4887-9c75-44cd8f217d3c",
+  "candidate_name": "Jackie Larson",
+  "district_id": "e25389d5-56b1-4624-ac30-b831f033be52",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.715082Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.715082Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H64-Jackie-Larson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5dcc844d-8c13-4309-a73b-095e64db65a6",
+  "candidate_name": "Jake Fitisemanu",
+  "district_id": "94b0ab54-0ff5-4e0f-9007-92be33e91b1f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.358655Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.358655Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H30-Jake-Fitisemanu.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "92612622-80ec-4ce6-91a0-39b25451afe4",
+  "candidate_name": "Jake Hunsaker",
+  "district_id": "e5efd172-18aa-4a36-9fde-29636886bbe2",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.525208Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.525208Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H48-Jake-Hunsaker.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d000a692-cf7c-436f-9dfc-126037b90729",
+  "candidate_name": "Jake Sawyer",
+  "district_id": "f331356a-5f28-422c-8d2c-b77d65db7728",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.885821Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.885821Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H9-Jake-Sawyer.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4e89c999-5ade-4bed-b3ca-94e8873e3c0b",
+  "candidate_name": "James Rich",
+  "district_id": "82c093c3-e8ba-4738-ba84-e814f214f856",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.645261Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.645261Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H6-James-Rich.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "22a86ac3-1277-4714-ba48-46851f2e5767",
+  "candidate_name": "Jason B Kyle",
+  "district_id": "4e5565a7-c790-4737-a1d5-45bc15d73441",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.880932Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.880932Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H8-Jason-B-Kyle.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "e9136c9b-8e4d-494a-b2a4-6eae31d38625",
+  "candidate_name": "Jason E. Thompson",
+  "district_id": "e0475ec5-954a-4319-ab78-c0bcbe48a2b2",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.344986Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.344986Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H3-Jason-E.-Thompson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "39625a85-53ae-4220-9d8d-065f556c8d7c",
+  "candidate_name": "Jason O’dell",
+  "district_id": "153f4273-5d7b-4373-814d-dac0d0c2224b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.113009Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.113009Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H1-Jason-ODell.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "abf01c8f-da2f-4e8e-8cf1-2abcc5eda3e6",
+  "candidate_name": "Jeffrey Anderson",
+  "district_id": "82846ba9-8d8a-4906-829b-2481a69a7b6e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.159620Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.159620Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Jeffrey-Anderson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "1f98c8a3-e867-4209-89bd-46ba6d4a8c63",
+  "candidate_name": "Jeffrey N Lipe",
+  "district_id": "fed261c2-0055-4d70-bc4e-3e930b35045b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.854143Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.854143Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H74-Jeffrey-N-Lipe.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5930b143-6748-40c4-82d7-8aaab07d91c2",
+  "candidate_name": "Jen Dailey-Provost",
+  "district_id": "44b7f1d3-e421-4a9e-af36-ee27f70a60e8",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.260263Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.260263Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H22-Jen-Dailey-Provost.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "bd930469-2e9e-4f3d-9d78-913149c2fed5",
+  "candidate_name": "Jennifer K Doud",
+  "district_id": "b5a15865-9b10-43d1-9b10-ea51838662f7",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.675157Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.675157Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H61-Jennifer-K-Doud.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d23dbd1c-cb37-4574-9068-767890650df6",
+  "candidate_name": "Jess Birtcher",
+  "district_id": "aa7c9828-de35-408b-9309-8e60b3bbfdea",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.483395Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.483395Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H44-Jess-Birtcher.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9fcec759-9f45-4b72-b88b-780eba7d09ae",
+  "candidate_name": "Jim Alvey",
+  "district_id": "9d9205bd-840a-4255-b4e7-802d9f07a9cc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.131911Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.131911Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H10-Jim-Alvey.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "497835f0-27b7-40f3-9905-f24076e6f009",
+  "candidate_name": "Jim Dunnigan",
+  "district_id": "693a41ff-c7c9-4e77-aa1e-588eb968f085",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.404026Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.404026Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H36-Jim-Dunnigan.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "21643adf-9f8b-461f-9685-5694b70681fc",
+  "candidate_name": "John Arthur",
+  "district_id": "cef7ea6e-4226-454b-bd50-35a98f7310de",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.457551Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.457551Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H41-John-Arthur.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9a9f49d1-c7fc-4ff0-b8c0-66b80a7a595e",
+  "candidate_name": "John Boyd",
+  "district_id": "c137fc90-7ba4-40ab-b9a5-f44dde48ffaf",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.583260Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.583260Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H53-John-Boyd.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4c1d27f5-1937-43cd-9dd3-001dfef1034d",
+  "candidate_name": "John Taylor",
+  "district_id": "99f3b0d3-0a29-4dc6-9ad6-fcb670c7b7b3",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.171254Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.171254Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H14-John-Taylor.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "499287b9-f17a-469b-9a56-1cdc63c4a764",
+  "candidate_name": "Jon Hawkins",
+  "district_id": "d2277b14-f107-4ef3-ad3d-dd68e0b8bf3e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.604741Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.604741Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H55-Jon-Hawkins.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f6bab20f-13c2-48da-a68a-3e0671de136a",
+  "candidate_name": "Jonathan Garrard",
+  "district_id": "5b89ca4f-49ee-42a6-98f9-c2c850ae9a81",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.340224Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.340224Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Jonathan-Garrard.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "a6389e2e-3821-437d-85e8-dcf34156bcc1",
+  "candidate_name": "Jordan Teuscher",
+  "district_id": "aa7c9828-de35-408b-9309-8e60b3bbfdea",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.489196Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.489196Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H44-Jordan-Teuscher.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c2d0225a-e75b-465d-af65-abd3f30e7a3f",
+  "candidate_name": "Joseph Elison",
+  "district_id": "6a55e4bc-41f6-4cc1-9386-2af6137b92ac",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.835418Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.835418Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H72-Joseph-Elison.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c4e7f765-873b-41dc-b4df-b6e2662edfa1",
+  "candidate_name": "Jr Bird",
+  "district_id": "89f6859d-fc3d-4643-9347-8c6d5f745a08",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.748471Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.748471Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H67-JR-Bird.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "41d9279e-dfaa-48b9-8194-b1bef5def23e",
+  "candidate_name": "Julie Jackson",
+  "district_id": "4f20c418-e659-4842-917d-891c931ff05b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.390446Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.390446Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H34-Julie-Jackson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9cf3fd73-3436-4142-9adb-dc909c795db5",
+  "candidate_name": "Julie Smith",
+  "district_id": "87c2d4d9-9b6b-4bb9-9565-ddcc6c687519",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.703222Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.703222Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H63-Julie-Smith.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c89dcc15-1f60-433a-84b0-d48648e49d8d",
+  "candidate_name": "Karli Black",
+  "district_id": "4882fa46-64ff-49a0-9dba-73b719d9054d",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.629846Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.629846Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H58-Karli-Black.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "918a8f85-c96c-4643-b49f-d915e22e8493",
+  "candidate_name": "Katy Hall",
+  "district_id": "866726d3-7e7e-4f44-8674-e174ff23cffc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.136457Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.136457Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H11-Katy-Hall.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "1b34081b-8ecc-4457-bf4f-bd141438bf59",
+  "candidate_name": "Kay J. Christofferson",
+  "district_id": "c137fc90-7ba4-40ab-b9a5-f44dde48ffaf",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.578627Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.578627Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H53-Kay-J.-Christofferson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ed1fa562-5de7-4820-825f-1998ffebbd2a",
+  "candidate_name": "Ken Ivory",
+  "district_id": "626bbe26-93a9-4af4-801a-f144e7185344",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.433748Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.433748Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H39-Ken-Ivory.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "26c01257-1d91-4e40-b9c5-08d4f317a9bc",
+  "candidate_name": "Kendra Penry",
+  "district_id": "757fe673-42e1-40ef-933c-5a90b81736cc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.538182Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.538182Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H5-Kendra-Penry-1.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c8083af0-210a-4759-9b6d-58fc37e3a098",
+  "candidate_name": "Kevin R Slater",
+  "district_id": "c137fc90-7ba4-40ab-b9a5-f44dde48ffaf",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.574154Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.574154Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H53-Kevin-R-Slater.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "be2b3728-4936-4e2d-9cbd-8c81684df703",
+  "candidate_name": "Kim James",
+  "district_id": "4e5565a7-c790-4737-a1d5-45bc15d73441",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.870423Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.870423Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H8-Kim-James.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b92534af-826b-4b0a-b104-75fb50801ee2",
+  "candidate_name": "Kristen S. Chevrier",
+  "district_id": "85003a3f-bda7-4392-bd86-2fee44ef9f22",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.592207Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.592207Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H54-Kristen-S.-Chevrier.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "aefde7f9-5cb4-4120-b860-05f5131e744e",
+  "candidate_name": "Kristin Meyer",
+  "district_id": "6e82d01a-1ddf-4419-b15b-eab16d853452",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.549942Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.549942Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H50-Kristin-Meyer.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c0e8137d-1dfc-49ce-917b-b0c9cad171a1",
+  "candidate_name": "Kristina Robinson",
+  "district_id": "85003a3f-bda7-4392-bd86-2fee44ef9f22",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.587265Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.587265Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-54-Kristina-Robinson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "157c1c72-8e4d-4319-8a01-56347246caca",
+  "candidate_name": "Leah Hansen",
+  "district_id": "524ed877-341e-4c8e-8693-fd0b18e6b670",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.554580Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.554580Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H51-Leah-Hansen.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "a2161fd3-2b24-4d02-a951-d81e51e239a4",
+  "candidate_name": "Libby Shelton",
+  "district_id": "4e5565a7-c790-4737-a1d5-45bc15d73441",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.875935Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.875935Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-8-Libby-Shelton.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "a7a668cd-7262-4559-89f6-3be886d20587",
+  "candidate_name": "Lili Bitner",
+  "district_id": "07a672fa-b67d-4c85-9a83-192c74f6fcf8",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.202320Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.202320Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-17-Lilian-Bitner.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "e64c45e7-a349-4b54-91a3-bb41ce6a7748",
+  "candidate_name": "Lillian Bowles",
+  "district_id": "74f93ccb-1ec3-44af-be0e-f704f06f9f47",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.530285Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.530285Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H49-Lillian-Bowles.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "af2bfe32-ead1-411e-9d88-da9c8c83057a",
+  "candidate_name": "Lisa Shepherd",
+  "district_id": "b5a15865-9b10-43d1-9b10-ea51838662f7",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.662906Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.662906Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H61-Lisa-Shepherd.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "223e6665-72fa-40bc-b12e-597469a6c30e",
+  "candidate_name": "Liz Oates",
+  "district_id": "1ce4d2be-afbc-4e20-aaf1-8c79a503721a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.310989Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.310989Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H27-Liz-Oates.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ca7dc251-07c3-47ad-886a-3bf51d722907",
+  "candidate_name": "Logan J. Monson",
+  "district_id": "27220e40-3902-477d-b5ee-b6266cc19a67",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.774824Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.774824Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H69-Logan-J.-Monson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "43f94c25-7654-4d20-bc65-396ab9b6fbe9",
+  "candidate_name": "Luke Searle",
+  "district_id": "c0d9ffc7-d966-4125-8fa9-d085e9a5627a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.639820Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.639820Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H59-Luke-Searle.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "99a73ff4-04bd-4d78-adac-ec48304006ee",
+  "candidate_name": "Mark A. Strong",
+  "district_id": "f40f4a4c-9ac9-467d-a59d-10169a7af7fc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.515098Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.515098Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H47-Mark-A.-Strong.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c56a498e-218b-4d8f-b7b9-ce684eeb636c",
+  "candidate_name": "Mark Youngquist",
+  "district_id": "87c2d4d9-9b6b-4bb9-9565-ddcc6c687519",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.691717Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.691717Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H63-Mark-Youngquist.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "79473324-409b-4a10-83e1-f55e8e5591f7",
+  "candidate_name": "Matt Macpherson",
+  "district_id": "7fba8448-e05c-4080-a17d-c3a6073b3bbd",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.301913Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.301913Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H26-Matt-MacPherson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "cc7724bf-d5b1-46c8-a924-351ac52ddba3",
+  "candidate_name": "Melissa Ballard",
+  "district_id": "de67f488-be02-419a-9fb0-f628f5b7e331",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.241296Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.241296Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H20-Melissa-Ballard.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2c1b18cf-0700-4458-8c09-3b41984ac345",
+  "candidate_name": "Melody Jones",
+  "district_id": "c1c06d25-bbec-46e4-8a22-a7773711a8fe",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.362598Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.362598Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H31-Melody-Jones.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "62b13f83-108c-4492-8dd6-d2f4ce43c2f4",
+  "candidate_name": "Michael E Finch",
+  "district_id": "7fba8448-e05c-4080-a17d-c3a6073b3bbd",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.297941Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.297941Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H26-Michael-E-Finch.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "cf45672b-acca-4e81-9f02-a002f052f012",
+  "candidate_name": "Mike Petersen",
+  "district_id": "b4c1027e-0bbf-4e5c-b868-a1112e64da9f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.231610Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.231610Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H2-Mike-Petersen.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "71a88fa3-d43c-4822-ae2d-79b64aa5cee1",
+  "candidate_name": "Mike Schultz",
+  "district_id": "7c41113c-acde-4dab-8fc1-1c6c8cdb730f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.149006Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.149006Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H12-Mike-Schultz.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "68fd7419-2985-40f6-87dd-7ca53e403b27",
+  "candidate_name": "Monique I. Ketcham",
+  "district_id": "694db104-abcb-4429-89da-d80993f21eda",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.394878Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.394878Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H35-Monique-I.-Ketcham.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "870aeb8e-da8a-4732-91bb-6f851943db52",
+  "candidate_name": "Natassja Grossman",
+  "district_id": "d6a13342-4171-4ae7-9995-f2b2ff1b2e0e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.610013Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.610013Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H56-Natassja-Grossman.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "52994a67-2c9a-4654-ada8-9e3188c9f89c",
+  "candidate_name": "Nelson Abbott",
+  "district_id": "90648754-a834-43d9-9e58-a1fe64df2526",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.620074Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.620074Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H57-Nelson-Abbott.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9094e0f4-402e-4975-b042-7aae80362073",
+  "candidate_name": "Nicholeen Peck",
+  "district_id": "22ae38d2-43fe-44f9-9cb5-8d159984c5c9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.315004Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.315004Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H28-Nicholeen-Peck.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "fa871323-b33c-4cbf-9583-789c01330ba0",
+  "candidate_name": "Nicole Melling",
+  "district_id": "3f2e96ea-c972-471a-92a6-98b4d82fcf43",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.563887Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.563887Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H52-Nicole-Melling-.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d47508d9-55d4-42b6-af10-b06adf4b28a1",
+  "candidate_name": "Norm Thurston",
+  "district_id": "1e47021f-167d-49aa-82f5-9c1fba141ce4",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.680907Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.680907Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H62-Norm-Thurston.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d4efc40d-7a04-4099-bdf0-9f7c0d63d701",
+  "candidate_name": "Ofa Matagi",
+  "district_id": "a02c19a0-bd5d-4cf9-bae0-42ac76e5f1b9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.477951Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.477951Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H43-Ofa-Matagi.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9ae5dd58-833d-4b81-986e-7bc15377bd4f",
+  "candidate_name": "Patrick Belmont",
+  "district_id": "e0475ec5-954a-4319-ab78-c0bcbe48a2b2",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Unaffiliated",
+  "retrieved_at": "2026-12-19T07:49:21.349238Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.349238Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/03/H3-Patrick-Belmont.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8e68aff4-5aee-4128-8df2-3b8d94a88ef3",
+  "candidate_name": "Paul Cutler",
+  "district_id": "93ca10c8-29c5-4b90-9ac4-fb0155d4653b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.219595Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.219595Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H18-Paul-Cutler-1.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "29f8d72b-9390-4c21-af2e-ada6b6450563",
+  "candidate_name": "Phil Graves",
+  "district_id": "de67f488-be02-419a-9fb0-f628f5b7e331",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.246202Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.246202Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H20-Phillip-Graves.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "acb3af4c-d8c2-4df0-896f-60cec3e24861",
+  "candidate_name": "R. Neil Walter",
+  "district_id": "fed261c2-0055-4d70-bc4e-3e930b35045b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.849673Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.849673Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H74-R.-Neil-Walter.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c3b9defd-51a7-44c8-a8e0-7f5eb63ba465",
+  "candidate_name": "Raymond P. Ward",
+  "district_id": "c2f1de68-6d25-494d-b4e4-9de4c78f0bc0",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.226045Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.226045Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H19-Raymond-Ward-1.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "933750c0-dd72-42a9-8507-30bb001a0572",
+  "candidate_name": "Rebecca Winsor",
+  "district_id": "11b3ef39-0cb4-451c-8f8d-f048b3e92350",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.859915Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.859915Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/09/H75-Rebecca-Winsor.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f7dfe5c4-032d-4e3a-8942-a9ad1b262dfa",
+  "candidate_name": "Rex P Shipp",
+  "district_id": "6a89639f-893c-452d-9514-769ffef22e4f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.813647Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.813647Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H71-Rex-P-Shipp.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "1a47df4b-7c18-4c42-bb3c-73da2187beef",
+  "candidate_name": "Richard T Nowak",
+  "district_id": "f590c9e5-72f1-4315-b791-489e41a74649",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.289375Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.289375Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H25-Richard-T-Nowak.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "0078e1fa-c025-47a8-be73-8d009f4fdf37",
+  "candidate_name": "Rob Bishop",
+  "district_id": "82c093c3-e8ba-4738-ba84-e814f214f856",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.650962Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.650962Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H6-Rob-Bishop.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2b9c343f-06a7-4acc-96bc-87e6b3dc430e",
+  "candidate_name": "Rod Moser",
+  "district_id": "a0334fcb-876a-4113-a28b-111043267d9c",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.500402Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.500402Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H45-Rod-Moser.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f1a7bd11-3c74-4e62-80b3-890e246f205e",
+  "candidate_name": "Rosalba Dominguez",
+  "district_id": "694db104-abcb-4429-89da-d80993f21eda",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.399225Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.399225Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H35-Rosalba-Dominguez.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9c9e759f-fe4d-4671-a6ca-d6b8fefbd88d",
+  "candidate_name": "Rosemary T Lesser",
+  "district_id": "9d9205bd-840a-4255-b4e7-802d9f07a9cc",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.126887Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.126887Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H10-Rosemary-T-Lesser.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "154c7799-7c56-4aa6-b06d-96481b281005",
+  "candidate_name": "Russ Hatch",
+  "district_id": "e2aa1039-4aa7-4ea9-bc25-e842cf8f9e1a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.726866Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.726866Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H66-Russ-Hatch.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "7f033c68-5253-4b61-863f-4ed3ba31d5e5",
+  "candidate_name": "Ryan D. Wilcox",
+  "district_id": "943cb7c9-b247-4993-9877-22ec56b96260",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.787408Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.787408Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H7-Ryan-D.-Wilcox.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "49b80f6c-be61-46bc-8a00-58f9fe508dbb",
+  "candidate_name": "Sahara Hayes",
+  "district_id": "fde84c47-8d62-4c74-ad23-62f46870e8a0",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.376540Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.376540Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H32-Sahara-Hayes.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "12a5c196-4019-4db7-944f-5309fc6eb303",
+  "candidate_name": "Sara Snow",
+  "district_id": "5b89ca4f-49ee-42a6-98f9-c2c850ae9a81",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.330949Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.330949Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Sara-Snow.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4f64898f-ddff-47be-b579-de48e6262b92",
+  "candidate_name": "Scott H Chew",
+  "district_id": "a483b006-3f7c-4c81-984f-0bba0748ff38",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.761958Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.761958Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H68-Scott-H-Chew.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f39a6638-51ec-4725-984f-d5b2355d4851",
+  "candidate_name": "Scott Troxel",
+  "district_id": "93ca10c8-29c5-4b90-9ac4-fb0155d4653b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.213489Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.213489Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H18-Scott-Troxel.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ededba9d-7729-4e77-af3d-6199ff818f21",
+  "candidate_name": "Sergio Sotelo",
+  "district_id": "bc516a61-24c4-4eb3-af55-b2eb674b025b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Unaffiliated",
+  "retrieved_at": "2026-12-19T07:49:21.420352Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.420352Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/08/H38-Sergio-Sotelo.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "fb364d66-6f0c-47e0-9fc9-3a389051dbf2",
+  "candidate_name": "Sheldon Birch",
+  "district_id": "5b89ca4f-49ee-42a6-98f9-c2c850ae9a81",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.326342Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.326342Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Sheldon-Birch.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "7ae0d01d-934a-47ca-a60c-396afe37bd7f",
+  "candidate_name": "Sonya Ray",
+  "district_id": "a483b006-3f7c-4c81-984f-0bba0748ff38",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.755266Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.755266Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H68-Sonya-Ray.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "7b5ac490-892a-4be3-982c-994b08427483",
+  "candidate_name": "Stacey D. Pendergraft",
+  "district_id": "900ec837-3910-41cd-b21a-c23f0ede0a41",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.807474Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.807474Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H70-Stacey-Pendergraft.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8998131a-4b8d-40ad-a5b9-84cec1f7e8c7",
+  "candidate_name": "Stephanie Gricius",
+  "district_id": "6e82d01a-1ddf-4419-b15b-eab16d853452",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.545907Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.545907Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H50-Stephanie-Gricius.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "1aa765ab-b9d1-4d76-9a47-2e414948f25a",
+  "candidate_name": "Stephen L. Whyte",
+  "district_id": "87c2d4d9-9b6b-4bb9-9565-ddcc6c687519",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.696883Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.696883Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H63-Stephen-L.-Whyte.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "423cca0b-5b23-4f95-b018-0630b7589c74",
+  "candidate_name": "Stephen Otterstrom",
+  "district_id": "07a978c0-7c72-4543-b691-7f5dda98cce8",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.251336Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.251336Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H21-Stephen-Otterstrom.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "36a23807-f158-4870-bd6a-a1034cfee0e4",
+  "candidate_name": "Steve Eliason",
+  "district_id": "a02c19a0-bd5d-4cf9-bae0-42ac76e5f1b9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.473234Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.473234Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H43-Steve-Eliason.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8c98435c-8c91-48e8-aebd-1c9d678248e9",
+  "candidate_name": "Thomas Loveheart",
+  "district_id": "6a89639f-893c-452d-9514-769ffef22e4f",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.819531Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.819531Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H71-Thomas-Loveheart.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5474e10b-93d3-4933-9c35-be003715c2bc",
+  "candidate_name": "Thomas Peterson",
+  "district_id": "153f4273-5d7b-4373-814d-dac0d0c2224b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.117793Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.117793Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H1-Thomas-Peterson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8da8211a-a7cc-46d0-b23e-8e097703ad9a",
+  "candidate_name": "Tiara Auxier",
+  "district_id": "001926a8-6ddc-4527-9150-54f6b1596d86",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.438247Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.438247Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H4-Tiara-Auxier.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "22107d81-5bb7-4346-bf76-2577f6b149a9",
+  "candidate_name": "Tony De Mille",
+  "district_id": "82846ba9-8d8a-4906-829b-2481a69a7b6e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.165602Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.165602Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Tony-De-Mille.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "6956058e-424b-44da-8ae9-b810ebbb6258",
+  "candidate_name": "Tracie Yellowman Tso",
+  "district_id": "27220e40-3902-477d-b5ee-b6266cc19a67",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.768222Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.768222Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H69-Tracie-Yellowman-Tso.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2ddb6d08-b01c-4b6f-8619-10053007016e",
+  "candidate_name": "Tracy Miller",
+  "district_id": "a0334fcb-876a-4113-a28b-111043267d9c",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.494927Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.494927Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S45-Tracy-Miller.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f9cf08d6-c052-45c4-979a-d38f643cfc93",
+  "candidate_name": "Travis Hysell",
+  "district_id": "d2277b14-f107-4ef3-ad3d-dd68e0b8bf3e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.598044Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.598044Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H55-Travis-Hysell.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "6781c62d-a20e-465c-b611-060304252263",
+  "candidate_name": "Troy Shelley",
+  "district_id": "e2aa1039-4aa7-4ea9-bc25-e842cf8f9e1a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.737489Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.737489Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H66-Troy-Shelley.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "07660264-786b-48e7-b384-771d5865b472",
+  "candidate_name": "Tynley Bean",
+  "district_id": "5b89ca4f-49ee-42a6-98f9-c2c850ae9a81",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.335267Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.335267Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Tynley-Bean.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ecf295c2-0c2b-4f76-b544-f2c28762c776",
+  "candidate_name": "Val L. Peterson",
+  "district_id": "d6a13342-4171-4ae7-9995-f2b2ff1b2e0e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.614613Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.614613Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H56-Val-L.-Peterson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2700510f-e5d5-47d1-92e6-4113942cb602",
+  "candidate_name": "Verona Mauga",
+  "district_id": "c1c06d25-bbec-46e4-8a22-a7773711a8fe",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.367207Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.367207Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H31-Verona-Mauga.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "42b0ec08-f5c3-41c9-8c4b-a0ce9580af62",
+  "candidate_name": "Wales Nematollahi",
+  "district_id": "22ae38d2-43fe-44f9-9cb5-8d159984c5c9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.318754Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.318754Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H28-Wales-Nematollahi.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "57affb97-f2ef-4416-be35-d76163bd272f",
+  "candidate_name": "Walt Brooks",
+  "district_id": "11b3ef39-0cb4-451c-8f8d-f048b3e92350",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.865400Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.865400Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H75-Walt-Brooks.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b7d906fe-32c2-4c17-968e-49051a7b9169",
+  "candidate_name": "Zane Woolstenhulme",
+  "district_id": "001926a8-6ddc-4527-9150-54f6b1596d86",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.442587Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.442587Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H4-Zane-Woolstenhulme.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8c8a696a-7b1b-4522-ac07-066244c5a9a9",
+  "candidate_name": "Zeno B. Parry",
+  "district_id": "900ec837-3910-41cd-b21a-c23f0ede0a41",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.800815Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.800815Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H70-Zeno-B.-Parry.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9a26b54d-6258-4310-aa76-9856d305cd50",
+  "candidate_name": "Araueni Olivares",
+  "district_id": "bd1b9467-1f9a-4fa8-8094-baf600d3ea98",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.954736Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.954736Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-8-Araueni-Olivares.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "d271dace-cd64-4b9e-bc57-da9260729860",
+  "candidate_name": "Cathy Callow-Heusser",
+  "district_id": "efede290-830c-4ea8-8979-1d0e6cc0e9f3",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.895048Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.895048Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USEB-1-Cathy-Callow-Heusser.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c2e14841-881c-430b-ab03-f3e153fe4734",
+  "candidate_name": "Erin Longacre",
+  "district_id": "3172df0f-bf1f-4e3a-acd2-750f2f990eb6",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.943575Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.943575Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-7-Erin-Longacre.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "bd89b7f4-1957-4076-b0fc-451045a38d91",
+  "candidate_name": "James Martin",
+  "district_id": "3172df0f-bf1f-4e3a-acd2-750f2f990eb6",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.938369Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.938369Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE7-James-Martin.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "495f1861-d800-482d-85da-f4973823b590",
+  "candidate_name": "Jennie Earl",
+  "district_id": "efede290-830c-4ea8-8979-1d0e6cc0e9f3",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.900611Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.900611Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-1-Jannie-Earl.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "efc3fc11-6160-45a2-bea0-2138585493c6",
+  "candidate_name": "Kacee Weaver",
+  "district_id": "9b09bc4a-e111-4b5e-9944-78630a959b53",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.921996Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.921996Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-2-Kacee-Weaver.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "af977c48-7bf0-4b12-8725-d5ed662afe6a",
+  "candidate_name": "Lacey Peterson",
+  "district_id": "5d6299d6-6be3-4924-9a31-28b918db9618",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.911082Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.911082Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-11-Lacey-Peterson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b5eab47c-4c77-4cce-bf22-62a607faf5b1",
+  "candidate_name": "Leann Wood",
+  "district_id": "6eedd1e1-7856-436f-beb6-dc78d155ef01",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.927560Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.927560Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-4-LeAnn-Wood.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8f2f9015-efc7-42b3-b78e-1253f69c1401",
+  "candidate_name": "Linda Hanks",
+  "district_id": "f38087c5-055a-4679-b653-e8246d2fadc1",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.916350Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.916350Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-14-Linda-Hanks.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "badedf25-4591-46c5-821f-ef498959e70c",
+  "candidate_name": "Nicole McDermott",
+  "district_id": "bd1b9467-1f9a-4fa8-8094-baf600d3ea98",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.949148Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.949148Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-8-Nicole-McDermott.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "12606f6e-684e-4a0d-bc01-35e5b8744277",
+  "candidate_name": "Sarah Reale",
+  "district_id": "6a1e8f22-4a56-48cb-a79d-7df46c6acb5a",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.932932Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.932932Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-5-Sarah-Reale.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2633109d-6bed-42f4-89b3-1a0e7c2efadc",
+  "candidate_name": "Tracy J. Nuttall",
+  "district_id": "5d6299d6-6be3-4924-9a31-28b918db9618",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.905768Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.905768Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-11-Tracy-J.-Nutall.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "192ce286-91b3-46c6-b891-6ecaa48bb6d3",
+  "candidate_name": "\"cj\" Christina Hernandez",
+  "district_id": "8636fffe-32b0-4188-9690-b247df66ef84",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.061941Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.061941Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S5-CJ-Christina-Hernandez.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "26b80422-fb12-4b99-9ee7-ef105a910dfb",
+  "candidate_name": "A Dane Anderson",
+  "district_id": "78bf03ef-4888-492a-9db5-91f88907ed97",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:20.993744Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.993744Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S18-A-Dane-Anderson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ddcc5937-164e-4c0d-9f90-c23995e12d77",
+  "candidate_name": "Annette McRae",
+  "district_id": "f43325e1-8e36-4542-9c86-244636a71f8d",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.012051Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.012051Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S20-Annette-McRae.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ce8d708e-8d6b-4f07-8408-e22925df792e",
+  "candidate_name": "Brady Brammer",
+  "district_id": "8008c4d0-f31e-4432-abe4-d8ed59b512ec",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.028293Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.028293Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S21-Brady-Brammer.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "efe27695-c5dd-42bd-94cf-489050198e2e",
+  "candidate_name": "Brooks Benson",
+  "district_id": "dc1b77fa-c134-436c-861a-caa64ccebc71",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:20.964944Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.964944Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S11-Brooks-Benson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "0a8aea2f-e7b2-4241-a273-18d0321e976d",
+  "candidate_name": "Claudia Bigler",
+  "district_id": "c0c5b66d-e5bf-441d-a684-ef856d68eccd",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:20.944088Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.944088Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S1-Claudia-Bigler.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5adb8189-1df8-42dc-ab60-591d746fc3b8",
+  "candidate_name": "Colin Smith",
+  "district_id": "c4bd0682-db93-41d1-b01c-e3f6213cbf09",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:20.977303Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.977303Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Colin-Smith.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2ccf83dc-a2e5-4ad4-9ffd-fadb6389fb62",
+  "candidate_name": "Deidre Tyler",
+  "district_id": "5cd4f5d6-16ca-4ea9-ad0f-e453dcad78d3",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:20.969222Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.969222Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S12-Deidre-Tyler.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5d2f3141-9e10-4694-8d69-c65991210c1b",
+  "candidate_name": "Doug Fiefia",
+  "district_id": "78bf03ef-4888-492a-9db5-91f88907ed97",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:20.998262Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.998262Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S18-Doug-Fiefia.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c987f802-d283-49d8-b8ea-bc513be38638",
+  "candidate_name": "Emily Buss",
+  "district_id": "dc1b77fa-c134-436c-861a-caa64ccebc71",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:20.960367Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.960367Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S11-Emily-Buss.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5f27c4d3-c30f-44f4-9dc8-9284efd26ea7",
+  "candidate_name": "Evan J Vickers",
+  "district_id": "9d0c400e-2ba3-42be-bdde-dec6e4f26c72",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.047393Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.047393Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S28-Evan-J-Vickers.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "9a6d3d9a-4a2d-451c-833f-cf4a255cb55e",
+  "candidate_name": "Garret Rushforth",
+  "district_id": "67b38b9d-1b9c-409c-addd-2615c088794c",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.093383Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.093383Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S7-Garret-Rushforth.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f46c6d22-42f7-4447-a8b4-44378d877691",
+  "candidate_name": "J. Lowry Snow",
+  "district_id": "796b2896-1fc6-40b8-8e51-7f5c0183bdca",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.107851Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.107851Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S9-J.-Lowry-Snow.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "dbd9ad5b-bc24-4e09-a785-ae400c94ef16",
+  "candidate_name": "Jared Neal",
+  "district_id": "71c0c0f9-7169-456c-bfac-220c2d11650b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.077877Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.077877Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S6-Jared-Neal.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b12be7ae-f6a0-4f76-838a-3e4d7fe440ac",
+  "candidate_name": "Jeffrey Ostler",
+  "district_id": "67b38b9d-1b9c-409c-addd-2615c088794c",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Constitution",
+  "retrieved_at": "2026-12-19T07:49:21.087900Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.087900Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S7-Jeffrey-Olster.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "448c8452-6a72-4ecd-8590-4377151b8571",
+  "candidate_name": "Jen Plumb",
+  "district_id": "796b2896-1fc6-40b8-8e51-7f5c0183bdca",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.102691Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.102691Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S9-Jen-Plumb.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "5d44ab38-205e-477b-bd16-494f58edd443",
+  "candidate_name": "Jill F. Koford",
+  "district_id": "8636fffe-32b0-4188-9690-b247df66ef84",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.056761Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.056761Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S5-Jill-F.-Koford.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "e8a4e78f-d869-4da8-9043-7006516b6334",
+  "candidate_name": "Josh Smith",
+  "district_id": "71c0c0f9-7169-456c-bfac-220c2d11650b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.067567Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.067567Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S6-Joshua-Smith.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "97a1a37c-cb24-490e-b434-b3da5f39125f",
+  "candidate_name": "Julie Quinlan",
+  "district_id": "c0c5b66d-e5bf-441d-a684-ef856d68eccd",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:20.955217Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.955217Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S1-Julie-Quinlan.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f62314ab-55ac-4b73-9cbd-25acaf7c3a69",
+  "candidate_name": "Kandee Myers",
+  "district_id": "8008c4d0-f31e-4432-abe4-d8ed59b512ec",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.022058Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.022058Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S21-Kandee-Myers.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "1ebe3c88-7992-44d9-8f18-12e84506ee09",
+  "candidate_name": "Karen Kwan",
+  "district_id": "5cd4f5d6-16ca-4ea9-ad0f-e453dcad78d3",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:20.973263Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.973263Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S12-Karen-Kwan.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b19b2329-edc8-4b78-bb93-b6605244ec7f",
+  "candidate_name": "Keith Grover",
+  "district_id": "3bd8025d-1b81-4dd2-a68a-f7bcc0b8ce4e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.042885Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.042885Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S23-Keith-Grover.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "02b06d57-6e1e-437e-b47f-54814722517a",
+  "candidate_name": "Kirk Cullimore",
+  "district_id": "27a0153f-4c37-4c4e-9c0b-449b70fd0939",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.003276Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.003276Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S19-Kirk-Cullimore.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "206642c8-983e-4964-b0b2-2cb705be7254",
+  "candidate_name": "Richard S Robillard",
+  "district_id": "9d0c400e-2ba3-42be-bdde-dec6e4f26c72",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.052027Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.052027Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S28-Richard-Robillard.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4ec13f19-9026-46e5-bef6-6086356cfd77",
+  "candidate_name": "Ronald M Winterton",
+  "district_id": "f43325e1-8e36-4542-9c86-244636a71f8d",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.016664Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.016664Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S20-Ronald-M-Winterton.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "dfcbeef8-e6dd-4402-baed-65bfeeecdb5b",
+  "candidate_name": "Ryan L. Mahoney",
+  "district_id": "c4bd0682-db93-41d1-b01c-e3f6213cbf09",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:20.981192Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.981192Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S13-Ryan-L.-Mahoney.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "8a54354d-fcbb-4d70-b2e3-dc69a2f7f706",
+  "candidate_name": "Scott Sandall",
+  "district_id": "c0c5b66d-e5bf-441d-a684-ef856d68eccd",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:20.949694Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.949694Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S1-Scott-Sandall.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "fb7f76e9-75f7-4a71-86e9-59837a127c83",
+  "candidate_name": "Shana Anderson",
+  "district_id": "27a0153f-4c37-4c4e-9c0b-449b70fd0939",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.007702Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.007702Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S19-Shana-Anderson.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "befec67d-7198-4b7e-86e9-974cfe416d08",
+  "candidate_name": "Silvia Catten",
+  "district_id": "c4bd0682-db93-41d1-b01c-e3f6213cbf09",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:20.985287Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.985287Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S13-Silvia-Catten.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c3b72342-6536-44f5-926f-667cf4b88887",
+  "candidate_name": "Stephanie Hollist",
+  "district_id": "67b38b9d-1b9c-409c-addd-2615c088794c",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.083205Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.083205Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S7-Stephanie-Hollist.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "f61244be-cec1-4328-bcea-a69d86860c24",
+  "candidate_name": "Stephanie Pitcher",
+  "district_id": "2318921a-88fc-463d-840f-5606e430675b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:20.989858Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.989858Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S14-Stephanie-Pitcher.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "987a802d-fb67-405d-a0f5-9c0f79611fe3",
+  "candidate_name": "Tami Tran",
+  "district_id": "71c0c0f9-7169-456c-bfac-220c2d11650b",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.072605Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.072605Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S6-Tamara-Tran.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2f6d0090-2f7c-4a19-adf3-5c56af88eebf",
+  "candidate_name": "Thaddeus A Evans",
+  "district_id": "796b2896-1fc6-40b8-8e51-7f5c0183bdca",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Republican",
+  "retrieved_at": "2026-12-19T07:49:21.097989Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.097989Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S9-Thaddeus-A-Evans.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4731d351-37b0-4eb5-8bd5-0a03d1d06b77",
+  "candidate_name": "Tucker Smith",
+  "district_id": "3bd8025d-1b81-4dd2-a68a-f7bcc0b8ce4e",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Democratic",
+  "retrieved_at": "2026-12-19T07:49:21.038791Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.038791Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S23-Tucker-Smith.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "fbefcef3-84b7-4b06-bc05-d0d5c4f312d0",
+  "candidate_name": "Wayne Woodfield",
+  "district_id": "8008c4d0-f31e-4432-abe4-d8ed59b512ec",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "outcome": null,
+  "party": "Forward",
+  "retrieved_at": "2026-12-19T07:49:21.033563Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:21.033563Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S21-Wayne-Woodfield.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "00a1d368-78fc-447a-b648-ea54b2d25cc5",
+  "candidate_name": "Adonis Hooslyn",
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT03174",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "UNAFFILIATED",
+  "retrieved_at": "2026-12-19T00:09:29.086399Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.086399Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT03174/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "3b8f42a4-3438-4cf3-a06b-941130abc4b8",
+  "candidate_name": "Ayden Tate Scott",
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT03216",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "UNAFFILIATED",
+  "retrieved_at": "2026-12-19T00:09:29.397241Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.397241Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT03216/"
+  },
+  "status": "Not yet a statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "4e3adb5d-266e-464d-b59c-a3b734fddf6d",
+  "candidate_name": "Ben Mcadams",
+  "district_id": "d9f4910d-bed9-4c08-bb36-05da265a3cba",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H8UT04053",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "DEMOCRATIC PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.249148Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.249148Z",
+   "url": "https://www.fec.gov/data/candidate/H8UT04053/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "aff813b1-4988-4085-9bdc-7e8af301c2cd",
+  "candidate_name": "Blake Moore",
+  "district_id": "9b533890-3eb2-4230-bf2a-07df0660ea76",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H0UT01205",
+  "incumbent_status": "Incumbent",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "REPUBLICAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.294279Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.294279Z",
+   "url": "https://www.fec.gov/data/candidate/H0UT01205/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "67145342-b73e-4fb9-9221-b884a6e59cd6",
+  "candidate_name": "Carlton E. Bowen",
+  "district_id": "9b533890-3eb2-4230-bf2a-07df0660ea76",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT02549",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "Independent American",
+  "retrieved_at": "2026-12-19T00:09:28.868026Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:28.868026Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT02549/"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "1983ed23-78d6-41fb-a0f7-6664f2d6f493",
+  "candidate_name": "Cassie Easley",
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H2UT02506",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "CONSTITUTION PARTY",
+  "retrieved_at": "2026-12-19T00:09:28.953152Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:28.953152Z",
+   "url": "https://www.fec.gov/data/candidate/H2UT02506/"
+  },
+  "status": "Not yet a statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "849260fb-62f7-454f-b2b4-b33022680f55",
+  "candidate_name": "Celeste Maloy",
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H4UT02296",
+  "incumbent_status": "Incumbent",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "REPUBLICAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.238334Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.238334Z",
+   "url": "https://www.fec.gov/data/candidate/H4UT02296/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "ac730acb-ef5f-48be-9fef-1b58e6b10e1f",
+  "candidate_name": "Daniel R. Cottam",
+  "district_id": "9b533890-3eb2-4230-bf2a-07df0660ea76",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H4UT01165",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "LIBERTARIAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:28.907069Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:28.907069Z",
+   "url": "https://www.fec.gov/data/candidate/H4UT01165/"
+  },
+  "status": "Not yet a statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "623eabfe-c1a2-4f55-b317-818214e330aa",
+  "candidate_name": "Elias Henry Montgomery",
+  "district_id": "d9f4910d-bed9-4c08-bb36-05da265a3cba",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "Unaffiliated",
+  "retrieved_at": "2026-12-19T07:49:20.928383Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.928383Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/06/CD1-Elias-Henry-Montgomery.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c4fbbaea-8f90-4a35-b103-62eb80fe5b5d",
+  "candidate_name": "Jesse Keegan West",
+  "district_id": "d9f4910d-bed9-4c08-bb36-05da265a3cba",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT01251",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "LIBERTARIAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.490491Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.490491Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT01251/"
+  },
+  "status": "Not yet a statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "2902a7c5-87c6-49ea-a239-5603c4510f17",
+  "candidate_name": "Jonny Larsen",
+  "district_id": "47ee5518-351a-416e-b1b0-bc5d06c41cee",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT02424",
+  "incumbent_status": "Open seat",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "DEMOCRATIC PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.178829Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.178829Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT02424/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "afcd21af-fe92-4013-a477-44cf6d04a972",
+  "candidate_name": "Kent Dr. Udell",
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT03182",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "DEMOCRATIC PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.462138Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.462138Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT03182/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "61e3a848-d3db-4c33-8ac9-c55fc90a0055",
+  "candidate_name": "Michael R. Stoddard",
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": null,
+  "incumbent_status": null,
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "Libertarian",
+  "retrieved_at": "2026-12-19T07:49:20.938888Z",
+  "source": {
+   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+   "retrieved_at": "2026-12-19T07:49:20.938888Z",
+   "url": "https://vote.utah.gov/wp-content/uploads/2026/03/CD3-Michael-R.-Stoddard.pdf"
+  },
+  "status": "On the general election ballot",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "b3484862-4b0d-4622-b5c2-7572071244d2",
+  "candidate_name": "Mike Kennedy",
+  "district_id": "47ee5518-351a-416e-b1b0-bc5d06c41cee",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H4UT03260",
+  "incumbent_status": "Incumbent",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "REPUBLICAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.162168Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.162168Z",
+   "url": "https://www.fec.gov/data/candidate/H4UT03260/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c2311aca-214e-4bb4-af3d-8d7ce7f92398",
+  "candidate_name": "Peter Crosby",
+  "district_id": "9b533890-3eb2-4230-bf2a-07df0660ea76",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT01160",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "DEMOCRATIC PARTY",
+  "retrieved_at": "2026-12-19T00:09:28.916443Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:28.916443Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT01160/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c100d62a-30a4-4a72-b97c-665ab7660a1c",
+  "candidate_name": "Riley Montgomery Owen",
+  "district_id": "d9f4910d-bed9-4c08-bb36-05da265a3cba",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT01244",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "REPUBLICAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.322701Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.322701Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT01244/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "c0692257-e073-4173-8b81-337d32fb5c49",
+  "candidate_name": "Robert Michael Moesinger",
+  "district_id": "9b533890-3eb2-4230-bf2a-07df0660ea76",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT02531",
+  "incumbent_status": "Challenger",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "INDEPENDENT",
+  "retrieved_at": "2026-12-19T00:09:29.279027Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.279027Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT02531/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "894f000a-7381-4608-ad54-74fbe2e6a0ea",
+  "candidate_name": "Steven Burt",
+  "district_id": "47ee5518-351a-416e-b1b0-bc5d06c41cee",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT04024",
+  "incumbent_status": "Open seat",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "INDEPENDENT",
+  "retrieved_at": "2026-12-19T00:09:28.887865Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:28.887865Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT04024/"
+  },
+  "status": "Statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ },
+ {
+  "ballot_verified": true,
+  "candidate_id": "3f855b78-e2c8-483f-91b9-f59eaeae8089",
+  "candidate_name": "Taylor Wright",
+  "district_id": "47ee5518-351a-416e-b1b0-bc5d06c41cee",
+  "election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "fec_candidate_id": "H6UT04057",
+  "incumbent_status": "Open seat",
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "outcome": null,
+  "party": "LIBERTARIAN PARTY",
+  "retrieved_at": "2026-12-19T00:09:29.536556Z",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-19T00:09:29.536556Z",
+   "url": "https://www.fec.gov/data/candidate/H6UT04057/"
+  },
+  "status": "Not yet a statutory candidate",
+  "vote_percent": null,
+  "votes": null
+ }
+]

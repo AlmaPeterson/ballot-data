@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Utah ballot data: find districts for a map point</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 46rem; margin: 0 auto; padding: 1rem; color: #1b1b1b; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #161616; } a { color: #8ab4f8; } input { background: #222; color: inherit; } }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.15rem; margin-top: 1.5rem; }
+  label { display: inline-block; margin-right: .75rem; }
+  input { width: 9rem; padding: .35rem; font-size: 1rem; }
+  button { padding: .45rem .8rem; font-size: 1rem; margin: .25rem .25rem .25rem 0; cursor: pointer; }
+  .note { border-left: 4px solid #b58900; padding: .25rem .75rem; margin: .75rem 0; }
+  .warn { border-left: 4px solid #c0392b; padding: .25rem .75rem; margin: .5rem 0; }
+  .muted { color: #777; } code { font-size: .9em; }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+<h1>Utah ballot data</h1>
+<p>Find the districts, seats and candidates for a point on the map. It runs in your browser: your location is
+never sent anywhere, and this page loads no outside scripts.</p>
+<p>This data is <strong>nonpartisan</strong>: facts only, each with a source. No recommendations, endorsements or rankings.</p>
+<div class="note">Maps are simplified by up to about 10 meters. Near a district line the result can be wrong, so the
+page warns you within 50 meters of a line. Near a line, confirm with the official lookup at
+<a href="https://votesearch.utah.gov">votesearch.utah.gov</a>.</div>
+
+<h2>Find a point</h2>
+<p><button id="loc" type="button">Use my location</button>
+<button id="cap" type="button">Try the State Capitol</button></p>
+<p><label>Latitude <input id="lat" inputmode="decimal" placeholder="40.7774"></label>
+<label>Longitude <input id="lng" inputmode="decimal" placeholder="-111.8882"></label>
+<button id="go" type="button">Find districts</button></p>
+<p id="status" role="status" aria-live="polite" class="muted"></p>
+<div id="result"></div>
+
+<h2>The files</h2>
+<p>Everything is plain JSON and GeoJSON, readable without a key. Start with <a href="v1/manifest.json">v1/manifest.json</a>.
+Ids match the live API's ids. Website addresses are relative, so a copy of this folder works anywhere.</p>
+<ul id="files"></ul>
+
+<script src="lookup.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, text, cls) {
+    var e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  }
+  function show(r) {
+    var out = $("result");
+    out.textContent = "";
+    r.warnings.forEach(function (w, i) {
+      out.appendChild(el("div", w, r.warning_codes[i] === "near_boundary" ? "warn" : "note"));
+    });
+    out.appendChild(el("h2", "Districts (" + r.districts.length + ")"));
+    var ul = el("ul");
+    r.districts.forEach(function (d) {
+      var li = el("li", d.type_name + ": " + d.name + " ");
+      var a = el("a", "source"); a.href = d.source_url; li.appendChild(a);
+      ul.appendChild(li);
+    });
+    out.appendChild(ul);
+    out.appendChild(el("h2", "Seats (" + r.offices.length + ")"));
+    ul = el("ul");
+    r.offices.forEach(function (s) {
+      var t = s.office + ", " + s.seat;
+      if (s.next_election) t += ". Next election: " + s.next_election.name + " (" + s.next_election.election_date + ")";
+      t += s.incumbent ? ". Current holder: " + s.incumbent.name : "";
+      ul.appendChild(el("li", t));
+    });
+    out.appendChild(ul);
+    out.appendChild(el("h2", "Candidates on the ballot (" + r.candidates.length + ")"));
+    ul = el("ul");
+    r.candidates.forEach(function (c) {
+      var li = el("li", c.candidate_name + ", " + c.office + (c.party ? " (" + c.party + ")" : "") + " ");
+      var a = el("a", "source"); a.href = c.source.url; li.appendChild(a);
+      ul.appendChild(li);
+    });
+    out.appendChild(ul);
+    var pre = el("details"); pre.appendChild(el("summary", "Raw result"));
+    pre.appendChild(el("pre", JSON.stringify(r, null, 1)));
+    out.appendChild(pre);
+    document.documentElement.setAttribute("data-done", String(r.districts.length));
+  }
+  function run(lat, lng) {
+    $("status").textContent = "Loading maps and finding districts...";
+    BallotData.findDistricts(lat, lng, { baseUrl: "" }).then(function (r) {
+      $("status").textContent = "";
+      show(r);
+    }).catch(function (e) {
+      $("status").textContent = "Something went wrong: " + e.message;
+    });
+  }
+  function go() { run($("lat").value.trim(), $("lng").value.trim()); }
+  $("go").addEventListener("click", go);
+  $("cap").addEventListener("click", function () { $("lat").value = "40.7774"; $("lng").value = "-111.8882"; go(); });
+  $("loc").addEventListener("click", function () {
+    if (!navigator.geolocation) { $("status").textContent = "This browser has no location support."; return; }
+    $("status").textContent = "Asking for your location...";
+    navigator.geolocation.getCurrentPosition(function (p) {
+      $("lat").value = p.coords.latitude.toFixed(5); $("lng").value = p.coords.longitude.toFixed(5); go();
+    }, function (e) { $("status").textContent = "Could not get your location: " + e.message; });
+  });
+  var q = new URLSearchParams(location.search);
+  if (q.get("lat") && q.get("lng")) { $("lat").value = q.get("lat"); $("lng").value = q.get("lng"); go(); }
+  fetch("v1/manifest.json").then(function (r) { return r.json(); }).then(function (m) {
+    var ul = $("files");
+    [{ path: "v1/manifest.json" }].concat(m.files).forEach(function (f) {
+      var li = el("li"); var a = el("a", f.path); a.href = f.path; li.appendChild(a);
+      if (f.bytes) li.appendChild(el("span", " (" + f.bytes.toLocaleString() + " bytes)", "muted"));
+      ul.appendChild(li);
+    });
+  }).catch(function () { $("files").appendChild(el("li", "Could not load the file list.")); });
+})();
+</script>
+</body>
+</html>

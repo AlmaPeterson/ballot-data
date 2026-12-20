@@ -1,0 +1,10 @@
+[
+ {
+  "author": "Louis Peterson",
+  "id": "louis-v1",
+  "issue_count": 20,
+  "name": "Louis Peterson issue list, version 1",
+  "notes": "Fixed list (decision 007). Each issue: 7 ordered views plus No Info (no_info is implicit, not a view). Users weight each view with a -5..+5 slider in the client app; the API never stores those weights.",
+  "version": 1
+ }
+]

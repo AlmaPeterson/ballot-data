@@ -1,0 +1,3168 @@
+[
+ {
+  "district_id": "d9f4910d-bed9-4c08-bb36-05da265a3cba",
+  "id": "54157b9b-5e81-4372-8bc9-f97cd7a2ef47",
+  "incumbent": null,
+  "level": "federal",
+  "next_election": null,
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "office_id": "b4b9c7ef-b794-49f3-82e9-f330c9f3a0af",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "9b533890-3eb2-4230-bf2a-07df0660ea76",
+  "id": "0961bd91-df44-4b39-a143-1ce9c68488d7",
+  "incumbent": null,
+  "level": "federal",
+  "next_election": null,
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "office_id": "b4b9c7ef-b794-49f3-82e9-f330c9f3a0af",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "684aa328-a646-4281-941c-a0f3a8018ba9",
+  "id": "6e899935-29ff-40d7-a11a-80c9b9f36575",
+  "incumbent": null,
+  "level": "federal",
+  "next_election": null,
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "office_id": "b4b9c7ef-b794-49f3-82e9-f330c9f3a0af",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "47ee5518-351a-416e-b1b0-bc5d06c41cee",
+  "id": "0e6cc504-402f-4261-bd2c-4fe56e38e538",
+  "incumbent": null,
+  "level": "federal",
+  "next_election": null,
+  "office": "U.S. House of Representatives",
+  "office_code": "us_house",
+  "office_id": "b4b9c7ef-b794-49f3-82e9-f330c9f3a0af",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "030d0821-4a58-4072-add7-4615ea882d61",
+  "id": "6017bd89-13f1-4433-a383-f6ad0082d579",
+  "incumbent": null,
+  "level": "federal",
+  "next_election": null,
+  "office": "U.S. Senate",
+  "office_code": "us_senate",
+  "office_id": "4522ae0c-f04e-46a2-97d5-33a3d92a366f",
+  "seat": "Class I"
+ },
+ {
+  "district_id": "030d0821-4a58-4072-add7-4615ea882d61",
+  "id": "3df67237-dff8-435d-97d4-0ce21bf46c45",
+  "incumbent": null,
+  "level": "federal",
+  "next_election": null,
+  "office": "U.S. Senate",
+  "office_code": "us_senate",
+  "office_id": "4522ae0c-f04e-46a2-97d5-33a3d92a366f",
+  "seat": "Class III"
+ },
+ {
+  "district_id": "30aad67e-bfd7-46f3-a38a-8eafd6823d1b",
+  "id": "52f1d9a9-e52a-4ab6-aece-949d769a0b82",
+  "incumbent": {
+   "name": "Flor Lopez",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2029-12-31",
+   "term_start": "2026-01-01"
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Ogden City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "571e6d73-2f7e-48dc-946c-54f6ff2ddb22",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "664e690f-8394-4b1f-b106-a600509c7e18",
+  "id": "6b9095c7-c924-4a94-9af8-bfa89072d30e",
+  "incumbent": {
+   "name": "Craig Christensen",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Provo City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "98c5d409-453d-4f4d-b940-a807b6bdd791",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "13fde32e-21d1-4d3d-9690-826c5b0f5c92",
+  "id": "a84c37e3-0383-4ab8-bd4f-dfd704f0965f",
+  "incumbent": {
+   "name": "Tom Huynh",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "West Valley City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "4f5b0747-c653-4102-b9b6-e75270e04ec7",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "463f2a6b-c3f8-4f72-b999-b62036592de8",
+  "id": "aabd3d63-9b9c-435b-b1e6-7013fc95afff",
+  "incumbent": {
+   "name": "Victoria Petro",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "4c033f3f-7b07-415d-9cc2-0eb037938dee",
+  "id": "3a8e0420-a056-43bc-a438-45304e20b83f",
+  "incumbent": {
+   "name": "Alejandro Puy",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "bfc5322b-b402-4230-acb3-785d68676337",
+  "id": "64f53993-8f9f-42d9-a467-45e217c039a0",
+  "incumbent": {
+   "name": "Richard Hyer",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2027-12-31",
+   "term_start": "2012-01-01"
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Ogden City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "571e6d73-2f7e-48dc-946c-54f6ff2ddb22",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "dbca2ba1-14d3-4f69-b16a-1a20e8fdcc87",
+  "id": "acf1cde3-4262-4ebb-949f-a7514bcd62c9",
+  "incumbent": {
+   "name": "Scott Harmon",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "West Valley City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "4f5b0747-c653-4102-b9b6-e75270e04ec7",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "d471b872-b3f6-4b46-a5e5-68d47a398a7c",
+  "id": "bca1d064-23f1-47c7-a273-9a221fdbcabb",
+  "incumbent": {
+   "name": "Jeff Whitlock",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Provo City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "98c5d409-453d-4f4d-b940-a807b6bdd791",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "e2a311e7-890e-4e9e-9d04-eae17c521875",
+  "id": "145734dc-5b8e-4c93-be92-ff9d7937e7ee",
+  "incumbent": {
+   "name": "Ken Richey",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2029-12-31",
+   "term_start": "2022-01-01"
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Ogden City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "571e6d73-2f7e-48dc-946c-54f6ff2ddb22",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "5bf69bfa-ad1a-4417-9c2c-d9d6af2e9519",
+  "id": "6c6fb5b5-6930-4d52-ad01-71e50fbfbaf8",
+  "incumbent": {
+   "name": "Chris Wharton",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "dc84ee35-d70e-415b-8ada-7d2c62927489",
+  "id": "7141599d-4359-4f3e-8485-9783dbe949f7",
+  "incumbent": {
+   "name": "William Whetstone",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "West Valley City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "4f5b0747-c653-4102-b9b6-e75270e04ec7",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "099885e7-2215-4682-9a63-ee0aed668ba6",
+  "id": "a280d6a7-916a-42cd-9971-ece92398a367",
+  "incumbent": {
+   "name": "Becky Bogdin",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Provo City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "98c5d409-453d-4f4d-b940-a807b6bdd791",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "4fd7c22c-08d6-4c01-a420-6e6f112b6ee4",
+  "id": "234cc1ab-77dc-4e8e-b217-a1f2950fb5b9",
+  "incumbent": {
+   "name": "Dave Graf",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2027-12-31",
+   "term_start": "2024-01-01"
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Ogden City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "571e6d73-2f7e-48dc-946c-54f6ff2ddb22",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "252457cb-f245-4623-9d52-0d016256e5d5",
+  "id": "4a51cb71-c37f-4626-ad69-c87c1d5c3164",
+  "incumbent": {
+   "name": "Cindy Wood",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "West Valley City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "4f5b0747-c653-4102-b9b6-e75270e04ec7",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "e66ac11a-b4ad-49b5-ad16-2f1286c00d38",
+  "id": "ae91aa31-0a6f-4607-9fd2-33bd38fb6c53",
+  "incumbent": {
+   "name": "Jennifer Napier-Pearce",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "98a0d7c3-1ecf-424e-9350-dda065ff2b7d",
+  "id": "cb9ec8a3-ae40-4df3-9879-537663c37b5d",
+  "incumbent": {
+   "name": "Travis Hoban",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Provo City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "98c5d409-453d-4f4d-b940-a807b6bdd791",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "22c72a7e-4bbd-4009-8dcc-5e0ead4d6b93",
+  "id": "c6c0054e-2f45-4e5b-9a6f-4c20b2d15e37",
+  "incumbent": {
+   "name": "Erika Carlsen",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "5e6630b4-2a6c-435c-8f21-715ad99e0a9f",
+  "id": "da35e920-6667-4632-9e8f-102a9858288d",
+  "incumbent": {
+   "name": "Rachel Whipple",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Provo City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "98c5d409-453d-4f4d-b940-a807b6bdd791",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "180db9bc-a74f-4dcb-9a24-9e146d657639",
+  "id": "35bb1e93-d65d-4b4b-8846-77e92226d4d6",
+  "incumbent": {
+   "name": "Dan Dugan",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "d6a9c65d-19ef-4629-8dd3-396bfc7cece1",
+  "id": "bbc1bff1-2ba3-429d-8d6a-8bff35c8fe32",
+  "incumbent": {
+   "name": "Sarah Young",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake City City Council (district seat)",
+  "office_code": "city_council",
+  "office_id": "c25de110-ff96-4a8f-bfe6-8a708689bf53",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "5aa96869-cd34-4748-94af-1fdef7352001",
+  "id": "cc783a72-8478-48a4-b2e2-04a24fb3a16d",
+  "incumbent": {
+   "name": "Don Christensen",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "West Valley City City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "6591e997-b371-421e-b8f9-ff98d10ada38",
+  "seat": "At-Large Seat (Don Christensen)"
+ },
+ {
+  "district_id": "5aa96869-cd34-4748-94af-1fdef7352001",
+  "id": "8aee4699-b6ba-4a93-be86-22d2d1939760",
+  "incumbent": {
+   "name": "Lars Nordfelt",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "West Valley City City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "6591e997-b371-421e-b8f9-ff98d10ada38",
+  "seat": "At-Large Seat (Lars Nordfelt)"
+ },
+ {
+  "district_id": "691e7798-bcff-4def-b436-c26d343328cf",
+  "id": "d75bb1bb-4847-41a3-825c-705f49a0fab7",
+  "incumbent": {
+   "name": "Alicia Washington",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2029-12-31",
+   "term_start": "2026-01-01"
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Ogden City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "87294dd8-cc17-41e4-8b06-269e6d09ebe9",
+  "seat": "At-Large Seat A"
+ },
+ {
+  "district_id": "691e7798-bcff-4def-b436-c26d343328cf",
+  "id": "0edecaea-ed75-4e57-a7df-1b9b4dd6d3e3",
+  "incumbent": {
+   "name": "Kevin Lundell",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2029-12-31",
+   "term_start": "2026-01-01"
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Ogden City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "87294dd8-cc17-41e4-8b06-269e6d09ebe9",
+  "seat": "At-Large Seat B"
+ },
+ {
+  "district_id": "691e7798-bcff-4def-b436-c26d343328cf",
+  "id": "76a85b9c-8c16-4954-954a-512c36eb9293",
+  "incumbent": {
+   "name": "Jeremy Peterson",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.859388Z",
+    "url": "https://www.ogdencity.gov/157/City-Council-Members"
+   },
+   "term_end": "2027-12-31",
+   "term_start": "2026-08-01"
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Ogden City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "87294dd8-cc17-41e4-8b06-269e6d09ebe9",
+  "seat": "At-Large Seat C"
+ },
+ {
+  "district_id": "f1df1bd8-7d75-4fe9-bc9d-2d172628e1c2",
+  "id": "ab9347bf-821a-4935-bcbe-6b7468f38ab9",
+  "incumbent": {
+   "name": "Katrice MacKay",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Provo City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "1d759246-2db3-48b9-b7d1-0bf34543505c",
+  "seat": "City Wide I"
+ },
+ {
+  "district_id": "f1df1bd8-7d75-4fe9-bc9d-2d172628e1c2",
+  "id": "a6c04c39-6827-41cd-800a-d0805d7ea7a8",
+  "incumbent": {
+   "name": "Gary Garrett",
+   "source": {
+    "publisher": "Provo City GIS (Council Districts service)",
+    "retrieved_at": "2026-12-19T07:56:17.606018Z",
+    "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Provo City Council (at-large seat)",
+  "office_code": "city_council_at_large",
+  "office_id": "1d759246-2db3-48b9-b7d1-0bf34543505c",
+  "seat": "City Wide II"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "912f1bad-b7be-461b-b8a7-d828fd3b8a94",
+  "incumbent": {
+   "name": "Chris Stavros",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Assessor",
+  "office_code": "county_assessor",
+  "office_id": "8345ae69-281f-465d-802e-181f28c3371b",
+  "seat": "Assessor"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "09ac10bd-16bd-4335-9a62-1ec053b9ea4e",
+  "incumbent": {
+   "name": "Chris Harding",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Auditor",
+  "office_code": "county_auditor",
+  "office_id": "3abfe57d-330a-47eb-8167-fac8ef25b020",
+  "seat": "Auditor"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "909e8351-32dc-4cfd-8f33-199c5a93f1dd",
+  "incumbent": {
+   "name": "Lannie Chapman",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Clerk",
+  "office_code": "county_clerk",
+  "office_id": "2cf17b67-7b73-480e-b6f9-647187d80d71",
+  "seat": "Clerk"
+ },
+ {
+  "district_id": "c3b87f78-8705-4c85-b000-566e8a5acaf8",
+  "id": "e8347276-b7e4-44ea-8ffe-ce082dc849a5",
+  "incumbent": {
+   "name": "Jiro Johnson",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Council (district seat)",
+  "office_code": "county_council",
+  "office_id": "537d38de-aaea-4be6-81e4-eb9c429649bd",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "3edb86e1-f1f0-4940-b821-c1d768d0dba2",
+  "id": "7208dc2b-ed62-435f-89d4-504359e6e546",
+  "incumbent": {
+   "name": "Carlos A. Moreno",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Council (district seat)",
+  "office_code": "county_council",
+  "office_id": "537d38de-aaea-4be6-81e4-eb9c429649bd",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "55d3fc67-90a7-4986-99ca-e5feb0356620",
+  "id": "938c3cdb-002c-41f0-a4a4-db0ae6b3e800",
+  "incumbent": {
+   "name": "Aimee Winder Newton",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Council (district seat)",
+  "office_code": "county_council",
+  "office_id": "537d38de-aaea-4be6-81e4-eb9c429649bd",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "699d238b-26d5-4179-b247-bddc3c6cbc82",
+  "id": "98ed34c0-dcde-44c5-abdf-762221db3894",
+  "incumbent": {
+   "name": "Ross Romero",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Council (district seat)",
+  "office_code": "county_council",
+  "office_id": "537d38de-aaea-4be6-81e4-eb9c429649bd",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "78b9e2e3-2505-4dd1-813f-55be1d444c67",
+  "id": "9f5c3730-5130-4da1-b4c4-1f2a67709d70",
+  "incumbent": {
+   "name": "Sheldon Stewart",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Council (district seat)",
+  "office_code": "county_council",
+  "office_id": "537d38de-aaea-4be6-81e4-eb9c429649bd",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "6897837c-4ba6-462b-9759-606f5fdc9ced",
+  "id": "e2d1774c-9931-45be-af66-e516ebb7237e",
+  "incumbent": {
+   "name": "Dea Theodore",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Council (district seat)",
+  "office_code": "county_council",
+  "office_id": "537d38de-aaea-4be6-81e4-eb9c429649bd",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "8ee46380-f04b-41bf-a5ac-2c448fdfbae2",
+  "incumbent": {
+   "name": "Laurie Stringham",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Council (at-large seat)",
+  "office_code": "county_council_at_large",
+  "office_id": "de07faff-e83c-4722-a344-7e1b616779ab",
+  "seat": "At-Large A"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "66fee636-2c3c-4f28-b597-bc63b345d35d",
+  "incumbent": {
+   "name": "Suzanne Harrison",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Council (at-large seat)",
+  "office_code": "county_council_at_large",
+  "office_id": "de07faff-e83c-4722-a344-7e1b616779ab",
+  "seat": "At-Large B"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "8120e73b-0081-4ed5-bcc1-9a43473ef95e",
+  "incumbent": {
+   "name": "Natalie Pinkney",
+   "source": {
+    "publisher": "Salt Lake County Council",
+    "retrieved_at": "2026-12-19T08:16:38.262458Z",
+    "url": "https://www.saltlakecounty.gov/council/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Council (at-large seat)",
+  "office_code": "county_council_at_large",
+  "office_id": "de07faff-e83c-4722-a344-7e1b616779ab",
+  "seat": "At-Large C"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "f2886f97-fab9-4ca4-acec-952ba3d73b09",
+  "incumbent": {
+   "name": "Sim Gill",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County District Attorney",
+  "office_code": "county_district_attorney",
+  "office_id": "f87963a5-6fde-4b11-9ca8-c1f2ebd5dfbf",
+  "seat": "District Attorney"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "20ff9f40-503b-49b8-99b1-c75dc5db16f3",
+  "incumbent": {
+   "name": "Jenny Wilson",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Mayor",
+  "office_code": "county_mayor",
+  "office_id": "041671c6-b983-485b-a0a7-c3d85f5b3585",
+  "seat": "Mayor"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "401df2e6-1266-4e18-b816-41909f29d44a",
+  "incumbent": {
+   "name": "Rashelle Hobbs",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Recorder",
+  "office_code": "county_recorder",
+  "office_id": "5d84ccf5-de25-440a-9705-0393d3140875",
+  "seat": "Recorder"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "b7d51f2e-9dc8-4a51-a9c0-63620043439c",
+  "incumbent": {
+   "name": "Rosie Rivera",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake County Sheriff",
+  "office_code": "county_sheriff",
+  "office_id": "81b2141e-45a4-4dad-894d-34e1c03a219f",
+  "seat": "Sheriff"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "f3976fa5-62ba-4046-8160-7129c70206e3",
+  "incumbent": {
+   "name": "Bradley Park PLS",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Surveyor",
+  "office_code": "county_surveyor",
+  "office_id": "eeacf946-7a05-483f-b7c5-e294dcab0fa2",
+  "seat": "Surveyor"
+ },
+ {
+  "district_id": "2677c035-b527-4359-8d70-0f230e6415f3",
+  "id": "adf5dbad-2aa9-4e9b-8464-0cebcaea9a4a",
+  "incumbent": {
+   "name": "Sheila Srivastava CPA",
+   "source": {
+    "publisher": "Salt Lake County",
+    "retrieved_at": "2026-12-19T08:16:38.265479Z",
+    "url": "https://www.saltlakecounty.gov/elected-officials/"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake County Treasurer",
+  "office_code": "county_treasurer",
+  "office_id": "33b11f52-f374-41dd-b968-600a92be612e",
+  "seat": "Treasurer"
+ },
+ {
+  "district_id": "db228548-01f0-4d23-9fd3-169c55ff6593",
+  "id": "04f32a58-5adf-487f-8504-12825294ba7b",
+  "incumbent": {
+   "name": "Bryce Williams",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "d4766b25-4211-4549-962a-267b7be8d909",
+  "id": "4b7facb4-17cc-4bc0-969c-0a8054609bcd",
+  "incumbent": {
+   "name": "Julie Jackson",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "c3fc5236-fc98-4688-88ca-a44a6e458d0e",
+  "id": "5a515b34-75ee-47d6-a5f3-ba050f329dab",
+  "incumbent": {
+   "name": "Darrell Robinson",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "c97c99e2-2989-4cb1-a6fd-100763a375e6",
+  "id": "e8171605-9e5c-4d97-bfd0-333d6faeb208",
+  "incumbent": {
+   "name": "Jackson H. Lewis",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "96625f47-2946-4ac5-b1d1-cff36e31c1ea",
+  "id": "fbd109f5-e02b-42b0-9294-969b2f3bc4f3",
+  "incumbent": {
+   "name": "Kelly Taeoalii",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Murray School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "7b499d7b-ed32-457d-8b07-6c9224c4eb02",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "6b7852b4-33dc-452c-975c-9496b7af792a",
+  "id": "2ed1190c-8151-4271-8bd0-e391d770b6c3",
+  "incumbent": {
+   "name": "Amber Shill",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "4a8d4c53-ed00-4050-9b15-1550802f4bd1",
+  "id": "8ef430f2-c644-4cf2-9379-fd4cfa30f44d",
+  "incumbent": {
+   "name": "Kami Anderson",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Murray School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "7b499d7b-ed32-457d-8b07-6c9224c4eb02",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "a2000e13-7e27-43af-9922-790da52bf467",
+  "id": "a3abfaac-d9b6-45a3-ab2c-86c092c779bb",
+  "incumbent": {
+   "name": "Clarke Nelson",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "8ca9328c-b979-4d01-b03b-c63fd760da41",
+  "id": "a9ee1cd3-8a5f-44de-b5bc-af7bd5d6c048",
+  "incumbent": {
+   "name": "Brian W. Barnett",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "00e3d2ce-7669-43f8-bc08-ab080c7d1e48",
+  "id": "ef2cb1ae-7aa3-4772-b793-f01da6bfd36b",
+  "incumbent": {
+   "name": "Charlotte Fife-Jepperson",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "b8d5933a-29ba-4d53-8d2f-1dd192b4c53b",
+  "id": "a53077dd-5509-4493-b786-50571d37ee91",
+  "incumbent": {
+   "name": "Suzanne Wood",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "f7fc61d2-edc1-4715-a02d-839a7cec5b2d",
+  "id": "ae77cf52-60b6-4977-b4c3-5a0d8fb66f53",
+  "incumbent": {
+   "name": "Katie Dahle",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "0405fc76-2085-4e96-b426-04e70db3370c",
+  "id": "ba7fc0a5-315e-46be-b41f-f917dd225612",
+  "incumbent": {
+   "name": "Connie Burgess",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "0bf09561-3eb5-42eb-aea9-3149b0e4e48b",
+  "id": "c3304112-52df-4735-9923-576b8741cbab",
+  "incumbent": {
+   "name": "Jill Weight",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Murray School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "7b499d7b-ed32-457d-8b07-6c9224c4eb02",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "3764f024-6c58-416e-bf68-de78862a02ab",
+  "id": "c7fa52e5-a21d-4599-b77a-3751273a59a7",
+  "incumbent": {
+   "name": "Ashley Anderson",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "a22692eb-2329-4040-8375-162298e308e1",
+  "id": "0a2fe27b-6213-4847-b636-0b99c65b8a08",
+  "incumbent": {
+   "name": "Erin Barrow",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "b8096f2d-68f7-4d15-affe-dc24279919bc",
+  "id": "4914a349-8037-497c-951f-8dd4e964cc38",
+  "incumbent": {
+   "name": "Nicole McDermott",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "b727c4b7-f2c1-401c-b5d4-744e1e2bb7c5",
+  "id": "49b55957-9576-40bb-9617-c579fd2275a8",
+  "incumbent": {
+   "name": "Andrew Edtl",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "5028b5bf-bda1-40f2-9e20-aa7abf32882a",
+  "id": "704bbf70-9ae0-49ef-afca-80ec29a4d15c",
+  "incumbent": {
+   "name": "Elizabeth Payne",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Murray School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "7b499d7b-ed32-457d-8b07-6c9224c4eb02",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "01de4f7d-20e4-45fc-ad78-df06693e3036",
+  "id": "9d8ae38e-cfc9-46db-8d48-c2b8337ad3c1",
+  "incumbent": {
+   "name": "Nate Salazar",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "5eaf3db7-b465-4ede-8e1b-1e1806d36ac3",
+  "id": "6884e829-e385-4f43-999a-e207253bfe61",
+  "incumbent": {
+   "name": "Karen Pedersen",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "7cd846f8-74b6-4a55-856d-904d0ea6da49",
+  "id": "893b447b-7680-4888-a021-ce09d812b7ad",
+  "incumbent": {
+   "name": "Kim Chandler",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "7c1026b9-ad52-4b8b-ae61-1b45de1547d8",
+  "id": "9eaa5ba0-3b99-4031-88b8-658053cf7572",
+  "incumbent": {
+   "name": "Mohamed Baayd",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "e67d3795-e83e-43d2-ba91-8e32c9cc02ea",
+  "id": "d7337bff-d4af-4fbc-88b7-9cac2cacc16f",
+  "incumbent": {
+   "name": "Bryce Dunford",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "dbb0c65c-e6b1-4cde-b24b-1e75667dbece",
+  "id": "e968bc07-e711-4333-8c5a-905c205fc7ae",
+  "incumbent": {
+   "name": "Jaren Cooper",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Murray School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "7b499d7b-ed32-457d-8b07-6c9224c4eb02",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "8e2be480-aaac-408c-bd94-fb304cea68f8",
+  "id": "000827b3-13ae-40c5-b84c-c2d679761133",
+  "incumbent": {
+   "name": "Amanda Oaks",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "174b20bf-3736-4702-8301-c6d464775e0d",
+  "id": "6670d9f4-5fab-4301-9632-26811a882e02",
+  "incumbent": {
+   "name": "Bryan Jensen",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "f2474a5a-37cc-4e1b-a5ec-eea01063b9e9",
+  "id": "dce11e5a-1903-4815-85a3-23e5c8d88a45",
+  "incumbent": {
+   "name": "Karyn Winder",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "a537c57d-7497-4788-a6b0-22e79d0b68c7",
+  "id": "f1c54ece-cd27-46c2-b7ec-45fd0ad340a9",
+  "incumbent": {
+   "name": "Niki George",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "50037683-0dc0-4d39-93fa-aa8f0c919985",
+  "id": "1d57061a-4cc8-48f4-8c39-603d81bc9f06",
+  "incumbent": {
+   "name": "Kris Nguyen",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Granite School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "c93bd9f7-3c1d-4478-bcc5-f84bc1bdf145",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "6dcfc367-3580-4be0-b118-3f491d699014",
+  "id": "1e67a1b4-dd37-446a-bedd-af814d10e7b1",
+  "incumbent": {
+   "name": "Lisa Dean",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2026-11-03",
+   "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+   "name": "2026 General Election"
+  },
+  "office": "Jordan School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "40d25ca7-d24f-4811-bb25-f6865eeccbb6",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "f0c543e4-6ebf-4180-a828-de9e78e4834e",
+  "id": "b87ec94f-8ecc-429d-88ae-c6a7489f8025",
+  "incumbent": {
+   "name": "Amanda Longwell",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Salt Lake School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "cd2cb888-650e-475d-a475-e7618d60e88e",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "9cb34b23-4104-4917-a73a-dcea8ab9a5fd",
+  "id": "d4f82c37-9e9d-4070-b08d-546a5e141dae",
+  "incumbent": {
+   "name": "Holly Neibaur",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer)",
+    "retrieved_at": "2026-12-19T08:16:38.259163Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "Canyons School Board (district seat)",
+  "office_code": "local_school_board",
+  "office_id": "447744f6-9286-402b-ac48-288434c6ceb3",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "5aa96869-cd34-4748-94af-1fdef7352001",
+  "id": "1b18f0ab-f12f-432d-8705-1e245176c1e7",
+  "incumbent": {
+   "name": "Karen Lang",
+   "source": {
+    "publisher": "West Valley City",
+    "retrieved_at": "2026-12-19T07:56:19.503872Z",
+    "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": null,
+  "office": "West Valley City Mayor",
+  "office_code": "mayor",
+  "office_id": "cc0bd14c-bf09-4239-b85a-2539e7861997",
+  "seat": "Mayor"
+ },
+ {
+  "district_id": "691e7798-bcff-4def-b436-c26d343328cf",
+  "id": "3efcffbe-5bb5-4cc1-9555-2ce30d09f37d",
+  "incumbent": {
+   "name": "Benjamin K. Nadolski",
+   "source": {
+    "publisher": "Ogden City",
+    "retrieved_at": "2026-12-19T07:56:18.817806Z",
+    "url": "https://www.ogdencity.gov/169/Mayor"
+   },
+   "term_end": "2027-12-31",
+   "term_start": "2024-01-01"
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Ogden Mayor",
+  "office_code": "mayor",
+  "office_id": "47d7a3e5-0e49-42b2-99b2-81a6bb34ab91",
+  "seat": "Mayor"
+ },
+ {
+  "district_id": "d281f830-a685-488a-826a-034c200a5c4e",
+  "id": "b3fe739d-d3e1-49f7-8488-114d0a0a8672",
+  "incumbent": {
+   "name": "Erin Mendenhall",
+   "source": {
+    "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+    "retrieved_at": "2026-12-19T07:56:19.412599Z",
+    "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+   },
+   "term_end": null,
+   "term_start": null
+  },
+  "level": "local",
+  "next_election": {
+   "election_date": "2027-11-02",
+   "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+   "name": "2027 Municipal General Election"
+  },
+  "office": "Salt Lake City Mayor",
+  "office_code": "mayor",
+  "office_id": "2d1453f8-95c4-4d61-9c3b-d07eca9f0c61",
+  "seat": "Mayor"
+ },
+ {
+  "district_id": "f1df1bd8-7d75-4fe9-bc9d-2d172628e1c2",
+  "id": "f0f19793-867e-47df-a51c-caaca2a6e8dd",
+  "incumbent": null,
+  "level": "local",
+  "next_election": null,
+  "office": "Provo Mayor",
+  "office_code": "mayor",
+  "office_id": "9842dd93-abf6-46a8-91ab-125aff2fe6f6",
+  "seat": "Mayor"
+ },
+ {
+  "district_id": "153f4273-5d7b-4373-814d-dac0d0c2224b",
+  "id": "93d6eea4-e40e-4f13-abd9-8a81ab1c785f",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "9d9205bd-840a-4255-b4e7-802d9f07a9cc",
+  "id": "73a4eae2-c9d3-48ff-aae5-13eab056b743",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 10"
+ },
+ {
+  "district_id": "866726d3-7e7e-4f44-8674-e174ff23cffc",
+  "id": "e299ba04-0633-429d-aef4-0421902b43ce",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 11"
+ },
+ {
+  "district_id": "7c41113c-acde-4dab-8fc1-1c6c8cdb730f",
+  "id": "9a57e8ba-b68c-4792-91e6-fbfd1b6b0fcd",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 12"
+ },
+ {
+  "district_id": "82846ba9-8d8a-4906-829b-2481a69a7b6e",
+  "id": "01bac03b-98a0-44e1-b830-4d91d07e8a9e",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 13"
+ },
+ {
+  "district_id": "99f3b0d3-0a29-4dc6-9ad6-fcb670c7b7b3",
+  "id": "421a65fe-d8ec-46d5-a94d-18021c954346",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 14"
+ },
+ {
+  "district_id": "29290e8b-35d3-42b3-8096-d86118d5aaeb",
+  "id": "d022f310-dffe-4fd9-bfa1-a0daae25a875",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 15"
+ },
+ {
+  "district_id": "85a2debe-d3ea-4ae0-821f-d990e23176cc",
+  "id": "b79c7192-a211-49b5-a3a1-50e5f40c403f",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 16"
+ },
+ {
+  "district_id": "07a672fa-b67d-4c85-9a83-192c74f6fcf8",
+  "id": "dccfe921-d14a-4fc2-9f86-b24559b570b6",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 17"
+ },
+ {
+  "district_id": "93ca10c8-29c5-4b90-9ac4-fb0155d4653b",
+  "id": "14d00e7f-6f7b-4821-8e6e-2f1176bf3029",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 18"
+ },
+ {
+  "district_id": "c2f1de68-6d25-494d-b4e4-9de4c78f0bc0",
+  "id": "88341228-da32-478d-b833-620e4d8fe37f",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 19"
+ },
+ {
+  "district_id": "b4c1027e-0bbf-4e5c-b868-a1112e64da9f",
+  "id": "1d6e2c85-4aef-44e5-a6f2-ae27e36c4131",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "de67f488-be02-419a-9fb0-f628f5b7e331",
+  "id": "0345a90a-6612-4bf6-9054-97382027a7f0",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 20"
+ },
+ {
+  "district_id": "07a978c0-7c72-4543-b691-7f5dda98cce8",
+  "id": "1352779c-94ba-4002-bcb1-7e87f5af219b",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 21"
+ },
+ {
+  "district_id": "44b7f1d3-e421-4a9e-af36-ee27f70a60e8",
+  "id": "a2cba641-241e-414c-be2a-86ebfe5f7721",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 22"
+ },
+ {
+  "district_id": "4b0ded8e-7f2a-4438-ad21-5dec3122eaf4",
+  "id": "8762283f-41a3-4759-8262-e96e203af952",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 23"
+ },
+ {
+  "district_id": "6013fae6-efef-457c-aef0-f601a924e381",
+  "id": "21728bf9-0af1-4f1d-aa9e-2382a9ce84e5",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 24"
+ },
+ {
+  "district_id": "f590c9e5-72f1-4315-b791-489e41a74649",
+  "id": "061ccc7a-ddd4-4403-a547-d63b085df1f2",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 25"
+ },
+ {
+  "district_id": "7fba8448-e05c-4080-a17d-c3a6073b3bbd",
+  "id": "c729ef1d-6c92-4f11-80ca-077097b7034c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 26"
+ },
+ {
+  "district_id": "1ce4d2be-afbc-4e20-aaf1-8c79a503721a",
+  "id": "30efb72e-c09f-4495-81bb-f45cb06d0942",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 27"
+ },
+ {
+  "district_id": "22ae38d2-43fe-44f9-9cb5-8d159984c5c9",
+  "id": "b5f193d6-2325-4a6b-afd2-3ca86fde2b4c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 28"
+ },
+ {
+  "district_id": "5b89ca4f-49ee-42a6-98f9-c2c850ae9a81",
+  "id": "c7edc342-5a7f-4561-b749-af3b568af8df",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 29"
+ },
+ {
+  "district_id": "e0475ec5-954a-4319-ab78-c0bcbe48a2b2",
+  "id": "a810ff24-92fb-4abe-8bd2-3eb17fd67e10",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "94b0ab54-0ff5-4e0f-9007-92be33e91b1f",
+  "id": "b1cd1ed2-e900-48f6-92ba-afed8adff376",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 30"
+ },
+ {
+  "district_id": "c1c06d25-bbec-46e4-8a22-a7773711a8fe",
+  "id": "4fa72b84-869f-4866-bbd0-7c9182aeb9b8",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 31"
+ },
+ {
+  "district_id": "fde84c47-8d62-4c74-ad23-62f46870e8a0",
+  "id": "7193b293-76cb-44ad-9194-950968441637",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 32"
+ },
+ {
+  "district_id": "4b6a6dbb-d88e-4361-8872-8fefe771fb90",
+  "id": "14d61f55-1573-455e-b70c-50c846d0b4ca",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 33"
+ },
+ {
+  "district_id": "4f20c418-e659-4842-917d-891c931ff05b",
+  "id": "02c4e51f-1710-4f7c-9df4-2b535aac66f1",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 34"
+ },
+ {
+  "district_id": "694db104-abcb-4429-89da-d80993f21eda",
+  "id": "1cace32a-ae11-4a2a-b7e0-70966f4e2bd0",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 35"
+ },
+ {
+  "district_id": "693a41ff-c7c9-4e77-aa1e-588eb968f085",
+  "id": "9adf335c-dc75-4b92-bbe2-c5f6ea4ed0d6",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 36"
+ },
+ {
+  "district_id": "27cddf7b-0659-432d-9cb4-847e25196cca",
+  "id": "a095a4c6-26bb-4c04-a83a-fa9d67d3fc25",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 37"
+ },
+ {
+  "district_id": "bc516a61-24c4-4eb3-af55-b2eb674b025b",
+  "id": "f8ea0c9b-90b4-4168-8cca-f3458b9c8e37",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 38"
+ },
+ {
+  "district_id": "626bbe26-93a9-4af4-801a-f144e7185344",
+  "id": "f54eaf2f-21d8-4e4a-80ce-699e49c71d73",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 39"
+ },
+ {
+  "district_id": "001926a8-6ddc-4527-9150-54f6b1596d86",
+  "id": "2f549155-db48-4bc0-9a3b-49b0c13fed7d",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "6db4fe03-d30b-4f33-8393-8f3213159af6",
+  "id": "67d900e5-d902-4c65-9ad1-2e6703197685",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 40"
+ },
+ {
+  "district_id": "cef7ea6e-4226-454b-bd50-35a98f7310de",
+  "id": "0d741716-ade1-4f22-8740-bef2721fed20",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 41"
+ },
+ {
+  "district_id": "d742f9b5-2d04-46fb-b59b-4b3a0af95543",
+  "id": "515a928f-0eb4-4fcd-889b-ac968bae3d22",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 42"
+ },
+ {
+  "district_id": "a02c19a0-bd5d-4cf9-bae0-42ac76e5f1b9",
+  "id": "9691f546-d2f6-4cbf-bc29-a6853d0b5c8c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 43"
+ },
+ {
+  "district_id": "aa7c9828-de35-408b-9309-8e60b3bbfdea",
+  "id": "85d9a133-e7bf-40e8-978b-8728ebe79027",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 44"
+ },
+ {
+  "district_id": "a0334fcb-876a-4113-a28b-111043267d9c",
+  "id": "c8366a4b-7b57-4008-9e8f-c44667898331",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 45"
+ },
+ {
+  "district_id": "d0eb61cf-2a5c-4f72-b49d-d93a93783661",
+  "id": "57fb6f9a-432e-48b2-b2d1-c9d57a0888bc",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 46"
+ },
+ {
+  "district_id": "f40f4a4c-9ac9-467d-a59d-10169a7af7fc",
+  "id": "b9ee35f2-3d4d-4835-b85e-40d1b54d4e3b",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 47"
+ },
+ {
+  "district_id": "e5efd172-18aa-4a36-9fde-29636886bbe2",
+  "id": "28aa65e0-8cfc-451a-a907-35ec1d9b17e9",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 48"
+ },
+ {
+  "district_id": "74f93ccb-1ec3-44af-be0e-f704f06f9f47",
+  "id": "4712f096-5064-4cc9-abf4-41809d33bf6c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 49"
+ },
+ {
+  "district_id": "757fe673-42e1-40ef-933c-5a90b81736cc",
+  "id": "3148c247-0177-41f3-bcfd-1b1bf30eee84",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "6e82d01a-1ddf-4419-b15b-eab16d853452",
+  "id": "849d74fa-2c37-42f2-8bf0-d7c915cda7fe",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 50"
+ },
+ {
+  "district_id": "524ed877-341e-4c8e-8693-fd0b18e6b670",
+  "id": "3e95baf5-8105-494a-beb5-837f8efa4731",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 51"
+ },
+ {
+  "district_id": "3f2e96ea-c972-471a-92a6-98b4d82fcf43",
+  "id": "55fac164-eb1e-4b1f-8c25-b95812adae31",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 52"
+ },
+ {
+  "district_id": "c137fc90-7ba4-40ab-b9a5-f44dde48ffaf",
+  "id": "774fb960-6de1-4eba-a0d2-cb9f64a4a8f9",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 53"
+ },
+ {
+  "district_id": "85003a3f-bda7-4392-bd86-2fee44ef9f22",
+  "id": "a744625a-a431-4deb-80ac-d13848ed5a58",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 54"
+ },
+ {
+  "district_id": "d2277b14-f107-4ef3-ad3d-dd68e0b8bf3e",
+  "id": "5809456b-665e-4456-8f5c-1a9d0348948f",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 55"
+ },
+ {
+  "district_id": "d6a13342-4171-4ae7-9995-f2b2ff1b2e0e",
+  "id": "52e4d3b0-22b8-4bf0-b446-4be031bb85d1",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 56"
+ },
+ {
+  "district_id": "90648754-a834-43d9-9e58-a1fe64df2526",
+  "id": "6229ac6c-d4f1-4faf-8e26-95ea62fd8899",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 57"
+ },
+ {
+  "district_id": "4882fa46-64ff-49a0-9dba-73b719d9054d",
+  "id": "a3558c3b-8e41-4806-ac6a-1b9e8ebcec3c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 58"
+ },
+ {
+  "district_id": "c0d9ffc7-d966-4125-8fa9-d085e9a5627a",
+  "id": "882c3334-bb36-4dad-9940-2a8db24fc739",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 59"
+ },
+ {
+  "district_id": "82c093c3-e8ba-4738-ba84-e814f214f856",
+  "id": "0077bb41-e8e7-4f91-85b9-d7494fb84cd6",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "2f4e7b38-3df0-4333-baaa-fc597970e580",
+  "id": "531e1fdf-3bbd-49e4-a14b-a5c8daa74fa3",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 60"
+ },
+ {
+  "district_id": "b5a15865-9b10-43d1-9b10-ea51838662f7",
+  "id": "8e1b16e8-48ac-4d52-85d0-d8b4ea874b1d",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 61"
+ },
+ {
+  "district_id": "1e47021f-167d-49aa-82f5-9c1fba141ce4",
+  "id": "15405afb-634f-4c2c-be1b-39a581a1ac5d",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 62"
+ },
+ {
+  "district_id": "87c2d4d9-9b6b-4bb9-9565-ddcc6c687519",
+  "id": "4c109ef6-8bba-428a-a183-55dd9dc74d6d",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 63"
+ },
+ {
+  "district_id": "e25389d5-56b1-4624-ac30-b831f033be52",
+  "id": "7b6f1b42-2b90-4178-8c32-39c98ad1fcbf",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 64"
+ },
+ {
+  "district_id": "94768cd3-df61-4fa9-b416-e4857977e6c1",
+  "id": "235e8a23-ac65-411a-abeb-f91538b1924f",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 65"
+ },
+ {
+  "district_id": "e2aa1039-4aa7-4ea9-bc25-e842cf8f9e1a",
+  "id": "65d7b311-9e2d-40f3-979c-a25ec9fbb8b2",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 66"
+ },
+ {
+  "district_id": "89f6859d-fc3d-4643-9347-8c6d5f745a08",
+  "id": "ff616dde-c717-4f38-99dc-046c8104a2c6",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 67"
+ },
+ {
+  "district_id": "a483b006-3f7c-4c81-984f-0bba0748ff38",
+  "id": "d2524c08-744a-4b1f-8317-400efe1c23ec",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 68"
+ },
+ {
+  "district_id": "27220e40-3902-477d-b5ee-b6266cc19a67",
+  "id": "11a1d001-e9ed-43e5-a9fd-58002934da3a",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 69"
+ },
+ {
+  "district_id": "943cb7c9-b247-4993-9877-22ec56b96260",
+  "id": "8179cca0-6797-4d95-bc4c-b8f4573e38cc",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "900ec837-3910-41cd-b21a-c23f0ede0a41",
+  "id": "4979d69c-3be6-4191-b2d3-7c99df6f4e9c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 70"
+ },
+ {
+  "district_id": "6a89639f-893c-452d-9514-769ffef22e4f",
+  "id": "9f560868-59c5-4fa5-a071-7983511ae9c0",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 71"
+ },
+ {
+  "district_id": "6a55e4bc-41f6-4cc1-9386-2af6137b92ac",
+  "id": "51183a0d-d47c-4fde-9dd0-c0ba9f91ffa4",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 72"
+ },
+ {
+  "district_id": "d8c09629-2638-4af8-a8ef-79c3a7802bd0",
+  "id": "9bcb515d-e2c7-4489-9d02-badcda564108",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 73"
+ },
+ {
+  "district_id": "fed261c2-0055-4d70-bc4e-3e930b35045b",
+  "id": "67515f2a-8c54-4146-8f18-e6b213c3cb04",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 74"
+ },
+ {
+  "district_id": "11b3ef39-0cb4-451c-8f8d-f048b3e92350",
+  "id": "7f5d3865-2237-468c-8ffc-7bea2a51cfc2",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 75"
+ },
+ {
+  "district_id": "4e5565a7-c790-4737-a1d5-45bc15d73441",
+  "id": "dd7b74ea-2255-41b6-bb89-b0cd18de3446",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 8"
+ },
+ {
+  "district_id": "f331356a-5f28-422c-8d2c-b77d65db7728",
+  "id": "4e4657cd-8280-4846-9e41-4debe435ecfc",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State House of Representatives",
+  "office_code": "state_house",
+  "office_id": "1abab212-f802-4ea4-b40c-860c0b3459ba",
+  "seat": "District 9"
+ },
+ {
+  "district_id": "efede290-830c-4ea8-8979-1d0e6cc0e9f3",
+  "id": "4f12e6d3-a57b-4c8c-b33f-e269501e098f",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "9b8e5322-fa27-48bf-82ba-5b635c677faf",
+  "id": "33e1c9dc-3552-4c40-840e-825a0edd1a37",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 10"
+ },
+ {
+  "district_id": "5d6299d6-6be3-4924-9a31-28b918db9618",
+  "id": "22fba7cf-62ef-4db6-bd41-65480ccefe72",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 11"
+ },
+ {
+  "district_id": "99eac888-c7bc-466a-b253-f534719f7cf1",
+  "id": "6cee7e52-3623-4f22-8283-19940dc864a4",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 12"
+ },
+ {
+  "district_id": "83a46add-3e8c-4e9c-9d73-fc74336fae8a",
+  "id": "6c160f03-8889-46de-8d84-e66890281438",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 13"
+ },
+ {
+  "district_id": "f38087c5-055a-4679-b653-e8246d2fadc1",
+  "id": "38b536ef-5ddd-4e9f-876c-822ff567c109",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 14"
+ },
+ {
+  "district_id": "34a13b70-6b90-405b-aafd-c89d2663dbb4",
+  "id": "41e8f260-00d6-4422-af8f-3b51f5322b05",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 15"
+ },
+ {
+  "district_id": "9b09bc4a-e111-4b5e-9944-78630a959b53",
+  "id": "8e3c9933-5e60-4b23-919b-32c977293c14",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "7691b975-4ad2-4834-9225-fe6051e18d4b",
+  "id": "63be9e2a-0181-45b4-9a6a-9bec81bb45ac",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "6eedd1e1-7856-436f-beb6-dc78d155ef01",
+  "id": "79020d96-8955-4060-8786-bf3a3d08af37",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "6a1e8f22-4a56-48cb-a79d-7df46c6acb5a",
+  "id": "f9789a6e-8f1c-425d-ab5b-dfcbeac0552b",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "724db464-ccfd-4741-a881-a59544d972e9",
+  "id": "b5291d83-6421-4c8d-98fd-2ad5a56d77f3",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "3172df0f-bf1f-4e3a-acd2-750f2f990eb6",
+  "id": "4494652f-156f-4134-865b-89d4dd7d7522",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "bd1b9467-1f9a-4fa8-8094-baf600d3ea98",
+  "id": "07c93516-85c0-43a7-9baa-1588015e65de",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 8"
+ },
+ {
+  "district_id": "6fbb0a65-24c5-4c92-b9c6-08c02b3dd1e6",
+  "id": "71608b92-6c0e-403b-b88b-1c9ae05ecb33",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Board of Education",
+  "office_code": "state_school_board",
+  "office_id": "35ebd464-d351-4933-8187-04b1f9cdab93",
+  "seat": "District 9"
+ },
+ {
+  "district_id": "c0c5b66d-e5bf-441d-a684-ef856d68eccd",
+  "id": "be0e2192-2826-4728-b5d3-dc5ac438eaed",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 1"
+ },
+ {
+  "district_id": "7ff24899-ebd0-4fa2-9a44-7e74964490c6",
+  "id": "1661a9c0-645a-4063-8a2d-a7f13f6ea2d8",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 10"
+ },
+ {
+  "district_id": "dc1b77fa-c134-436c-861a-caa64ccebc71",
+  "id": "bf4cc61e-e21c-4e68-842e-60ab142559d5",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 11"
+ },
+ {
+  "district_id": "5cd4f5d6-16ca-4ea9-ad0f-e453dcad78d3",
+  "id": "279ed934-837d-436e-98cb-8d3cc52cc6ab",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 12"
+ },
+ {
+  "district_id": "c4bd0682-db93-41d1-b01c-e3f6213cbf09",
+  "id": "b081c05d-af32-4904-af2a-dec9d66126d5",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 13"
+ },
+ {
+  "district_id": "2318921a-88fc-463d-840f-5606e430675b",
+  "id": "ac7714b3-3056-4013-81ed-d28518f60d15",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 14"
+ },
+ {
+  "district_id": "2c6823ab-f247-4e42-89d0-773a30885fbb",
+  "id": "771c53c1-9491-4a4f-89ec-ea37d2f0c2b1",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 15"
+ },
+ {
+  "district_id": "d005a4d4-d46b-4178-b5a8-6b29cdec1c80",
+  "id": "e6f37318-7d7e-4ae7-8af9-79ba9f177914",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 16"
+ },
+ {
+  "district_id": "d906db08-b145-47ea-b66d-b66335cf8dd5",
+  "id": "491dabd7-82d6-4a07-9c7e-a72b212712fb",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 17"
+ },
+ {
+  "district_id": "78bf03ef-4888-492a-9db5-91f88907ed97",
+  "id": "711007aa-8065-4665-85a9-76b1246f971c",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 18"
+ },
+ {
+  "district_id": "27a0153f-4c37-4c4e-9c0b-449b70fd0939",
+  "id": "8caf23f7-68cb-496a-9aed-f5e17031eaba",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 19"
+ },
+ {
+  "district_id": "659a2435-8c09-41cc-aab5-9b6c2b8e21ab",
+  "id": "e3acd962-24cc-46b9-a037-1826078d64b8",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 2"
+ },
+ {
+  "district_id": "f43325e1-8e36-4542-9c86-244636a71f8d",
+  "id": "946c96e4-587d-44b8-b57d-c97082b8f627",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 20"
+ },
+ {
+  "district_id": "8008c4d0-f31e-4432-abe4-d8ed59b512ec",
+  "id": "14a908d8-cd8f-43c1-9336-ba12e9924343",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 21"
+ },
+ {
+  "district_id": "2ce42ff2-ae2e-48be-ba7b-c65e7454213c",
+  "id": "e91d11ef-3784-40ed-a486-36c2329171fb",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 22"
+ },
+ {
+  "district_id": "3bd8025d-1b81-4dd2-a68a-f7bcc0b8ce4e",
+  "id": "897f260c-5462-4052-a74c-adb7c6756f00",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 23"
+ },
+ {
+  "district_id": "8f1b6883-91ab-4a96-a09f-d9b0c1815654",
+  "id": "fcc85177-f176-4c55-9303-d42faec0396d",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 24"
+ },
+ {
+  "district_id": "02a2336c-78ea-4d9c-b543-944887c65754",
+  "id": "96043f0c-a50c-4c2e-884a-cd3c6573a942",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 25"
+ },
+ {
+  "district_id": "41b9b1e8-d250-48eb-9ed5-fe3318595590",
+  "id": "a3053379-126d-4cc6-b6f6-ad3688331605",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 26"
+ },
+ {
+  "district_id": "c1650d23-779c-4c85-a7b0-413446210f5b",
+  "id": "22e8b4f7-a698-4115-b60c-07b2cbd6fca7",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 27"
+ },
+ {
+  "district_id": "9d0c400e-2ba3-42be-bdde-dec6e4f26c72",
+  "id": "731ad031-97f8-451f-b0d4-1b38a6381f70",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 28"
+ },
+ {
+  "district_id": "1651473f-606b-4a8d-8f01-7c31be10d6bc",
+  "id": "42c8db52-26e9-4ec6-b0a2-81a0e9dba2df",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 29"
+ },
+ {
+  "district_id": "0d931c12-d442-44d4-aafc-4d1f7532f579",
+  "id": "fd11f47b-99ee-4894-a9e3-5497af98cc35",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 3"
+ },
+ {
+  "district_id": "c67315d5-7639-460e-ae52-54904cc836e3",
+  "id": "1d0a5e6d-b4d8-4fc2-abf6-8457744e348a",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 4"
+ },
+ {
+  "district_id": "8636fffe-32b0-4188-9690-b247df66ef84",
+  "id": "fa5cfe65-1372-4a29-807e-f81c8729f14b",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 5"
+ },
+ {
+  "district_id": "71c0c0f9-7169-456c-bfac-220c2d11650b",
+  "id": "2fa41a52-3e19-49d8-b39c-86755e810fb4",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 6"
+ },
+ {
+  "district_id": "67b38b9d-1b9c-409c-addd-2615c088794c",
+  "id": "ecf0b803-af8d-4487-a65e-54a97b55603b",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 7"
+ },
+ {
+  "district_id": "e87568c0-15aa-4518-9859-15f3ba2e2b5e",
+  "id": "1a60c5b2-bc34-48c4-9b90-d3a50b78715e",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 8"
+ },
+ {
+  "district_id": "796b2896-1fc6-40b8-8e51-7f5c0183bdca",
+  "id": "093f3329-1638-473e-8619-89b219cbd5ec",
+  "incumbent": null,
+  "level": "state",
+  "next_election": null,
+  "office": "Utah State Senate",
+  "office_code": "state_senate",
+  "office_id": "455e732c-cddc-4c6b-bec8-20785251aadb",
+  "seat": "District 9"
+ }
+]

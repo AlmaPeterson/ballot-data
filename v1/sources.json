@@ -1,0 +1,1689 @@
+[
+ {
+  "publisher": "Ogden City (GIS)",
+  "retrieved_at": "2026-12-19T07:56:18.786955+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Ogden council districts",
+  "url": "https://data.ogdencity.com/server/rest/services/Ogden_Municipal_District/FeatureServer/0"
+ },
+ {
+  "publisher": "Provo City GIS (Council Districts service)",
+  "retrieved_at": "2026-12-19T07:56:17.606018+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Provo Council Districts layer",
+  "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/0"
+ },
+ {
+  "publisher": "Provo City GIS (Council Districts service)",
+  "retrieved_at": "2026-12-19T07:56:17.538413+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Provo council districts",
+  "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/3"
+ },
+ {
+  "publisher": "Salt Lake City Corporation (Central GIS)",
+  "retrieved_at": "2026-12-19T07:56:17.151063+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Salt Lake City council districts",
+  "url": "https://maps.slc.gov/server/rest/services/BOUNDARIES/City_Council_Districts/MapServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:19.095619+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Utah House Districts 2022 to 2032",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahHouseDistricts2022to2032/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:20.595976+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Utah Municipal Boundaries",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahMunicipalBoundaries/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:19.707257+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Utah School Board Districts 2022 to 2032",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSchoolBoardDistricts2022to2032/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:21.280900+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Utah School District Boundaries",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSchoolDistrictBoundaries/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:18.633669+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Utah Senate Districts 2022 to 2032",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSenateDistricts2022to2032/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:26.364572+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Utah County Boundaries",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Utah_County_Boundaries/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Geospatial Resource Center (UGRC)",
+  "retrieved_at": "2026-12-19T00:09:18.254824+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "US Congress Districts 2026 to 2032",
+  "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/political_us_congress_districts_2026_to_2032/FeatureServer/0"
+ },
+ {
+  "publisher": "Salt Lake County Clerk (precinct layer with Lieutenant Governor's Elections Office), precincts dissolved by council district",
+  "retrieved_at": "2026-12-19T07:56:19.412599+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "West Valley City council districts",
+  "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts2023_Lookup20230323/FeatureServer/0"
+ },
+ {
+  "publisher": "Salt Lake County Clerk (precinct layer)",
+  "retrieved_at": "2026-12-19T08:16:38.259163+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Precincts_2025_Lookup (layer name in service: Test_Precincts_2025_Layer)",
+  "url": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Precincts_2025_Lookup/FeatureServer/0"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.122345+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Chris Reid",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H1-Chris-Reid.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.113009+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jason O’dell",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H1-Jason-ODell.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.117793+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Thomas Peterson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H1-Thomas-Peterson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.131911+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jim Alvey",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H10-Jim-Alvey.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.126887+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Rosemary T Lesser",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H10-Rosemary-T-Lesser.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.140290+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Dave Calder",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H11-Dave-Calder.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.136457+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Katy Hall",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H11-Katy-Hall.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.144315+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Anna Graff",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H12-Anna-Graff.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.149006+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Mike Schultz",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H12-Mike-Schultz.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.977303+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Colin Smith",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Colin-Smith.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.153674+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Erik R. Craythorne",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Erik-R.-Craythorne.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.159620+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jeffrey Anderson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Jeffrey-Anderson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.165602+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tony De Mille",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H13-Tony-De-Mille.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.176807+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Brandon Young",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H14-Brandon-Young.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.171254+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: John Taylor",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H14-John-Taylor.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.182079+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Anne Berbert",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H15-Anne-Berbert.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.187682+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ariel Defay",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H15-Ariel-Defay.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.192954+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Abigail Treasure",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H16-Abigail-Treasure.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.198031+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Bob J Stevenson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H16-Bob-J-Stevenson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.207847+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Eric Last",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H17-Eric-Last.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.219595+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Paul Cutler",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H18-Paul-Cutler-1.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.213489+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Scott Troxel",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H18-Scott-Troxel.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.226045+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Raymond P. Ward",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H19-Raymond-Ward-1.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.236569+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Barbara J. Haggerty",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H2-Barbara-Haggerty.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.231610+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Mike Petersen",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H2-Mike-Petersen.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.241296+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Melissa Ballard",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H20-Melissa-Ballard.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.246202+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Phil Graves",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H20-Phillip-Graves.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.251336+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Stephen Otterstrom",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H21-Stephen-Otterstrom.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.256325+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Char Varga",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H22-Char-Varga.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.260263+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jen Dailey-Provost",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H22-Jen-Dailey-Provost.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.265269+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Cabot W Nelson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H23-Cabot-W-Nelson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.270219+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Franklin D. Robinson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H23-Franklin-D.-Robinson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.275411+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Hoang Nguyen",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H23-Hoang-Nguyen.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.284866+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Braeden J. Oswald",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H24-Braeden-J.-Oswald.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.280244+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Grant Amjad Miller",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H24-Grant-Amjad-Miller.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.293690+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Angela Romero",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H25-Angela-Romero.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.289375+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Richard T Nowak",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H25-Richard-T-Nowak.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.301913+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Matt Macpherson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H26-Matt-MacPherson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.297941+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Michael E Finch",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H26-Michael-E-Finch.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.306717+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Anthony Loubet",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H27-Anthony-Loubet.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.310989+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Liz Oates",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H27-Liz-Oates.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.322296+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Anita Dalrymple",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H28-Anita-Dalrymple.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.315004+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Nicholeen Peck",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H28-Nicholeen-Peck.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.318754+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Wales Nematollahi",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H28-Wales-Nematollahi.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.340224+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jonathan Garrard",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Jonathan-Garrard.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.330949+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Sara Snow",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Sara-Snow.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.326342+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Sheldon Birch",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Sheldon-Birch.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.335267+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tynley Bean",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H29-Tynley-Bean.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.344986+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jason E. Thompson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H3-Jason-E.-Thompson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.353714+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Dave Parke",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H30-Dave-Parke.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.358655+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jake Fitisemanu",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H30-Jake-Fitisemanu.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.362598+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Melody Jones",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H31-Melody-Jones.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.367207+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Verona Mauga",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H31-Verona-Mauga.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.371944+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Aileen Hampton",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H32-Aileen-Hampton.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.376540+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Sahara Hayes",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H32-Sahara-Hayes.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.385625+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Anna Reeves",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H33-Anna-Reeves.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.381221+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Doug Owens",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H33-Doug-Owens.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.390446+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Julie Jackson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H34-Julie-Jackson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.394878+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Monique I. Ketcham",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H35-Monique-I.-Ketcham.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.399225+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Rosalba Dominguez",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H35-Rosalba-Dominguez.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.404026+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jim Dunnigan",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H36-Jim-Dunnigan.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.412034+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ashlee Matthews",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H37-Ashlee-Matthews.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.415980+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Casey Saxton",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H37-Casey-Saxton.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.425007+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Chris McConnehey",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H38-Chris-McConnehey.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.429340+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Drew Howells",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H39-Drew-Howells.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.433748+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ken Ivory",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H39-Ken-Ivory.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.438247+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tiara Auxier",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H4-Tiara-Auxier.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.442587+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Zane Woolstenhulme",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H4-Zane-Woolstenhulme.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.446752+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Andrew Stoddard",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H40-Andrew-Stoddard.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.452108+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Darren Croft",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H41-Darren-Croft.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.457551+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: John Arthur",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H41-John-Arthur.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.463125+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Clint Okerlund",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H42-Clint-Okerlund.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.468446+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Iva Williams",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H42-Iva-Williams.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.477951+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ofa Matagi",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H43-Ofa-Matagi.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.473234+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Steve Eliason",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H43-Steve-Eliason.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.483395+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jess Birtcher",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H44-Jess-Birtcher.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.489196+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jordan Teuscher",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H44-Jordan-Teuscher.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.500402+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Rod Moser",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H45-Rod-Moser.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.505932+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Braxten Rutherford",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H46-Braxten-Rutherford.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.510881+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Cal Roberts",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H46-Cal-Roberts.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.515098+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Mark A. Strong",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H47-Mark-A.-Strong.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.520108+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Benyde Walker",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H48-Benyde-Walker.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.525208+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jake Hunsaker",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H48-Jake-Hunsaker.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.534198+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Candice B. Pierucci",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H49-Candice-B.-Pierucci.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.530285+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Lillian Bowles",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H49-Lillian-Bowles.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.541777+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Casey Snider",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H5-Casey-Snider.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.538182+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kendra Penry",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H5-Kendra-Penry-1.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.549942+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kristin Meyer",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H50-Kristin-Meyer.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.545907+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Stephanie Gricius",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H50-Stephanie-Gricius.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.558981+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Brett Nielsen",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H51-Brett-Nielsen.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.554580+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Leah Hansen",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H51-Leah-Hansen.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.568931+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Cory Maloy",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H52-Cory-Maloy.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.563887+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Nicole Melling",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H52-Nicole-Melling-.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.583260+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: John Boyd",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H53-John-Boyd.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.578627+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kay J. Christofferson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H53-Kay-J.-Christofferson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.574154+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kevin R Slater",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H53-Kevin-R-Slater.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.592207+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kristen S. Chevrier",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H54-Kristen-S.-Chevrier.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.604741+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jon Hawkins",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H55-Jon-Hawkins.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.598044+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Travis Hysell",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H55-Travis-Hysell.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.610013+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Natassja Grossman",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H56-Natassja-Grossman.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.614613+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Val L. Peterson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H56-Val-L.-Peterson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.620074+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Nelson Abbott",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H57-Nelson-Abbott.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.624931+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: David Shallenberger",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H58-David-Shallenberger.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.629846+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Karli Black",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H58-Karli-Black.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.634701+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Celeste T. Johnson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H59-Celeste-T.-Johnson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.639820+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Luke Searle",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H59-Luke-Searle.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.645261+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: James Rich",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H6-James-Rich.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.650962+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Rob Bishop",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H6-Rob-Bishop.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.656943+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Grant Pace",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H60-Grant-Pace-.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.675157+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jennifer K Doud",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H61-Jennifer-K-Doud.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.662906+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Lisa Shepherd",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H61-Lisa-Shepherd.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.686677+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: David Chappell",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H62-David-Chappell.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.680907+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Norm Thurston",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H62-Norm-Thurston.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.703222+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Julie Smith",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H63-Julie-Smith.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.691717+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Mark Youngquist",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H63-Mark-Youngquist.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.696883+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Stephen L. Whyte",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H63-Stephen-L.-Whyte.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.715082+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jackie Larson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H64-Jackie-Larson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.720918+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Doug Welton",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H65-Doug-Welton.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.732364+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Breanne Mashek",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H66-Breanne-Mashek.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.726866+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Russ Hatch",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H66-Russ-Hatch.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.737489+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Troy Shelley",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H66-Troy-Shelley.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.743151+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Carl Ingwell",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H67-Carl-Ingwell.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.748471+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jr Bird",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H67-JR-Bird.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.761958+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Scott H Chew",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H68-Scott-H-Chew.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.755266+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Sonya Ray",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H68-Sonya-Ray.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.774824+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Logan J. Monson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H69-Logan-J.-Monson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.768222+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tracie Yellowman Tso",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H69-Tracie-Yellowman-Tso.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.780805+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Bianca Mittendorf",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H7-Bianca-Mittendorf.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.787408+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ryan D. Wilcox",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H7-Ryan-D.-Wilcox.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.794060+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Carl R. Albrecht",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H70-Carl-Albrecht.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.807474+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Stacey D. Pendergraft",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H70-Stacey-Pendergraft.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.800815+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Zeno B. Parry",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H70-Zeno-B.-Parry.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.813647+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Rex P Shipp",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H71-Rex-P-Shipp.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.819531+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Thomas Loveheart",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H71-Thomas-Loveheart.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.830609+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: April A Pinkston",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H72-April-Pinkston.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.825496+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Eva M Weldon",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H72-Eva-M-Weldon.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.835418+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Joseph Elison",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H72-Joseph-Elison.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.844962+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Colin W. Jack",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H73-Colin-Jack.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.839710+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Glenn D Webb",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H73-Glenn-D-Webb.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.854143+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jeffrey N Lipe",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H74-Jeffrey-N-Lipe.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.849673+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: R. Neil Walter",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H74-R.-Neil-Walter.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.865400+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Walt Brooks",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H75-Walt-Brooks.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.880932+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jason B Kyle",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H8-Jason-B-Kyle.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.870423+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kim James",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H8-Kim-James.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.890543+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Angela Choberka",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H9-Angela-Choberka.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.885821+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jake Sawyer",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/H9-Jake-Sawyer.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.202320+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Lili Bitner",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-17-Lilian-Bitner.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.587265+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kristina Robinson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-54-Kristina-Robinson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.669176+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Alan Jimenez",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-61-Alan-Jimenez.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.875935+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Libby Shelton",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/HD-8-Libby-Shelton.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.944088+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Claudia Bigler",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S1-Claudia-Bigler.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.955217+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Julie Quinlan",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S1-Julie-Quinlan.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.949694+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Scott Sandall",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S1-Scott-Sandall.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.964944+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Brooks Benson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S11-Brooks-Benson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.960367+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Emily Buss",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S11-Emily-Buss.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.969222+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Deidre Tyler",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S12-Deidre-Tyler.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.973263+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Karen Kwan",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S12-Karen-Kwan.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.981192+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ryan L. Mahoney",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S13-Ryan-L.-Mahoney.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.985287+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Silvia Catten",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S13-Silvia-Catten.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.989858+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Stephanie Pitcher",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S14-Stephanie-Pitcher.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.993744+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: A Dane Anderson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S18-A-Dane-Anderson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.998262+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Doug Fiefia",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S18-Doug-Fiefia.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.003276+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kirk Cullimore",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S19-Kirk-Cullimore.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.007702+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Shana Anderson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S19-Shana-Anderson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.012051+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Annette McRae",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S20-Annette-McRae.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.016664+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Ronald M Winterton",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S20-Ronald-M-Winterton.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.028293+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Brady Brammer",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S21-Brady-Brammer.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.022058+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kandee Myers",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S21-Kandee-Myers.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.033563+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Wayne Woodfield",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S21-Wayne-Woodfield.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.042885+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Keith Grover",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S23-Keith-Grover.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.038791+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tucker Smith",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S23-Tucker-Smith.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.047393+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Evan J Vickers",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S28-Evan-J-Vickers.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.052027+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Richard S Robillard",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S28-Richard-Robillard.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.494927+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tracy Miller",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S45-Tracy-Miller.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.061941+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: \"cj\" Christina Hernandez",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S5-CJ-Christina-Hernandez.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.056761+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jill F. Koford",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S5-Jill-F.-Koford.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.077877+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jared Neal",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S6-Jared-Neal.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.067567+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Josh Smith",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S6-Joshua-Smith.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.072605+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tami Tran",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S6-Tamara-Tran.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.093383+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Garret Rushforth",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S7-Garret-Rushforth.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.087900+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jeffrey Ostler",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S7-Jeffrey-Olster.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.083205+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Stephanie Hollist",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S7-Stephanie-Hollist.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.107851+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: J. Lowry Snow",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S9-J.-Lowry-Snow.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.102691+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jen Plumb",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S9-Jen-Plumb.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.097989+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Thaddeus A Evans",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/S9-Thaddeus-A-Evans.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.900611+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Jennie Earl",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-1-Jannie-Earl.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.911082+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Lacey Peterson",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-11-Lacey-Peterson.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.905768+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Tracy J. Nuttall",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-11-Tracy-J.-Nutall.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.916350+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Linda Hanks",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-14-Linda-Hanks.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.921996+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Kacee Weaver",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-2-Kacee-Weaver.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.927560+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Leann Wood",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-4-LeAnn-Wood.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.932932+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Sarah Reale",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-5-Sarah-Reale.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.943575+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Erin Longacre",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-7-Erin-Longacre.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.954736+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Araueni Olivares",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-8-Araueni-Olivares.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.949148+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Nicole McDermott",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE-8-Nicole-McDermott.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.938369+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: James Martin",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USBE7-James-Martin.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.895048+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Cathy Callow-Heusser",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/01/USEB-1-Cathy-Callow-Heusser.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.938888+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Michael R. Stoddard",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/03/CD3-Michael-R.-Stoddard.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.349238+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Patrick Belmont",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/03/H3-Patrick-Belmont.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:20.928383+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Elias Henry Montgomery",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/06/CD1-Elias-Henry-Montgomery.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.408070+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Blake Townsend",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/08/H36-Blake-Townsend.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.420352+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Sergio Sotelo",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/08/H38-Sergio-Sotelo.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.709304+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Alan Wessman",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/08/H64-Alan-Wessman.pdf"
+ },
+ {
+  "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
+  "retrieved_at": "2026-12-19T07:49:21.859915+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Candidate filing: Rebecca Winsor",
+  "url": "https://vote.utah.gov/wp-content/uploads/2026/09/H75-Rebecca-Winsor.pdf"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.294279+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H0UT01205",
+  "url": "https://www.fec.gov/data/candidate/H0UT01205/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:28.953152+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H2UT02506",
+  "url": "https://www.fec.gov/data/candidate/H2UT02506/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:28.907069+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H4UT01165",
+  "url": "https://www.fec.gov/data/candidate/H4UT01165/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.238334+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H4UT02296",
+  "url": "https://www.fec.gov/data/candidate/H4UT02296/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.162168+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H4UT03260",
+  "url": "https://www.fec.gov/data/candidate/H4UT03260/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:28.916443+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT01160",
+  "url": "https://www.fec.gov/data/candidate/H6UT01160/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.322701+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT01244",
+  "url": "https://www.fec.gov/data/candidate/H6UT01244/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.490491+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT01251",
+  "url": "https://www.fec.gov/data/candidate/H6UT01251/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.178829+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT02424",
+  "url": "https://www.fec.gov/data/candidate/H6UT02424/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.279027+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT02531",
+  "url": "https://www.fec.gov/data/candidate/H6UT02531/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:28.868026+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT02549",
+  "url": "https://www.fec.gov/data/candidate/H6UT02549/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.086399+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT03174",
+  "url": "https://www.fec.gov/data/candidate/H6UT03174/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.462138+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT03182",
+  "url": "https://www.fec.gov/data/candidate/H6UT03182/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.397241+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT03216",
+  "url": "https://www.fec.gov/data/candidate/H6UT03216/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:28.887865+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT04024",
+  "url": "https://www.fec.gov/data/candidate/H6UT04024/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.536556+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H6UT04057",
+  "url": "https://www.fec.gov/data/candidate/H6UT04057/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-19T00:09:29.249148+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC candidate H8UT04053",
+  "url": "https://www.fec.gov/data/candidate/H8UT04053/"
+ },
+ {
+  "publisher": "Federal Election Commission",
+  "retrieved_at": "2026-12-20T05:21:52.790290+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "FEC election calendar",
+  "url": "https://www.fec.gov/data/elections/"
+ },
+ {
+  "publisher": "Ogden City",
+  "retrieved_at": "2026-12-19T07:56:18.859388+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Ogden City Council Members",
+  "url": "https://www.ogdencity.gov/157/City-Council-Members"
+ },
+ {
+  "publisher": "Ogden City",
+  "retrieved_at": "2026-12-19T07:56:18.817806+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Ogden City Mayor",
+  "url": "https://www.ogdencity.gov/169/Mayor"
+ },
+ {
+  "publisher": "Salt Lake County Council",
+  "retrieved_at": "2026-12-19T08:16:38.262458+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "County Council members",
+  "url": "https://www.saltlakecounty.gov/council/"
+ },
+ {
+  "publisher": "Salt Lake County",
+  "retrieved_at": "2026-12-19T08:16:38.265479+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Elected Officials",
+  "url": "https://www.saltlakecounty.gov/elected-officials/"
+ },
+ {
+  "publisher": "Official city or county page",
+  "retrieved_at": "2026-12-19T07:56:17.185364+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "Salt Lake City 2027 seats",
+  "url": "https://www.slc.gov/attorney/recorder/elections/2027-municipal-election/"
+ },
+ {
+  "publisher": "West Valley City",
+  "retrieved_at": "2026-12-19T07:56:19.503872+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": "City Council Members",
+  "url": "https://www.wvc-ut.gov/government/city_council/city_council_members/index.php"
+ }
+]

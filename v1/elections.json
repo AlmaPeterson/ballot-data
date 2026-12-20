@@ -1,0 +1,50 @@
+[
+ {
+  "election_date": "2027-11-02",
+  "election_type": "general",
+  "id": "f2405674-8cbf-4154-9fea-4ddcb37c6445",
+  "jurisdiction": "Utah",
+  "name": "2027 Municipal General Election",
+  "source": {
+   "publisher": "Official city or county page",
+   "retrieved_at": "2026-12-19T07:56:17.185364Z",
+   "url": "https://www.slc.gov/attorney/recorder/elections/2027-municipal-election/"
+  }
+ },
+ {
+  "election_date": "2027-08-10",
+  "election_type": "primary",
+  "id": "a5658ce6-4330-4f64-b73b-812ab2660f16",
+  "jurisdiction": "Utah",
+  "name": "2027 Municipal Primary Election",
+  "source": {
+   "publisher": "Official city or county page",
+   "retrieved_at": "2026-12-19T07:56:17.185364Z",
+   "url": "https://www.slc.gov/attorney/recorder/elections/2027-municipal-election/"
+  }
+ },
+ {
+  "election_date": "2026-11-03",
+  "election_type": "general",
+  "id": "ee7ba152-c87a-4b2c-ad92-204620fa7d10",
+  "jurisdiction": "Utah",
+  "name": "2026 General Election",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-20T05:21:52.790290Z",
+   "url": "https://www.fec.gov/data/elections/"
+  }
+ },
+ {
+  "election_date": "2024-11-05",
+  "election_type": "general",
+  "id": "5dae94b4-ae0e-4338-ae08-bb21d04667a8",
+  "jurisdiction": "Utah",
+  "name": "2024 General Election",
+  "source": {
+   "publisher": "Federal Election Commission",
+   "retrieved_at": "2026-12-20T05:21:52.790290Z",
+   "url": "https://www.fec.gov/data/elections/"
+  }
+ }
+]
