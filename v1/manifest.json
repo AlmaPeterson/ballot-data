@@ -1,6 +1,6 @@
 {
  "counts": {
-  "approved_positions": 60,
+  "approved_positions": 101,
   "candidacies": 264,
   "candidates": 264,
   "districts": 510,
@@ -20,10 +20,10 @@
   "map_features": 510,
   "seats": 207,
   "seats_with_incumbent": 81,
-  "sources": 273
+  "sources": 308
  },
- "data_as_of": "2026-12-20T20:42:15.185580+00:00",
- "data_version": "21d0b03546a61f69e4b0001192ac6333604adbef6319020481ba651a57df4185",
+ "data_as_of": "2026-12-21T02:20:20.570831+00:00",
+ "data_version": "e99996c9cbc7ec14175e0cdcfdf73d68ccf69aec453ecc5e08144bd6d20be850",
  "files": [
   {
    "bytes": 6125,
@@ -946,9 +946,9 @@
    "sha256": "db653f2e07b636f1ef1ab995e0ef070d010c9aece23a5da5f469bcb0e92c81be"
   },
   {
-   "bytes": 8184,
+   "bytes": 10640,
    "path": "v1/candidates/badedf25-4591-46c5-821f-ef498959e70c.json",
-   "sha256": "a2267a239961f1989b635fc91f4a5aced295824b3709c433b0f89850277d2076"
+   "sha256": "895d6687f0fae1499123b4c3adc651b89bd7adc72b6c0d6a8aa98759cdd13ef0"
   },
   {
    "bytes": 8170,
@@ -1131,9 +1131,9 @@
    "sha256": "6cb9ea052bb7678ffcb1f0b6e1a31cff4075167dbbf4453c1f2cd2c5c4cf2aad"
   },
   {
-   "bytes": 8159,
+   "bytes": 19363,
    "path": "v1/candidates/d98015fa-8a4e-47be-864c-330e07a6a2ab.json",
-   "sha256": "3af4907c40590b92cf690d86a3a95ed63227f8ba4b9d9b02d432fb6f14b3039c"
+   "sha256": "ea713aba32f77a670950cf78e786fbb3fbaf2be51696e2342a0ee20ba0976d18"
   },
   {
    "bytes": 8160,
@@ -1211,9 +1211,9 @@
    "sha256": "ef7b370cff4c0b3c54964838588881f319d5c77ae6464fea6c6bccc0529d9de4"
   },
   {
-   "bytes": 8148,
+   "bytes": 20281,
    "path": "v1/candidates/ed1fa562-5de7-4820-825f-1998ffebbd2a.json",
-   "sha256": "a77bf5c433be5fc4e0c0bcce3c8f393a0e44eb464e6507ed2fb710896257ae8d"
+   "sha256": "f3cfb56829f0a45e11a038ce4cadcaa10934fa81f48cb1d5e78a75d964fd6167"
   },
   {
    "bytes": 8165,
@@ -1441,9 +1441,9 @@
    "sha256": "3a8f9754f1b810d6cf3d07963324bb0bb907775d62b34b68a943a219a9753c74"
   },
   {
-   "bytes": 97001,
+   "bytes": 107558,
    "path": "v1/sources.json",
-   "sha256": "155ae803c6ebc4ec166c50e19a64fb3b662b399671b9476b3c4a3fbd9a95cdbc"
+   "sha256": "74bbb724b63d78fe550f0986ca4e3f409bdbb234e79669fc82ebaf634beb0a0e"
   }
  ],
  "format": 1,
@@ -1453,11 +1453,16 @@
  "publishers": [
   "BallotReady",
   "Ben McAdams for Congress (campaign website)",
+  "Committee to Elect Ken Ivory",
   "Deseret News",
   "Elias Henry Montgomery campaign",
   "FOX 13 News Utah",
   "Federal Election Commission",
+  "Freedom Voter Guide",
   "Friends of Ben McAdams",
+  "Friends of Nicole McDermott",
+  "Granite School District",
+  "Howells for Utah HD39",
   "KSL.com",
   "KUER",
   "KUER 90.1",
@@ -1481,11 +1486,15 @@
   "The Salt Lake Tribune",
   "Utah Chamber",
   "Utah Geospatial Resource Center (UGRC)",
+  "Utah Lieutenant Governor's Office",
   "Utah News Dispatch",
   "Utah Office of the Lieutenant Governor (electionresults.utah.gov)",
   "Utah Office of the Lieutenant Governor (vote.utah.gov)",
   "Utah Public Radio",
-  "West Valley City"
+  "Utah State Legislature",
+  "Utah State Legislature via On The Record Utah",
+  "West Valley City",
+  "iVoterGuide"
  ],
  "sources_file": "v1/sources.json"
 }

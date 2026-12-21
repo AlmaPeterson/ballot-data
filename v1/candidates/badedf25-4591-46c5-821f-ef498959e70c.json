@@ -59,34 +59,42 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "low",
+     "fit": "partial",
      "issue": "border-and-immigration",
      "issue_name": "Border & Immigration",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Her opposition to routine immigration enforcement in schools aligns with humanitarian protections. She does not address immigration caps, work permits or broader border policy.",
      "order": 4,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Under federal policy, schools are “protected areas” where immigration enforcement has no place absent an imminent threat or risk of violence.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "The Salt Lake Tribune",
+      "retrieved_at": "2026-12-21T02:17:57.546288Z",
+      "url": "https://www.sltrib.com/news/politics/2026/10/12/nicole-mcdermott-faces-araueni/"
+     },
+     "view": "border-and-immigration.3",
+     "view_text": "Increased legal immigration caps paired with humanitarian protections and legal work permits"
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "school-choice",
      "issue_name": "School Choice",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "Her educational choice section supports public school funding and parental choice among educational programs. She does not explicitly propose expanding charter schools or open enrollment.",
      "order": 5,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "All students, regardless of zip code, should have access to strong schools and consistent opportunities.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Friends of Nicole McDermott",
+      "retrieved_at": "2026-12-21T02:17:58.724232Z",
+      "url": "https://nicole4stateschoolboard.com/issues"
+     },
+     "view": "school-choice.4",
+     "view_text": "Maintain core public school funding while expanding open enrollment and charter school options"
     },
     {
      "confidence": null,
@@ -164,19 +172,23 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "property-taxes-and-city-spending",
      "issue_name": "Property Taxes & City Spending",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "McDermott made this motion at the 2021 tax hearing addressing school capital needs. She also voted for the 2026 district property tax increase. Her record concerns school funding and does not establish a general city spending policy.",
      "order": 11,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "I move we set the tax rate at 0.007105.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Granite School District",
+      "retrieved_at": "2026-12-21T02:17:59.949973Z",
+      "url": "https://www.graniteschools.org/board/wp-content/uploads/sites/10/2021/09/2021-0812-Minutes.pdf"
+     },
+     "view": "property-taxes-and-city-spending.2",
+     "view_text": "Use modest tax increases for targeted service and infrastructure improvements"
     },
     {
      "confidence": null,
@@ -299,19 +311,23 @@
      "view_text": null
     },
     {
-     "confidence": null,
-     "fit": null,
+     "confidence": "medium",
+     "fit": "partial",
      "issue": "government-transparency",
      "issue_name": "Government Transparency",
-     "method": null,
-     "note": null,
+     "method": "manual_desk_v1/chatgpt",
+     "note": "She expressly supports direct community participation in education decisions. She does not specify real-time disclosure or comprehensive public access to government records.",
      "order": 20,
      "power": null,
-     "quote": null,
-     "review_status": null,
-     "source": null,
-     "view": null,
-     "view_text": null
+     "quote": "Parents, educators, and communities should have clear, open channels to share concerns and shape decisions.",
+     "review_status": "approved",
+     "source": {
+      "publisher": "Friends of Nicole McDermott",
+      "retrieved_at": "2026-12-21T02:18:00.121458Z",
+      "url": "https://nicole4stateschoolboard.com/"
+     },
+     "view": "government-transparency.1",
+     "view_text": "Provide extensive real-time disclosure and direct public participation in all major decisions"
     }
    ],
    "office": "Utah State Board of Education",

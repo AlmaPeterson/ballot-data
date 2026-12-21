@@ -63,6 +63,13 @@
   "url": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/General11032026"
  },
  {
+  "publisher": "Freedom Voter Guide",
+  "retrieved_at": "2026-12-21T02:16:37.974992+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://freedomvoterguide.com/candidates/drew-howells/"
+ },
+ {
   "publisher": "Provo City GIS (Council Districts service)",
   "retrieved_at": "2026-12-19T07:56:17.606018+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
@@ -77,6 +84,55 @@
   "url": "https://gispublicweb.provo.gov/ArcGIS/rest/services/Council/Council_Districts/FeatureServer/3"
  },
  {
+  "publisher": "iVoterGuide",
+  "retrieved_at": "2026-12-21T02:16:00.569659+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://ivoterguide.com/candidate/61677/race/15799/election/1233"
+ },
+ {
+  "publisher": "iVoterGuide",
+  "retrieved_at": "2026-12-21T02:15:59.596139+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://ivoterguide.com/candidate/61677/race/15799/election/967"
+ },
+ {
+  "publisher": "iVoterGuide",
+  "retrieved_at": "2026-12-21T02:16:01.539689+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://ivoterguide.com/candidate/61677/race/33771/election/1486"
+ },
+ {
+  "publisher": "Utah State Legislature",
+  "retrieved_at": "2026-12-21T02:16:09.976572+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://le.utah.gov/~2022/bills/hbillenr/HB0410.htm"
+ },
+ {
+  "publisher": "Utah State Legislature",
+  "retrieved_at": "2026-12-21T02:16:12.309476+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://le.utah.gov/~2023/bills/hbillint/HJR024.htm"
+ },
+ {
+  "publisher": "Utah State Legislature",
+  "retrieved_at": "2026-12-21T02:16:10.967292+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://le.utah.gov/~2023/bills/sbillamd/SCR003.htm"
+ },
+ {
+  "publisher": "Utah State Legislature",
+  "retrieved_at": "2026-12-21T02:16:02.581220+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://le.utah.gov/~2024/bills/hbillint/HB0385.htm"
+ },
+ {
   "publisher": "Salt Lake City Corporation (Central GIS)",
   "retrieved_at": "2026-12-19T07:56:17.151063+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
@@ -89,6 +145,20 @@
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
   "title": null,
   "url": "https://millcreektimes.com/articles/ben-mcadams-seeks-utah-1st-congressional-district-seat-mviexhxi"
+ },
+ {
+  "publisher": "Friends of Nicole McDermott",
+  "retrieved_at": "2026-12-21T02:18:00.121458+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://nicole4stateschoolboard.com/"
+ },
+ {
+  "publisher": "Friends of Nicole McDermott",
+  "retrieved_at": "2026-12-21T02:17:58.724232+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://nicole4stateschoolboard.com/issues"
  },
  {
   "publisher": "PoliticIt",
@@ -173,6 +243,13 @@
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
   "title": null,
   "url": "https://video.pbsutah.org/video/utah-1st-congressional-district-2026-general-election-debate-s6pqs5/"
+ },
+ {
+  "publisher": "Utah Lieutenant Governor's Office",
+  "retrieved_at": "2026-12-21T02:16:07.503546+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://vote.utah.gov/wp-content/uploads/2023/09/2016-VIP.pdf"
  },
  {
   "publisher": "Utah Office of the Lieutenant Governor (vote.utah.gov)",
@@ -1611,6 +1688,13 @@
  },
  {
   "publisher": "Deseret News",
+  "retrieved_at": "2026-12-21T02:16:12.279496+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.deseret.com/2018/2/28/20640808/red-light-won-t-change-bill-would-let-you-drive-through/"
+ },
+ {
+  "publisher": "Deseret News",
   "retrieved_at": "2026-12-20T20:06:40.139609+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
   "title": null,
@@ -1778,6 +1862,125 @@
   "url": "https://www.fox13now.com/news/politics/lots-of-common-ground-but-some-big-disagreements-in-utahs-1st-congressional-district-debate"
  },
  {
+  "publisher": "Granite School District",
+  "retrieved_at": "2026-12-21T02:17:59.949973+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.graniteschools.org/board/wp-content/uploads/sites/10/2021/09/2021-0812-Minutes.pdf"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:48.974859+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/affordability-and-accountability-vote-howells-for-district-39"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:41.254079+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/building-utah-s-future-through-strong-public-schools"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:40.225755+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/civil-liberties-public-safety-and-the-rule-of-law"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:49.079689+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/environmental-stewardship-intergenerational-responsibility-and-a-livable-future"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:39.198878+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/healthcare-medical-autonomy-and-public-health"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:46.725567+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/homelessness-dignity-and-public-safety"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:48.001957+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/labor-cost-of-living-and-economic-fairness"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:51.084819+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/medical-cannabis-patient-dignity-and-regulatory-accountability"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:35.379295+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/second-amendment-rights-safety-and-due-process"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:52.184639+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/transparency-consumer-protection-and-accountability"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:43.569992+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/transportation-mobility-and-access"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:33.337284+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/utah-data-center-tax-education-endowment"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:36.481047+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/utah-s-energy-future-starts-tomorrow-why-nuclear-smr-s-are-a-good-thing"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:42.539211+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/utah-veterans-town-hall-2026"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:44.644656+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/post/wearebuildingdatacentersblind"
+ },
+ {
+  "publisher": "Howells for Utah HD39",
+  "retrieved_at": "2026-12-21T02:16:43.627689+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.howells4utah.com/the-tl-dr-on-where-i-stand-on-the-issues"
+ },
+ {
   "publisher": "KSL.com",
   "retrieved_at": "2026-12-20T20:07:11.097569+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
@@ -1834,6 +2037,34 @@
   "url": "https://www.ogdencity.gov/169/Mayor"
  },
  {
+  "publisher": "Utah State Legislature via On The Record Utah",
+  "retrieved_at": "2026-12-21T02:16:08.693862+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.ontherecordutah.com/2025/bills/HB0037"
+ },
+ {
+  "publisher": "Utah State Legislature via On The Record Utah",
+  "retrieved_at": "2026-12-21T02:16:13.818140+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.ontherecordutah.com/bills/SB0100"
+ },
+ {
+  "publisher": "Utah State Legislature via On The Record Utah",
+  "retrieved_at": "2026-12-21T02:16:12.460843+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.ontherecordutah.com/bills/SB0209"
+ },
+ {
+  "publisher": "Utah State Legislature via On The Record Utah",
+  "retrieved_at": "2026-12-21T02:16:09.911637+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.ontherecordutah.com/bills/SB0284"
+ },
+ {
   "publisher": "PBS",
   "retrieved_at": "2026-12-20T20:06:34.666693+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
@@ -1883,6 +2114,13 @@
   "url": "https://www.sltrib.com/news/politics/2026/10/12/ben-mcadams-faces-riley-owen-three/"
  },
  {
+  "publisher": "The Salt Lake Tribune",
+  "retrieved_at": "2026-12-21T02:17:57.546288+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.sltrib.com/news/politics/2026/10/12/nicole-mcdermott-faces-araueni/"
+ },
+ {
   "publisher": "The Full Record",
   "retrieved_at": "2026-12-20T20:14:15.829370+00:00",
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
@@ -1902,6 +2140,13 @@
   "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
   "title": null,
   "url": "https://www.utchamber.com/blog/utah-congressional-district-1-candidates-weigh-in-on-issues-important-to-the-business-community/"
+ },
+ {
+  "publisher": "Committee to Elect Ken Ivory",
+  "retrieved_at": "2026-12-21T02:16:13.633872+00:00",
+  "terms": "Published by the source named here. Check the publisher's own terms of use at the URL.",
+  "title": null,
+  "url": "https://www.voteivory.com/results"
  },
  {
   "publisher": "West Valley City",
